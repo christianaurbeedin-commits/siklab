@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>Project SIKLAB v2.4.0</title>
+<title>Project SIKLAB v2.5.1</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -3274,7 +3274,7 @@ body,button,input,select,textarea{font-family:var(--body)}
 .reel58ask{font-weight:800;color:#ffe27a;padding:10px}
 .lsntitle .reel58go{margin-top:12px}
 /* v64 · version badge (top right of the main screens and the login screen) */
-:root{--appver:"v2.4.0"}
+:root{--appver:"v2.5.1"}
 .hud::after{content:var(--appver);position:absolute;right:10px;bottom:-5px;z-index:3;pointer-events:none;font:800 9px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.4px;color:#ffc600;background:#2b1a03;border:1px solid rgba(255,198,0,.6);border-radius:7px;padding:2px 6px;box-shadow:0 2px 6px rgba(0,0,0,.45)}
 .title.login .lgtop::after{content:var(--appver);position:absolute;top:-10px;right:-6px;z-index:3;pointer-events:none;font:800 10px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.4px;color:#ffc600;background:rgba(43,26,3,.92);border:1px solid rgba(255,198,0,.6);border-radius:8px;padding:3px 7px}
 /* v64 · reset codes */
@@ -3563,6 +3563,41 @@ body,button,input,select,textarea{font-family:var(--body)}
 @keyframes q9glow{50%{filter:drop-shadow(0 3px 0 #02040c) drop-shadow(0 0 10px rgba(255,79,109,.85))}}
 @media (prefers-reduced-motion:reduce){.rb.q9live{animation:none}}
 @media (max-width:340px){.rb span{font-size:7.8px!important}}
+
+/* v70 · 2.5.0 Activate */
+.q7plan{grid-template-columns:repeat(4,1fr)!important}
+/* stage: the three key words, the class result and the bridge cards (sizes in em follow the projector's text size) */
+.q8words{display:grid;grid-template-columns:repeat(3,1fr);gap:.6em;margin:.4em 0}
+.q8words>div{display:flex;align-items:center;justify-content:center;text-align:center;min-height:3.2em;padding:.4em .6em;border-radius:.6em;border:.12em solid #ffc600;background:#2a2060;font-weight:900;font-size:1.35em;line-height:1.15}
+.q8leg{display:flex;flex-wrap:wrap;gap:.4em 1em;justify-content:center;font-size:.8em;font-weight:700;color:#e8e4ff}
+.q8leg span::before{content:"";display:inline-block;width:.8em;height:.8em;border-radius:.2em;margin-right:.35em;vertical-align:-.05em}
+.q8leg .c0::before{background:#38e08f}.q8leg .c1::before{background:#ffc600}.q8leg .c2::before{background:#ff6b8a}
+.q8g{display:flex;height:1em;border-radius:.5em;overflow:hidden;background:rgba(255,255,255,.08)}
+.q8g i{display:block;height:100%}.q8g .c0{background:#38e08f}.q8g .c1{background:#ffc600}.q8g .c2{background:#ff6b8a}
+.q8wr{display:flex;flex-direction:column;gap:.55em;margin:.3em 0 .5em}
+.q8wr>div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 6em;align-items:center;gap:.7em}
+.q8wr b{font-size:1.1em;line-height:1.15}.q8wr .q8g{height:1.3em}.q8wr em{font-style:normal;font-weight:800;color:#ff9fb2;text-align:right}
+.q8cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6em;margin-top:.3em}
+.q8card{display:flex;flex-direction:column;gap:.35em;padding:.7em .8em;border-radius:.7em;background:#1b1650;border:.12em solid #46a6ff;line-height:1.3}
+.q8card b{font-size:1.2em;color:#ffc600;line-height:1.15}.q8card p{margin:0}.q8card small{font-size:.85em;color:#bfe1ff}
+/* teacher's side card */
+.q8ws{display:flex;flex-direction:column;gap:7px}
+.q8ws>div{display:grid;grid-template-columns:minmax(0,1fr);gap:3px}
+.q8ws b{font-size:14px}.q8ws .q8g{height:10px}.q8ws small{color:#c9c3f0;font-size:12px}
+/* learner's phone */
+.q8lw{display:flex;flex-direction:column;gap:10px;margin-top:8px}
+.q8wq{background:#1b1650;border:2px solid #2c2580;border-radius:14px;padding:10px}
+.q8wq>b{display:block;font-size:1.15em;margin-bottom:8px;color:#ffc600}
+.q8wb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.q8wv{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:58px;padding:6px 4px;border-radius:12px;border:2px solid #4a3fa8;background:#120e33;color:#fff;font:700 12px/1.15 var(--body,inherit);text-align:center;cursor:pointer}
+.q8wv span{font-size:20px}
+.q8wv.c0.on{border-color:#38e08f;background:rgba(56,224,143,.2)}.q8wv.c1.on{border-color:#ffc600;background:rgba(255,198,0,.18)}.q8wv.c2.on{border-color:#ff6b8a;background:rgba(255,107,138,.2)}
+.q8wv:focus-visible{outline:3px solid #ffc600;outline-offset:2px}
+.q8lcards .q8cards{grid-template-columns:1fr;gap:10px}
+.q8lcards .q8card{font-size:15px;border-width:2px;border-radius:14px;padding:12px}
+.q8res{display:block;margin:8px 0 0;padding:8px 10px;border-radius:10px;font-weight:800}
+.q8res.q8ok{background:rgba(56,224,143,.18);color:#7ef2b8}.q8res.q8x{background:rgba(255,154,61,.16);color:#ffc58f}.q8res.q8no{background:rgba(255,255,255,.08);color:#c9c3f0}
+.q7o.ro{cursor:default}.q7o.ro.ok{border-color:#38e08f;background:rgba(56,224,143,.16)}.q7o.ro.my{border-color:#ff9a3d}
 
 </style>
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#140f36"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="SIKLAB"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png"><meta name="description" content="Project SIKLAB: a G11 General Science adventure game for Manuel Luis Quezon Senior High School, SDO Manila.">
@@ -39629,7 +39664,7 @@ Object.assign(ART,{
 /* ===================== v10 · TITLE HEADING ===================== */
 function vTitle19(){let h=vTitle9();
  if(!S.hero&&UI.creating)return h.replace('<div class="ptitle outline" style="font-size:24px">CREATE YOUR HEAD SCIENTIST</div>',schoolHead('sm')+'<div class="ptitle outline" style="font-size:24px">CREATE YOUR HEAD SCIENTIST</div>');
- return h.replace(schoolStrip('tstrip'),'').replace('<div class="logowrap">',schoolHead()+'<div class="logowrap">').replace('Prototype v9','v2.4.0');}
+ return h.replace(schoolStrip('tstrip'),'').replace('<div class="logowrap">',schoolHead()+'<div class="logowrap">').replace('Prototype v9','v2.5.1');}
 function vHome10(){let h=vHome9().replace(schoolStrip('lob'),'');const t=S.hb.tr;
  return h.replace('<div class="ltiles">','<div class="ltiles three">').replace('<button class="ltile base"','<button class="ltile sd" data-act="go" data-v="hb"><span class="li sdi">⚔️</span><span><b>CLAN BATTLE</b><small>Hero battle · '+t+' 🏆</small></span></button><button class="ltile base"');}
 /* ===================== v10 · SCIENCE CAPSULES ===================== */
@@ -47092,8 +47127,8 @@ function vLogin(){let h=vLogin44L();const L=UI.lg||{};
  if(L.step==='pick'&&fbOn()){const i=h.indexOf('data-act="lgNew"');if(i>0){const j=h.indexOf('</button>',i)+9;h=h.slice(0,j)+'<button class="gbtn blue block lgcloud" data-act="clLg">☁️ I have an account</button>'+clGetApp()+h.slice(j);}}
  if(L.step==='cloud')h=loginShell('<form class="lgcard" id="clform" novalidate><div class="lgh">LOG IN</div><div class="lgsub">Use the nickname and password you made when you signed up. Your save comes from the school server.</div><input id="clnick" maxlength="14" placeholder="Nickname" autocomplete="username" aria-label="Nickname" value="'+esc(L.nick||'')+'" autocapitalize="off" spellcheck="false">'+clInp('clpw','Password','current-password')+
   '<div class="lgerr" role="alert">'+(L.err||'')+'</div><button class="gbtn green block" type="submit"'+(L.busy?' disabled':'')+'>'+(L.busy?'☁️ Getting your save…':'Log in ▶')+'</button><button class="lglink" type="button" data-act="lgBack">‹ Back</button></form>');
- if(fbOn())h=h.replace('🔐 Saves are encrypted on this device · Project SIKLAB v44','🔐 Encrypted saves · ☁️ synced to the school server · Project SIKLAB v2.4.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));
- return h.replace(/Project SIKLAB v44/g,'Project SIKLAB v2.4.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));}
+ if(fbOn())h=h.replace('🔐 Saves are encrypted on this device · Project SIKLAB v44','🔐 Encrypted saves · ☁️ synced to the school server · Project SIKLAB v2.5.1'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));
+ return h.replace(/Project SIKLAB v44/g,'Project SIKLAB v2.5.1'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));}
 function clGetApp(){if(!window.FB||FB.native)return '';const ua=navigator.userAgent;const ios=/iPad|iPhone|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);const sa=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
  if(/Android/i.test(ua)&&FB.cfg&&FB.cfg.apk)return '<a class="lglink lgapp" href="'+esc(FB.cfg.apk)+'" rel="noopener">📱 Get the Android app</a>';
  if(ios&&!sa)return '<div class="lgsub small lgapp">📱 iPhone: tap Share › <b>Add to Home Screen</b> to open SIKLAB like an app.</div>';return '';}
@@ -51098,7 +51133,7 @@ RL.reels.E10=mkReel2({id:'E10',isle:ISLE,title:'Is your family ready for a disas
 
 /* ============ v64 · SIKLAB 2.0.0: version badge · teacher reset codes · delete Monitoring entries ============ */
 /* version: MAJOR.MINOR.PATCH (MAJOR = big change for a new school year, MINOR = new features, PATCH = fixes only) */
-const APP_VER='2.4.0';window.SIKLAB_VER=APP_VER;
+const APP_VER='2.5.1';window.SIKLAB_VER=APP_VER;
 try{document.documentElement.style.setProperty('--appver','"v'+APP_VER+'"');}catch(e){}
 
 /* ---------- 1. learner: keep a copy of the save key on the server so a teacher can make a reset code ---------- */
@@ -52477,12 +52512,416 @@ function lq69Rail(){const inq=LQ7L.c&&LQ7L.m&&!LQ7L.m.gone;const av=inq?null:lql
 {const f=rb;rb=function(icon,act,v,label){return f.apply(this,arguments).replace('<span>'+label+'</span>','<span data-fit65="1">'+label+'</span>');};}
 if(window.__T)Object.assign(window.__T,{LQ69,rtKick,lq69Why,lqlAvail:()=>lqlAvail()});
 
+/* ============ v70 · SIKLAB 2.5.0: Activate (prior knowledge) content for all 45 lessons ============
+   w: 3 key words for the word check and the bridge cards: [word, simple meaning, everyday example]
+   r: 2 warm-up recall questions from earlier lessons or Junior High science: [question, [right, wrong, wrong, wrong], why]
+      (the order is shuffled per session; no penalty for a wrong answer). The words and questions give background
+      without giving away the lesson's prediction question. */
+const LQ8D={};const A8=(id,o)=>{LQ8D[id]=o;};
+/* ---------- Isla Puwersa (Physics) ---------- */
+A8("P1",{w:[["Force","A push or a pull that can change how an object moves.","Pushing a stalled jeepney to get it moving."],["Inertia","An object’s tendency to keep doing what it is doing: stay still, or keep moving.","A coin on a card stays put when you flick the card away quickly."],["Energy","The ability to do work or cause a change.","LPG burning in the stove cooks the rice."]],
+ r:[["A ball rolling on the floor slowly stops. Why?",["Friction from the floor and air slows it down","It runs out of force inside it","Gravity pushes it backward","Balls stop by themselves"],"Friction acts against the motion. With no friction, the ball would keep rolling."],
+  ["Which unit is used for force?",["Newton (N)","Kilogram (kg)","Joule (J)","Meter per second (m/s)"],"Force is measured in newtons. Kilograms measure mass, joules measure energy, m/s measures speed."]]});
+A8("P2",{w:[["Rotation","Turning around a center line or point.","The blades of an electric fan."],["Axis","The line or point that something turns around.","The center pole of a carousel."],["Speed","How far something moves in a certain time.","A jeepney moving at 40 km/h."]],
+ r:[["A tricycle travels 30 km in 1 hour. What is its average speed?",["30 km/h","1 km/h","30 km","60 km/h"],"Speed = distance ÷ time = 30 km ÷ 1 h = 30 km/h."],
+  ["Which object shows rotation?",["A spinning electric fan blade","A car moving on a straight road","A ball dropped straight down","A box sliding on the floor"],"Rotation means turning around an axis. The others move along a straight line."]]});
+A8("P3",{w:[["Torque","The turning effect of a force.","A long wrench loosens a tight bolt more easily."],["Pivot","The fixed point an object turns around.","The hinges of a door."],["Mass","The amount of matter in an object, measured in kilograms.","A 25 kg sack of rice."]],
+ r:[["Where is it easiest to push a door open?",["At the edge, far from the hinges","Right next to the hinges","Exactly at the hinges","It is the same anywhere"],"Pushing farther from the pivot (the hinges) gives a bigger turning effect for the same force."],
+  ["Which is the hardest to start moving or to stop?",["A loaded truck","An empty bicycle","A tennis ball","A paper cup"],"More mass means more inertia, so the loaded truck is the hardest to start or stop."]]});
+A8("P4",{w:[["Lever","A bar that turns on a fixed point to lift or move a load.","A seesaw or a bottle opener."],["Fulcrum","The fixed point a lever turns on.","The support in the middle of a seesaw."],["Load","The weight or resistance that a machine moves.","A heavy rock lifted with an iron bar."]],
+ r:[["Simple machines help us mainly by…",["Changing the size or direction of the force we apply","Creating energy from nothing","Making objects lighter","Turning off gravity"],"Machines trade force for distance. They never create energy."],
+  ["Which of these is a simple machine?",["A ramp (inclined plane)","A cellphone","A battery","A light bulb"],"A ramp lets you raise a load with a smaller force over a longer distance."]]});
+A8("P5",{w:[["Friction","A force that resists two surfaces sliding past each other.","Rubber slippers grip the floor."],["Efficiency","How much of the energy put in becomes useful output.","An LED bulb turns more of its energy into light than an old bulb."],["Heat","Energy that flows from hotter things to colder things.","Your palms get warm when you rub them together."]],
+ r:[["Why do your palms get warm when you rub them together?",["Friction changes motion energy into heat","Blood rushes out of the hands","The air around them heats up first","The skin makes electricity"],"Rubbing turns kinetic (motion) energy into thermal energy through friction."],
+  ["Which statement about energy is correct?",["It changes from one form to another, but is not created or destroyed","Machines can create new energy","Energy is destroyed when we use it","Energy can only be stored in batteries"],"This is the law of conservation of energy."]]});
+A8("P6",{w:[["Pressure","How much force presses on each unit of area.","A sharp knife cuts easily because its edge has a tiny area."],["Fluid","A substance that can flow: a liquid or a gas.","Water, cooking oil and air."],["Piston","A part that slides inside a tube and pushes on a fluid.","The plunger of a syringe."]],
+ r:[["Which is harder to squeeze into a smaller space?",["Water in a sealed syringe","Air in a sealed syringe","Both are equally easy","Neither can be squeezed at all"],"Liquids barely compress; gases compress easily. That is why hydraulic machines use liquids."],
+  ["The area of a square 2 m long and 2 m wide is…",["4 m²","4 m","2 m²","8 m²"],"Area = length × width = 2 m × 2 m = 4 m²."]]});
+A8("P7",{w:[["Buoyancy","The upward push of a liquid or gas on an object in it.","You feel lighter in a swimming pool."],["Weight","The pull of gravity on an object, measured in newtons.","A 10 kg sack of rice weighs about 98 N."],["Volume","How much space an object takes up.","A 1.5 L bottle of water."]],
+ r:[["Why do you feel lighter in a swimming pool?",["The water pushes you upward","Your mass becomes smaller","Gravity turns off in water","Water makes your bones lighter"],"Water pushes up on you (buoyant force). Your mass does not change."],
+  ["One liter is equal to…",["1,000 mL","100 mL","10 mL","1,000 L"],"1 L = 1,000 mL = 1,000 cm³."]]});
+A8("P8",{w:[["Density","How much mass is packed into a certain volume.","A stone is denser than a piece of styrofoam of the same size."],["Displacement","The liquid pushed aside when an object goes in.","The water level rises when you step into a pail."],["Float","To stay at the surface because the upward push balances the weight.","A banca on a river."]],
+ r:[["Which of these sinks in water?",["A small stone","A dry coconut","A piece of styrofoam","A capped empty plastic bottle"],"A stone is denser than water. The others are, overall, less dense than water."],
+  ["A block has a mass of 20 g and a volume of 10 cm³. Its density is…",["2 g/cm³","200 g/cm³","0.5 g/cm³","30 g/cm³"],"Density = mass ÷ volume = 20 g ÷ 10 cm³ = 2 g/cm³."]]});
+A8("P9",{w:[["Current","The flow of electric charge, measured in amperes (A).","Electricity flowing through the cord of an electric fan."],["Resistance","How much a material opposes the flow of current, in ohms (Ω).","A thin wire heats up more than a thick wire."],["Insulator","A material that does not let electricity flow easily.","The rubber or plastic coating on wires."]],
+ r:[["A complete path that lets current flow is called a…",["Closed circuit","Open circuit","Short wire","Fuse"],"Current flows only when the path is complete (closed). A switch opens or closes the path."],
+  ["Which appliance is designed to change electrical energy mainly into heat?",["Flat iron","Electric fan","Radio","LED lamp"],"A flat iron is made to get hot. A fan makes motion, a radio makes sound and a lamp makes light."]]});
+A8("P10",{w:[["Power","How fast energy is used, measured in watts (W).","A 1,000 W rice cooker uses energy faster than a 10 W LED bulb."],["Kilowatt-hour (kWh)","The energy used by 1,000 W in 1 hour: the unit on the electric bill.","Meralco charges per kWh."],["Efficiency","Useful energy out ÷ energy put in.","An LED wastes less energy as heat than an old bulb."]],
+ r:[["A light bulb gets very hot. Its energy is being…",["Changed partly into heat instead of light","Destroyed","Created from nothing","Stored inside the glass"],"Energy is never destroyed; it changes form. Heat from a bulb is wasted output."],
+  ["A 100 W bulb is on for 10 hours. How much energy does it use?",["1 kWh","10 kWh","100 kWh","0.1 kWh"],"100 W × 10 h = 1,000 Wh = 1 kWh."]]});
+A8("P11",{w:[["Wave","A disturbance that carries energy from place to place.","Ripples spreading out on a pond."],["Vibration","A quick back-and-forth motion.","A guitar string after it is plucked."],["Echo","Sound that bounces back from a surface.","Shouting in an empty gym."]],
+ r:[["Sound CANNOT travel through…",["Outer space (a vacuum)","Water","Air","Steel"],"Sound is a vibration of particles. Empty space has no particles to vibrate."],
+  ["What makes a sound?",["A vibrating object","Light hitting an object","An object at rest","Only electricity"],"Every sound starts with something vibrating: a string, your vocal cords, a speaker."]]});
+A8("P12",{w:[["Frequency","How many vibrations happen each second, in hertz (Hz).","A whistle vibrates faster than a big drum."],["Amplitude","The size of a vibration: a bigger amplitude sounds louder.","Turning up the karaoke volume."],["Pitch","How high or low a sound seems.","A child’s voice usually has a higher pitch than an adult’s."]],
+ r:[["A high-pitched sound has…",["A high frequency","A large amplitude","A low frequency","No vibration"],"Pitch depends on frequency: more vibrations per second, higher pitch."],
+  ["Which travels the fastest?",["Light","Sound in air","Sound in water","A jet plane"],"Light travels about 300,000 km each second; sound in air only about 343 m each second."]]});
+/* ---------- Isla Kemika (Chemistry) ---------- */
+A8("C1",{w:[["Microorganism","A living thing too small to see without a microscope.","Bacteria and molds that spoil leftover food."],["Bacteria","One-celled microorganisms; some cause disease, many are helpful.","The good bacteria in yogurt."],["Sterilize","To kill all the microorganisms on something.","Boiling a baby’s feeding bottle."]],
+ r:[["Why does food spoil faster at room temperature than in a refrigerator?",["Microorganisms grow faster when it is warm","Cold air adds preservatives","Food rots by itself without microbes","The refrigerator kills all microbes"],"Cold slows down the growth of microbes. It does not kill all of them."],
+  ["Which tool lets you see bacteria?",["Microscope","Telescope","Thermometer","Mirror"],"A microscope magnifies tiny things. A telescope is for far-away things."]]});
+A8("C2",{w:[["Element","A pure substance made of only one kind of atom.","Oxygen in the air; iron in nails."],["Compound","Two or more elements chemically joined.","Water (H₂O) and table salt (NaCl)."],["Ingredient","One of the substances that make up a product.","Sodium bicarbonate listed on a baking soda box."]],
+ r:[["What is the chemical formula of water?",["H₂O","CO₂","O₂","NaCl"],"Water has two hydrogen atoms and one oxygen atom."],
+  ["Which of these is a mixture?",["Halo-halo","Pure water","Table salt","Oxygen gas"],"Halo-halo has many substances mixed together that you can still pick apart."]]});
+A8("C3",{w:[["Acid","A substance with a pH below 7; it tastes sour and can corrode.","Vinegar and muriatic acid."],["Base","A substance with a pH above 7; it feels slippery and can burn skin.","Bleach and soap solutions."],["Toxic","Able to harm the body when breathed in, swallowed or touched.","Insecticide sprays."]],
+ r:[["Where should household cleaners be kept?",["In their original labeled containers, away from children","In empty soft drink bottles","Next to food in the kitchen","Mixed together to save space"],"Original labels show the hazards and first aid; other bottles can be mistaken for drinks."],
+  ["Pure water has a pH of…",["7 (neutral)","0","14","1"],"A pH of 7 is neutral. Below 7 is acidic, above 7 is basic."]]});
+A8("C4",{w:[["Chemical reaction","A change that makes new substances.","Iron rusting."],["Physical change","A change in form or size with no new substance made.","Ice melting into water."],["Product","A new substance formed in a reaction.","Rust is the product when iron reacts with oxygen and water."]],
+ r:[["Which is a PHYSICAL change?",["Ice melting into water","Wood burning","Iron rusting","Bread being toasted"],"Melted ice is still water. The others make new substances."],
+  ["In a chemical reaction, atoms are…",["Rearranged into new substances","Destroyed","Created from nothing","Turned into energy only"],"Atoms are not lost or made; they are regrouped into new substances."]]});
+A8("C5",{w:[["Combustion","Burning: a fuel reacts with oxygen and gives off heat and light.","A candle flame."],["Fuel","A substance burned to release energy.","LPG, charcoal and gasoline."],["Oxygen","The gas in air that we breathe and that fires need.","A candle goes out under a covering glass."]],
+ r:[["Why does a candle go out when you cover it with a glass?",["It uses up the oxygen inside the glass","The glass cools the flame","Carbon dioxide is pulled in from outside","The wax becomes too heavy"],"Burning needs oxygen. Once the oxygen in the glass is used up, the flame dies."],
+  ["The three things a fire needs are…",["Fuel, oxygen and heat","Water, air and fuel","Smoke, heat and light","Wood, paper and wind"],"This is the fire triangle. Remove one side and the fire goes out."]]});
+A8("C6",{w:[["Reactant","A substance you start with in a reaction.","Hydrogen and oxygen are the reactants that make water."],["Coefficient","The number in front of a formula that tells how many.","The 2 in 2H₂O means two water molecules."],["Conservation of mass","Mass is not lost or gained in a reaction.","A sealed bottle weighs the same before and after a reaction inside it."]],
+ r:[["How many hydrogen atoms are in one molecule of H₂O?",["2","1","3","4"],"The small 2 after H means two hydrogen atoms; O has no number, so one oxygen atom."],
+  ["Plants make their own food (photosynthesis) using…",["Carbon dioxide, water and sunlight","Soil and oxygen only","Sugar taken from the soil","Nitrogen and heat"],"Leaves combine carbon dioxide and water, using light energy, to make sugar and oxygen."]]});
+A8("C7",{w:[["Glucose","A simple sugar the body uses for energy.","Rice and bread are broken down into glucose."],["Enzyme","A protein that speeds up chemical reactions in the body.","Amylase in saliva starts digesting rice."],["Metabolism","All the chemical reactions that keep the body alive.","Breaking down food for energy and building muscle."]],
+ r:[["Which nutrient is the body’s main source of quick energy?",["Carbohydrates","Vitamins","Water","Minerals"],"Carbohydrates such as rice are broken down into glucose for energy."],
+  ["Rice starts to taste sweet if you chew it for a long time. Why?",["Saliva breaks the starch into sugar","Rice becomes salty","Teeth add sugar to it","Rice absorbs sugar from the air"],"An enzyme in saliva (amylase) breaks starch into sugar."]]});
+A8("C8",{w:[["Solute","The substance that dissolves.","Sugar in coffee."],["Solvent","The substance that does the dissolving.","The water in coffee."],["Solubility","The most solute that can dissolve in a certain amount of solvent.","Extra salt stays at the bottom of a glass of water."]],
+ r:[["Which of these dissolves in water?",["Sugar","Sand","Cooking oil","Pebbles"],"Sugar spreads out evenly in water; sand, oil and pebbles stay separate."],
+  ["Stirring helps sugar dissolve faster because…",["It brings fresh water in contact with the sugar","It makes more sugar","It removes the water","It cools the water"],"Stirring moves the sugary water away so fresh water can reach the sugar."]]});
+A8("C9",{w:[["Hazard symbol","A picture on a label that warns of a danger.","A flame means it catches fire easily."],["Concentrated","Having a lot of solute in a little solvent.","Undiluted muriatic acid."],["Dilute","To add solvent so a solution becomes weaker.","Adding water to juice concentrate."]],
+ r:[["A label shows a flame symbol. The product is…",["Flammable (catches fire easily)","Safe to drink","Harmless to skin","Radioactive"],"The flame pictogram means flammable: keep it away from heat and fire."],
+  ["Adding more water to orange juice concentrate makes it…",["More dilute","More concentrated","A pure substance","Heavier in sugar per glass"],"Adding solvent spreads the same solute through more liquid, so it is weaker (more dilute)."]]});
+A8("C10",{w:[["Osmosis","Water moving through a membrane from where there is more water to where there is less.","A raisin swells when soaked in water."],["Membrane","A thin layer that lets some substances pass but not others.","The cell membrane around every cell."],["Concentration","How much solute is dissolved in a solution.","Sea water has a higher salt concentration than tap water."]],
+ r:[["Which has the most dissolved salt?",["Sea water","Rainwater","Distilled water","Tap water"],"Sea water is about 3.5% salt. Rainwater and distilled water have almost none."],
+  ["Every cell is surrounded by a…",["Cell membrane","Bone layer","Shell of calcium","Layer of hair"],"The cell membrane controls what goes in and out of the cell."]]});
+A8("C11",{w:[["Groundwater","Water stored underground in soil and rock.","Water from a deep well or poso."],["Aquifer","An underground layer of sand or rock that holds water.","The layer a deep well draws water from."],["Pollutant","A substance that makes water, air or soil harmful.","Used motor oil poured into a canal."]],
+ r:[["Where does rainwater go after it soaks into the ground?",["It collects underground as groundwater","It disappears","It turns into salt","It always flows straight to the sea on the surface"],"Water that seeps down fills spaces in soil and rock, forming groundwater."],
+  ["Why can we not drink sea water?",["It has too much dissolved salt","It has no water molecules","It is always too cold","It is too heavy"],"The salt in sea water dehydrates the body instead of quenching thirst."]]});
+/* ---------- Isla Buhay (Biology) ---------- */
+A8("B1",{w:[["Cell","The smallest unit of life.","Skin cells and blood cells."],["Organ","A body part made of tissues that does a job.","The heart and the lungs."],["Organ system","Organs working together for one function.","The digestive system: mouth, stomach and intestines."]],
+ r:[["Which organ pumps blood around the body?",["Heart","Lungs","Liver","Stomach"],"The heart is a muscle that pumps blood through the blood vessels."],
+  ["What carries oxygen to the body’s cells?",["Blood (red blood cells)","Nerves","Bones","Skin"],"Red blood cells pick up oxygen in the lungs and deliver it everywhere."]]});
+A8("B2",{w:[["Tissue","A group of similar cells working together.","Muscle tissue."],["Surface area","The total area of the outside of something.","Chopped vegetables cook faster than whole ones."],["Absorb","To take in.","A sponge absorbs water."]],
+ r:[["Chopped carrots cook faster than a whole carrot because…",["More surface is exposed to the heat","They become lighter","Chopping adds heat","A whole carrot has no surface"],"Cutting makes more surface area, so heat reaches more of the carrot at once."],
+  ["The main job of the digestive system is to…",["Break down food so nutrients can be absorbed","Pump blood","Exchange gases","Send nerve signals"],"Digestion breaks food into small molecules the body can take in."]]});
+A8("B3",{w:[["Mitochondria","Cell parts where food is broken down to release energy.","Often called the “powerhouse” of the cell."],["Cellular respiration","Cells using oxygen to release energy from glucose.","You breathe faster when you run."],["ATP","The energy “currency” that cells use.","Muscles use ATP to contract."]],
+ r:[["Why does the body need oxygen?",["Cells use it to release energy from food","To make blood red only","To cool the body","To build bones"],"Oxygen is used in cells to release the energy stored in food."],
+  ["Plants make glucose through…",["Photosynthesis","Respiration","Digestion","Transpiration"],"Photosynthesis uses light, water and carbon dioxide to make glucose."]]});
+A8("B4",{w:[["Xylem","Tubes in a plant that carry water from the roots up.","The “veins” you see in a leaf include xylem."],["Phloem","Tubes in a plant that carry food (sugar) from the leaves.","Sugar from leaves reaches a ripening mango."],["Transpiration","Water evaporating from the leaves.","A plastic bag tied over a leafy branch fogs up."]],
+ r:[["Where does photosynthesis mainly happen?",["In the leaves","In the roots","In the flowers","In the soil"],"Leaves have the green chlorophyll that captures light."],
+  ["Evaporation is when…",["Liquid water changes into water vapor","Water vapor turns into liquid","Water freezes into ice","Water mixes with salt"],"Evaporation turns liquid into gas; condensation is the opposite."]]});
+A8("B5",{w:[["Airway","The tubes air passes through: nose, windpipe and bronchi.","The windpipe (trachea) in your neck."],["Lungs","Organs where oxygen enters the blood and carbon dioxide leaves it.","Your chest rises as your lungs fill."],["Inflammation","Swelling and redness when the body reacts to injury or irritation.","A swollen sprained ankle."]],
+ r:[["When you breathe in, air goes through the nose, then the windpipe, then…",["The lungs","The stomach","The heart","The esophagus"],"The windpipe branches into the lungs. The esophagus carries food, not air."],
+  ["A joint is the place where…",["Two bones meet","Muscles attach to the skin","Blood is made","Nerves begin"],"Joints such as the knee and elbow let bones move."]]});
+A8("B6",{w:[["Homeostasis","Keeping conditions inside the body steady.","Body temperature stays near 37 °C."],["Sweat","Salty water from the skin that cools you as it evaporates.","Your shirt gets wet on a hot day."],["Feedback","The body senses a change and responds to undo it.","You feel thirsty when your body needs water."]],
+ r:[["Why do we sweat on a hot day?",["Evaporating sweat cools the body","To remove extra blood","To make the skin heavier","To warm the body"],"Sweat takes heat from the skin as it evaporates."],
+  ["Which organ system senses changes and sends signals?",["Nervous system","Digestive system","Skeletal system","Excretory system"],"The brain, spinal cord and nerves detect changes and send messages."]]});
+A8("B7",{w:[["Pathogen","A germ that causes disease.","The virus that causes flu."],["Antibody","A protein the body makes to tag and fight a specific germ.","Your body makes antibodies after an infection."],["Immunity","The body’s ability to resist a disease.","Most people get chickenpox only once."]],
+ r:[["Which helps stop germs from spreading?",["Washing hands with soap","Sharing drinking glasses","Coughing into your hands, then shaking hands","Skipping vaccines"],"Soap removes germs from hands. The others help germs spread."],
+  ["White blood cells…",["Fight infections","Carry oxygen","Digest food","Make bones grow"],"White blood cells defend the body; red blood cells carry oxygen."]]});
+A8("B8",{w:[["Atmosphere","The layer of air around Earth.","The air we breathe and the clouds above us."],["Greenhouse gas","A gas that traps heat in the atmosphere.","Carbon dioxide from burning fuel."],["Temperature","How hot or cold something is, in °C.","A thermometer reading 32 °C at noon."]],
+ r:[["Burning gasoline, coal and LPG releases…",["Carbon dioxide","Pure oxygen","Nitrogen only","Salt"],"Burning fuels that contain carbon makes carbon dioxide (and water vapor)."],
+  ["The Philippines has two main seasons:",["Wet (rainy) and dry","Spring and autumn","Winter and summer","Snowy and sunny"],"PAGASA describes a wet season and a dry season; we have no winter snow."]]});
+A8("B9",{w:[["Coral","Tiny animals that build reefs from limestone.","Tubbataha Reef in Palawan."],["Algae","Simple plant-like living things that make food from sunlight.","The green growth in a fish tank."],["Symbiosis","Two different living things living closely together, often helping each other.","A clownfish living among sea anemones."]],
+ r:[["Corals are…",["Animals","Rocks","Plants","Fungi"],"Corals are animals related to jellyfish, even though they look like rocks or plants."],
+  ["A food chain starts with…",["Producers that make their own food","Top predators","Decomposers","Animals that eat plants"],"Producers such as plants and algae capture sunlight and feed everything else."]]});
+A8("B10",{w:[["Sea level","The average height of the sea surface.","Maps measure mountain heights from sea level."],["Subsidence","Land slowly sinking.","Parts of Malabon and Bulacan sink when too much groundwater is pumped out."],["Storm surge","Sea water pushed onto land by a strong typhoon.","Typhoon Yolanda’s surge in Tacloban, 2013."]],
+ r:[["When ice on land (glaciers) melts and flows into the sea, sea level…",["Rises","Falls","Stays the same","Drops, then stops"],"Water that was on land is added to the sea."],
+  ["Most materials, including sea water, take up more space when they…",["Get warmer","Get colder","Get saltier","Stay still"],"Heating makes particles move apart, so warmer water expands."]]});
+A8("B11",{w:[["Mitigation","Actions that reduce the causes of climate change.","Using less electricity and planting trees."],["Adaptation","Actions that help people cope with the effects of climate change.","Raising houses in flood-prone areas."],["Carbon sink","Something that absorbs more carbon dioxide than it gives off.","Forests and mangroves."]],
+ r:[["Which action reduces carbon dioxide in the air?",["Planting trees","Burning garbage","Driving more cars","Cutting down forests"],"Trees take in carbon dioxide for photosynthesis."],
+  ["The 3Rs of waste management are…",["Reduce, reuse, recycle","Remove, return, rest","Read, write, report","Run, rest, repeat"],"Less waste means less garbage burned or dumped."]]});
+A8("B12",{w:[["Birth rate","The number of births for every 1,000 people in a year.","A town with 20 births per 1,000 people a year."],["Growth rate","How fast a population increases, in percent per year.","A population growing 2% a year."],["Carrying capacity","The largest population an environment can support.","A pond can feed only so many fish."]],
+ r:[["What is 2% of 1,000?",["20","2","200","0.2"],"2% = 2/100, and 2/100 × 1,000 = 20."],
+  ["A population grows when…",["There are more births than deaths","There are more deaths than births","Many people move out","There are fewer births"],"Growth = births − deaths (plus people moving in − people moving out)."]]});
+/* ---------- Isla Daigdig (Earth & Space) ---------- */
+A8("E1",{w:[["Habitable zone","The region around a star where a planet could have liquid water.","Earth is in the Sun’s habitable zone."],["Atmosphere","The layer of gases around a planet.","Earth’s air is mostly nitrogen and oxygen."],["Orbit","The path of a planet around a star.","Earth takes one year to orbit the Sun."]],
+ r:[["At sea level, water boils at ___ °C and freezes at ___ °C.",["100 and 0","0 and 100","37 and 0","50 and −50"],"Liquid water exists between 0 °C and 100 °C at sea level."],
+  ["Earth gets its light and heat mainly from…",["The Sun","The Moon","Earth’s core","Other stars"],"The Sun is the main source of energy for Earth’s surface."]]});
+A8("E2",{w:[["Greenhouse effect","Gases in the air trap heat and keep Earth warm.","A blanket keeps you warm at night."],["Radiation","Energy that travels as waves, like light and heat.","You feel the heat of a fire from a distance."],["Greenhouse gas","A gas that traps heat: carbon dioxide, methane, water vapor.","Carbon dioxide from vehicles."]],
+ r:[["A car parked in the sun with its windows closed gets very hot inside because…",["Sunlight comes in and the heat is trapped","The engine is still running","Cold air is sucked out","The seats make heat"],"Light passes through the glass, warms the inside, and the heat cannot easily escape."],
+  ["The air is mostly made of…",["Nitrogen","Oxygen","Carbon dioxide","Hydrogen"],"Air is about 78% nitrogen, 21% oxygen and small amounts of other gases."]]});
+A8("E3",{w:[["Tectonic plate","A huge moving piece of Earth’s outer shell.","The Philippine Sea Plate."],["Subduction","One plate sinking under another.","Along the Philippine Trench, east of Mindanao."],["Volcano","An opening where molten rock reaches the surface.","Mayon and Taal."]],
+ r:[["Earth’s layers from the outside in are…",["Crust, mantle, core","Core, mantle, crust","Mantle, crust, core","Crust, core, mantle"],"The thin crust is on top of the thick mantle, with the core at the center."],
+  ["The Philippines is an…",["Archipelago (a group of islands)","Continent","Peninsula","Single large island"],"The Philippines has more than 7,000 islands."]]});
+A8("E4",{w:[["Landform","A natural feature of Earth’s surface.","Mountains, plains and valleys."],["Mountain range","A chain of mountains.","The Sierra Madre along eastern Luzon."],["Watershed","The land area that drains rain into one river or lake.","The La Mesa watershed that supplies Metro Manila."]],
+ r:[["The highest mountain in the Philippines is…",["Mount Apo","Mount Mayon","Mount Pinatubo","Mount Pulag"],"Mount Apo in Mindanao is about 2,954 m high; Mount Pulag is the highest in Luzon."],
+  ["Which side of Luzon faces the Pacific Ocean?",["East","West","North only","South only"],"The Pacific is east of Luzon; the West Philippine Sea is to the west."]]});
+A8("E5",{w:[["Mineral","A natural, non-living solid with a definite make-up.","Quartz and gold."],["Rock","A solid made of one or more minerals.","Granite and limestone."],["Sediment","Small bits of rock, sand or shells carried by water or wind.","Sand on a riverbank."]],
+ r:[["Which of these is a mineral?",["Quartz","Wood","Plastic","Glass bottle"],"Quartz is natural, non-living and has a definite composition. The others are not minerals."],
+  ["Lava is…",["Molten rock that reaches Earth’s surface","Hot water from the ocean","Melted ice","Smoke from a volcano"],"Molten rock is called magma underground and lava once it comes out."]]});
+A8("E6",{w:[["Fault","A crack in Earth’s crust where rocks move.","The West Valley Fault in Metro Manila."],["Landslide","Rocks and soil sliding down a slope.","Hillsides giving way after days of heavy rain."],["Erosion","Soil and rock being carried away by water, wind or ice.","Muddy brown rivers after a storm."]],
+ r:[["During an earthquake indoors, you should…",["Drop, cover and hold on","Run outside right away","Use the elevator","Stand near the windows"],"Protect your head under a sturdy table until the shaking stops."],
+  ["Rain that cannot soak into the ground…",["Runs off over the surface","Disappears","Turns into rock","Freezes"],"Runoff flows downhill and can carry soil with it."]]});
+A8("E7",{w:[["Weathering","Breaking rocks into smaller pieces.","Roots cracking a concrete sidewalk."],["Erosion","Moving the broken pieces away.","Waves washing away a beach."],["Deposition","Dropping sediment in a new place.","A river leaving sand at its mouth."]],
+ r:[["Which can break rocks into smaller pieces?",["Plant roots growing in cracks","Moonlight","Sound from a radio","Painting the rock"],"Growing roots push cracks wider: this is weathering."],
+  ["A river slows down where it meets the sea. What happens to the sand it carries?",["It settles to the bottom (deposition)","It dissolves completely","It floats away into the sky","It turns into salt"],"Slow water cannot carry as much sediment, so the sand drops and builds up."]]});
+A8("E8",{w:[["Tropical cyclone","A large rotating storm that forms over warm seas.","A typhoon entering the Philippine Area of Responsibility."],["Storm surge","Sea water pushed onto land by a strong typhoon.","The surge of Typhoon Yolanda in 2013."],["Evacuation center","A safe place where people stay during a disaster.","A school gym used during a typhoon."]],
+ r:[["Tropical Cyclone Wind Signal No. 5 means…",["The strongest winds are expected","The typhoon is very weak","Only rain, no wind","The storm has passed"],"PAGASA signals go from 1 to 5; Signal No. 5 is for the most destructive winds."],
+  ["Flooding is often worse where…",["Drains are clogged with garbage","Trees are planted","Rivers are cleaned","Houses are raised"],"Blocked drains stop rainwater from flowing away."]]});
+A8("E9",{w:[["Heat index","How hot it feels when humidity is added to the temperature.","PAGASA’s daily heat index warnings."],["Humidity","The amount of water vapor in the air.","Sticky, muggy air before a rain."],["Heat stroke","A life-threatening condition when the body cannot cool down.","Collapsing after hours in the noon sun."]],
+ r:[["Which helps you cool down on a hot day?",["Drinking water and staying in the shade","Wearing thick dark clothes","Exercising at noon","Drinking only soft drinks"],"Water replaces lost sweat and shade blocks direct sunlight."],
+  ["When water evaporates from a surface, it…",["Takes heat away from that surface","Adds heat to it","Makes it saltier only","Makes it heavier"],"Evaporation uses heat energy, so the surface left behind cools."]]});
+A8("E10",{w:[["Disaster","A hazard that seriously disrupts a community.","A typhoon that floods a whole barangay."],["Preparedness","Actions taken before a disaster to reduce harm.","Barangay evacuation drills."],["Early warning","Alerts given before a hazard strikes.","PAGASA rainfall warnings and emergency text alerts."]],
+ r:[["What is the national emergency hotline in the Philippines?",["911","143","888","123"],"Dial 911 for police, fire and medical emergencies anywhere in the country."],
+  ["During a fire, you should…",["Stay low and get out quickly","Hide under the bed","Use the elevator","Go back for your things"],"Smoke rises, so stay low, and leave by the stairs."]]});
+
+/* ============ v70 · SIKLAB 2.5.0: Activate (prior knowledge) before Engage ============
+   A new 5-minute phase, 🧠 Activate, comes right after Join (the plan becomes 55 minutes):
+   1. Word check (open 'w'): each learner rates the lesson's 3 key words: ✅ I can explain it · 🤔 I’ve heard of it · 🆕 New to me.
+      The projector shows the words; then the class result (no names). Only counts are shown.
+   2. Bridge cards: each word with a simple meaning and an everyday Filipino example, on the TV and the phones.
+      SIKLAB suggests them when 30% or more chose “New to me” for any word.
+   3. Warm-up recall: 2 quick questions from earlier lessons or Junior High science. Learners answer on their own,
+      then see the answer and the reason at once. No penalty: they count only as participation.
+   Learners' ratings go to lqp/{code}/{uid}/w/{0..2} (new Realtime Database rule). The warm-up answers use the existing
+   answer path (a/{q}/1) as extra questions in the session plan. */
+LQ7.PH.splice(1,0,['act','🧠','Activate',5]);
+{const f=lq7Plan0;lq7Plan0=function(){return Object.assign({act:5},f.apply(this,arguments));};}
+const LQ70={L:[['✅','I can explain it'],['🤔','I’ve heard of it'],['🆕','New to me']]};
+/* the session plan: the warm-up questions are added at the end of the question list (role 'rec') */
+{const f=lq7Plan;lq7Plan=function(l){const p=f.apply(this,arguments);const D=LQ8D[l&&l.id];if(D)(D.r||[]).forEach((x,i)=>{p.qr[p.qs.length]='rec';p.qs.push({k:'r:'+l.id+'|'+i,o:shuffle([0,1,2,3])});});return p;};}
+{const f=lq7Q;lq7Q=function(l,item){if(item&&l&&String(item.k||'').indexOf('r:')===0){const k=item.k.slice(2).split('|');const D=LQ8D[k[0]];const x=D&&(D.r||[])[+k[1]];if(!x)return null;const o=item.o||[0,1,2,3];
+  return {q:x[0],o:o.map(j=>x[1][j]),a:o.indexOf(0),f:x[2],hint:'',kind:'recall',tag:'warm-up'};}return f.apply(this,arguments);};}
+const lq70Rec=m=>{const qr=m.qr||{};return Object.keys(qr).filter(k=>qr[k]==='rec').map(Number).sort((a,b)=>a-b);};
+const lq70Words=m=>((LQ8D[m.l]||{}).w)||[];
+function lq70WStats(m,P){const W=lq70Words(m);const out=W.map(()=>[0,0,0]);let all=0;Object.values(P||{}).forEach(p=>{const w=p.w||{};let k=0;W.forEach((x,i)=>{const v=w[i];if(v!=null&&v>=0&&v<=2){out[i][v]++;k++;}});if(W.length&&k===W.length)all++;});return {out,all};}
+const lq70Pct=(c,i)=>{const t=c[0]+c[1]+c[2];return t?Math.round(c[i]/t*100):0;};
+function lq70Bar(c){return '<span class="q8g">'+[0,1,2].map(i=>'<i class="c'+i+'" style="width:'+lq70Pct(c,i)+'%"></i>').join('')+'</span>';}
+function lq70Cards(m){return '<div class="q8cards">'+lq70Words(m).map(x=>'<div class="q8card"><b>'+esc(x[0])+'</b><p>'+esc(x[1])+'</p><small>e.g. '+esc(x[2])+'</small></div>').join('')+'</div>';}
+function lq70Sug(m,P){const s=lq70WStats(m,P);let best=-1,bp=0;s.out.forEach((c,i)=>{const p=lq70Pct(c,2);if(p>bp){bp=p;best=i;}});return {need:bp>=30,p:bp,w:best>=0?lq70Words(m)[best][0]:''};}
+/* ---------- the stage (projector, TV and the teacher's preview) ---------- */
+function lq70Stage(m,P,role){const l=lsnById(m.l);const n=Object.keys(P||{}).length;const W=lq70Words(m);const tm='<span class="q7tmr" id="'+(role==='ctl'?'q7tmc':'q7tm')+'"></span>';
+ const leg='<div class="q8leg">'+LQ70.L.map((x,i)=>'<span class="c'+i+'">'+x[0]+' '+x[1]+'</span>').join('')+'</div>';
+ if(m.st==='w'){const s=lq70WStats(m,P);return '<div class="q7q"><span class="q7tag">🧠 ACTIVATE · what do you already know?</span><h2>Rate each word on your phone.</h2></div><div class="q8words">'+W.map(x=>'<div>'+esc(x[0])+'</div>').join('')+'</div>'+leg+'<div class="q7cnt"><b>'+s.all+'</b> / '+n+' rated'+tm+'</div>';}
+ if(m.st==='wr'){const s=lq70WStats(m,P);return '<div class="q7q"><span class="q7tag">🧠 WHAT OUR CLASS ALREADY KNOWS</span><h2>Our starting point</h2></div><div class="q8wr">'+W.map((x,i)=>'<div><b>'+esc(x[0])+'</b>'+lq70Bar(s.out[i])+'<em>'+lq70Pct(s.out[i],2)+'% new</em></div>').join('')+'</div>'+leg;}
+ if(m.st==='b')return '<div class="q7q"><span class="q7tag">📖 BRIDGE CARDS · words we need today</span></div>'+lq70Cards(m);
+ if(m.st==='r1'||m.st==='rr'){const Q=lq7Q(l,(m.qs||[])[m.qi]);if(!Q)return '';const R=lq70Rec(m);const j=R.indexOf(m.qi);
+  return '<div class="q7q"><span class="q7tag">🧠 WARM-UP '+(j+1)+' of '+R.length+' · no penalty</span><h2>'+esc(Q.q)+'</h2></div>'+(m.st==='r1'?lq7Opts(Q)+'<div class="q7cnt"><b>'+lq7Votes(P,m.qi,1).n+'</b> / '+n+' answered'+tm+'</div>':lq7Bars(l,m,P,m.qi,true,false)+'<div class="q7exp"><b>Why:</b> '+esc(Q.f)+'</div>');}
+ return '';}
+{const f=lq7Stage;lq7Stage=function(m,P,role){const h=f.apply(this,arguments);if(!m||m.ph!=='act'||m.pz)return h;return h.replace('<div class="q7sb"></div>','<div class="q7sb">'+lq70Stage(m,P,role)+'</div>');};}
+/* ---------- the teacher's command center ---------- */
+Object.assign(A,{
+ lq70WClose:()=>{lq7Step({st:'wr',open:'',dur:0});},
+ lq70B:()=>{lq7Step({st:'b',qi:-1,open:'',dur:0});},
+ lq70R:d=>{const m=LQ7T.m,R=lq70Rec(m),j=+d.j||0;const qi=R[j];if(qi==null){lq7Go('engage');return;}lq7Step({st:'r1',qi,open:qi+'-1',dur:LQ7.VOTE});},
+ lq70RC:()=>{lq7Step({st:'rr',open:'',dur:0});}});
+{const f=lq7Go;lq7Go=function(ph){if(ph!=='act')return f.apply(this,arguments);const m=LQ7T.m;if(!m)return;const o={ph:'act',st:lq70Words(m).length?'w':'b',qi:-1,dur:lq70Words(m).length?60:0,open:lq70Words(m).length?'w':'',fx:0,it:0};if(!m.t1)o.t1=Date.now();lq7Step(o);};}
+{const f=lq7Ctl;lq7Ctl=function(m,l,deck,P){const r=f.apply(this,arguments);
+ if(m.ph==='join')r.act=String(r.act||'').replace('▶ Start: Engage','▶ Start: Activate').replace('data-p="engage"','data-p="act"');
+ if(m.ph!=='act')return r;
+ const n=Object.keys(P||{}).length,W=lq70Words(m),R=lq70Rec(m);const panel=(t,b,cls)=>'<div class="q7pan'+(cls?' '+cls:'')+'"><div class="q7pt">'+t+'</div>'+b+'</div>';const notes=t=>panel('📝 TEACHING NOTES (only you see this)','<div class="q7note">'+t+'</div>','notes');
+ const s=lq70WStats(m,P),sug=lq70Sug(m,P);const wsum='<div class="q8ws">'+W.map((x,i)=>'<div><b>'+esc(x[0])+'</b>'+lq70Bar(s.out[i])+'<small>✅ '+s.out[i][0]+' · 🤔 '+s.out[i][1]+' · 🆕 '+s.out[i][2]+'</small></div>').join('')+'</div>';
+ const next=j=>R[j]!=null?B7('lq70R','▶ Warm-up question '+(j+1),'green',' data-j="'+j+'"'):'';const toE=(cls,lab)=>B7('lq7GoP',lab||'▶ Next: Engage',cls,' data-p="engage"');
+ let side='',act='';
+ if(m.st==='w'){side=panel('📊 WORD CHECK','<div class="q7big"><b>'+s.all+'</b> / '+n+' rated</div>'+wsum)+notes('Each learner rates the words on their own. Nobody sees names. Use the result to decide how much background to give before Engage.');act=B7('lq70WClose','⏹ Close the word check','green');}
+ else if(m.st==='wr'){side=panel('📊 WORD CHECK',wsum)+panel('🧭 RECOMMENDED NEXT STEP','<div class="q7sug '+(sug.need?'mini':'rev')+'">'+(sug.need?'<b>'+sug.p+'% are new to “'+esc(sug.w)+'”.</b> Show the bridge cards first (about 1–2 minutes).':'<b>Most learners know these words.</b> Go to the warm-up. You can still show the bridge cards.')+'</div>')+notes('The projector shows the class result without names.');
+  act=sug.need?B7('lq70B','📖 Show the bridge cards','green')+next(0).replace('gbtn green','gbtn dark')+toE('dark','⏭ Skip to Engage'):next(0)+B7('lq70B','📖 Bridge cards','dark')+toE('dark','⏭ Skip to Engage');
+  if(!R.length)act=act.replace(toE('dark','⏭ Skip to Engage'),toE(sug.need?'dark':'green'));}
+ else if(m.st==='b'){side=panel('📊 WORD CHECK',wsum)+notes('Read each card aloud. Ask one learner for another everyday example of each word. Keep it short: the lesson itself explains the ideas.');act=next(0)+toE(R.length?'dark':'green',R.length?'⏭ Skip to Engage':'▶ Next: Engage');}
+ else if(m.st==='r1'||m.st==='rr'){const Q=lq7Q(l,(m.qs||[])[m.qi]);const j=R.indexOf(m.qi);const x=lq7Votes(P,m.qi,1);
+  const perf=Q?Q.o.map((o,i)=>{const p=x.n?Math.round(x.c[i]/x.n*100):0;return '<div class="q7pf'+(i===Q.a?' ok':'')+'"><b>'+LQ7.L[i]+'</b><span>'+esc(lq7Strip(o)).slice(0,70)+(i===Q.a?' ✓':'')+'</span><i style="--w:'+p+'%"></i><em>'+p+'%</em></div>';}).join(''):'';
+  side=panel('📊 RESPONSES','<div class="q7big"><b>'+x.n+'</b> / '+n+' answered</div>')+panel('👀 CLASS RESULT'+(m.st==='rr'?'':' (only you see the answer)'),perf)+notes(m.st==='r1'?'Warm-up from earlier lessons or Junior High. No penalty. If many miss it, explain the reason in one or two sentences before Engage.':'<b>Why:</b> '+esc(Q?Q.f:''));
+  act=m.st==='r1'?B7('lq70RC','⏹ Close and show the answer','green'):(R[j+1]!=null?next(j+1)+B7('lq70B','📖 Bridge cards','dark')+toE('dark','⏭ Skip to Engage'):toE('green')+B7('lq70B','📖 Bridge cards','dark'));}
+ r.side=side+r.side;r.act=act;return r;};}
+/* ---------- the learner's phone ---------- */
+A.lq70Rate=d=>{const m=LQ7L.m;if(!m||m.open!=='w')return;const i=+d.i,v=+d.v;const me=LQ7L.my;me.w=me.w||{};const prev=me.w[i];me.w[i]=v;sfx('tap');buzz(15);render();lq7Send('w/'+i,v).catch(()=>{me.w[i]=prev;render();});};
+function lq70Phone(m){const l=lsnById(m.l),me=LQ7L.my||{},W=lq70Words(m);
+ if(m.st==='w'){const w=me.w||{};const done=W.every((x,i)=>w[i]!=null);
+  return lq7Do('Rate each word on your own. Be honest: it is not graded, it helps your teacher.')+'<div class="q8lw">'+W.map((x,i)=>'<div class="q8wq"><b>'+esc(x[0])+'</b><div class="q8wb">'+LQ70.L.map((y,v)=>'<button class="q8wv c'+v+(w[i]===v?' on':'')+'" data-act="lq70Rate" data-i="'+i+'" data-v="'+v+'" aria-pressed="'+(w[i]===v)+'"><span>'+y[0]+'</span>'+y[1]+'</button>').join('')+'</div></div>').join('')+'</div><p class="q7hint">'+(done?'Sent ✓ You can change a rating until your teacher closes the word check.':'Tap one choice for each word.')+'</p>';}
+ if(m.st==='wr')return lq7Do('Look at the screen: this is what our class already knows.')+'<div class="q7wait"><div class="e">📊</div><h2>Thanks!</h2><p>Your teacher is looking at the class result.</p></div>';
+ if(m.st==='b')return lq7Do('Read along with your teacher.')+'<div class="q8lcards">'+lq70Cards(m)+'</div>';
+ if(m.st==='r1'||m.st==='rr'){const Q=lq7Q(l,(m.qs||[])[m.qi]);if(!Q)return '';const R=lq70Rec(m),j=R.indexOf(m.qi);const pick=(((me.a||{})[m.qi])||{})[1];const lab='🧠 Warm-up '+(j+1)+' of '+R.length+' · no penalty';
+  if(m.st==='r1')return lq7Do('Answer on your own. There is no penalty for a wrong answer.')+'<div class="q7lq"><div class="q7lab">'+lab+'<span id="q7tm"></span></div><h2>'+esc(Q.q)+'</h2><div class="q7lo">'+Q.o.map((o,i)=>'<button class="q7o'+(pick===i?' on':'')+'" data-act="lq7Vote" data-v="1" data-k="'+i+'"><b>'+LQ7.L[i]+'</b><span>'+esc(lq7Strip(o))+'</span></button>').join('')+'</div><p class="q7hint">'+(pick!=null?'Locked in: <b>'+LQ7.L[pick]+'</b>. You can change it until your teacher closes it.':'Tap your answer.')+'</p></div>';
+  const ok=pick===Q.a;return lq7Do('Read the reason. Keep it in mind for today’s lesson.')+'<div class="q8res '+(pick==null?'q8no':ok?'q8ok':'q8x')+'">'+(pick==null?'You did not answer this one.':ok?'✅ You got it!':'Not yet. That is okay: this was a warm-up.')+'</div><div class="q7lq"><div class="q7lab">'+lab+'</div><h2>'+esc(Q.q)+'</h2><div class="q7lo">'+Q.o.map((o,i)=>'<div class="q7o ro'+(i===Q.a?' ok':'')+(pick===i&&i!==Q.a?' my':'')+'"><b>'+LQ7.L[i]+'</b><span>'+esc(lq7Strip(o))+(i===Q.a?' ✓':'')+'</span></div>').join('')+'</div><div class="q7exp"><b>Why:</b> '+esc(Q.f)+'</div></div>';}
+ return '';}
+{const f=vLq7;vLq7=function(){const h=f.apply(this,arguments);const m=LQ7L.m;if(!m||m.ph!=='act'||m.gone||m.pz)return h;return h.replace('<div class="q7pb"></div>','<div class="q7pb">'+lq70Phone(m)+'</div>');};XVIEW.lq=()=>vLq7();}
+/* ---------- results: the Activate data in the saved record and in analytics ---------- */
+{const f=lq7Record;lq7Record=function(){const rec=f.apply(this,arguments);try{const m=LQ7T.m,l=lsnById(m.l),P=LQ7T.P;const s=lq70WStats(m,P);
+ rec.act={w:lq70Words(m).map((x,i)=>({t:x[0],c:s.out[i]})),r:lq70Rec(m).map(qi=>{const Q=lq7Q(l,m.qs[qi]);const v=lq7Votes(P,qi,1);return {q:lq7Strip(Q?Q.q:'').slice(0,160),n:v.n,ok:Q?v.c[Q.a]:0};})};}catch(e){}return rec;};}
+{const f=vLqA;vLqA=function(){const h=f.apply(this,arguments);const U=UI.lq7a||{},list=UI.lq7h||[];const rec=U.rec||(U.i!=null?list[U.i]:list[0]);if(!rec||!rec.act)return h;
+ const a=rec.act,used=(a.w||[]).some(x=>(x.c||[]).some(Boolean))||(a.r||[]).some(x=>x.n);if(!used)return h;
+ const p='<div class="panel plain"><div class="shead">🧠 ACTIVATE (prior knowledge)</div>'+(a.w||[]).map(x=>{const c=x.c||[0,0,0],t=c[0]+c[1]+c[2];const pc=i=>t?Math.round(c[i]/t*100):0;return '<div class="q7aq"><div><b>'+esc(x.t)+'</b></div><div class="q7ag"><span>✅ '+pc(0)+'%</span><span>🤔 '+pc(1)+'%</span><span>🆕 <b>'+pc(2)+'%</b></span></div></div>';}).join('')+
+  (a.r||[]).map((x,i)=>'<div class="q7aq"><div><b>Warm-up '+(i+1)+'</b><br>'+esc(x.q)+'</div><div class="q7ag"><b>'+(x.n?Math.round(x.ok/x.n*100):0)+'%</b> ('+x.ok+'/'+x.n+')</div></div>').join('')+'</div>';
+ const k='<div class="panel plain"><div class="shead">❓ QUESTION BY QUESTION';return h.indexOf(k)>=0?h.replace(k,p+k):h+p;};}
+if(window.__T)Object.assign(window.__T,{LQ70,lq70WStats,lq70Rec,lq70Stage,lq70Phone,lq7PlanW:l=>lq7Plan(l),lq7QW:(l,i)=>lq7Q(l,i),lsnByIdW:id=>lsnById(id)});
+
+/* ============ v71 · SIKLAB 2.5.1: every question now belongs to its own lesson ============
+   The question bank was grouped by unit (for example “Solutions”), so a lesson's Live Quest and its Adventure stage
+   could ask about other lessons of the same unit (the Solutions lesson showed questions on storing chemicals and
+   diluting acids). Every item now carries its lesson (QL71). Live Quest and each lesson's own Adventure stage use only
+   that lesson's items (if a lesson has too few, items from lessons taught BEFORE it on the same island are added,
+   never later ones). Stages that mixed several lessons get their own banks. Reviews and bosses that cover a whole
+   quarter are unchanged. */
+/* ---------- new question-bank items, added at the END of each topic so existing question keys do not change ---------- */
+const QB71=[
+ /* P7 · applications of Archimedes’ and Pascal’s principles */
+ ['p_fluid','P7',['A hydraulic car lift at a vulcanizing shop works because of…','Pascal’s principle','Archimedes’ principle','Bernoulli’s principle','Newton’s third law','A small force on a small piston makes equal pressure that lifts the car on a big piston.']],
+ ['p_fluid','P7',['A fishing banca can carry more cargo before sinking when it…','Has a bigger hull that can push aside more water','Is painted a lighter color','Has a shorter mast','Sails at night','More displaced water means more buoyant force, so it can hold more weight.']],
+ /* P3 · rotation in human movement and ergonomic design */
+ ['p_motion','P3',['A diver tucks into a ball to spin faster, then stretches out before entering the water. Stretching out…','Slows the spin','Speeds up the spin','Has no effect on the spin','Stops gravity','Spreading mass away from the axis increases rotational inertia, so the spin slows.']],
+ ['p_motion','P3',['Why are door levers easier than round knobs for people with weak hands?','The longer handle gives more torque for the same force','Levers are lighter','Round knobs have no axis','Levers remove friction','A longer lever arm means less force is needed to make the same turning effect.']],
+ /* P12 · innovations: soundproofing, amplifiers, LEDs, holograms, lasers */
+ ['p_ls','P12',['Why do LED bulbs last longer and use less energy than incandescent bulbs?','They change most of their energy into light, not heat','They use a hotter filament','They need more electricity to start','They work only in daylight','LEDs make light directly from electronics, so little energy is lost as heat.']],
+ ['p_ls','P12',['A laser pointer’s light is special because it is…','One color, in a narrow beam that spreads very little','Many colors spread in all directions','Invisible sound','Made of heat only','Laser light is a narrow, single-color beam, useful in scanners, surgery and fiber optics.']],
+ ['p_ls','P12',['Egg-crate foam on a studio wall reduces echoes because it…','Absorbs sound instead of reflecting it','Makes sound travel faster','Turns sound into light','Amplifies the voice','Soft, uneven surfaces absorb sound energy, so less bounces back.']],
+ ['p_ls','P12',['A hearing aid helps a person hear by…','Amplifying sounds before they reach the ear','Blocking all sound','Changing sound into light','Making sounds lower in pitch only','A hearing aid is a tiny amplifier: it picks up sound and makes it louder.']],
+ ['p_ls','P12',['Which innovation uses a laser to read information?','A barcode scanner at the grocery','A loudspeaker','A soundproof wall','A megaphone','The scanner’s laser reflects off the black and white bars, and a sensor reads the pattern.']],
+ ['p_ls','P12',['Double-glazed windows (two panes with a gap) help a classroom near a highway because they…','Reduce the sound that passes through','Make sounds louder inside','Let in more noise','Reflect light into the room','The gap between the panes reduces how much sound passes through: a soundproofing innovation.']],
+ /* C6 · equations of photosynthesis and respiration */
+ ['c_react','C6',['In 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, how many carbon atoms are on each side?','6','1','12','18','6CO₂ has 6 carbon atoms and C₆H₁₂O₆ also has 6: the equation is balanced for carbon.']],
+ ['c_react','C6',['Photosynthesis and cellular respiration are related because…','The products of one are the reactants of the other','They both happen only in animals','They both use nitrogen','They both make glucose','Photosynthesis makes glucose and O₂; respiration uses them and returns CO₂ and water.']],
+ /* C7 · metabolism */
+ ['c_react','C7',['Breaking down glucose to release energy is an example of…','Catabolism','Anabolism','Photosynthesis','Dissolving','Catabolism breaks large molecules into smaller ones and releases energy.']],
+ ['c_react','C7',['Your body builds glycogen from glucose to store energy. This is…','Anabolism','Catabolism','Combustion','Evaporation','Anabolism builds larger molecules from smaller ones and uses energy.']],
+ ['c_react','C7',['Why does a high fever become dangerous?','Very high temperatures can stop enzymes from working properly','Fever makes enzymes work forever','Fever stops all metabolism at once','Enzymes need fever to work','Enzymes work best near 37 °C; too much heat can change their shape.']],
+ ['c_react','C7',['Which is the main purpose of metabolism?','To get energy and to build and repair the body','To make the body heavier','To stop cells from dividing','To keep food in the stomach','Metabolism provides energy and the building blocks for growth and repair.']],
+ ['c_react','C7',['After a meal, your body stores extra glucose as…','Glycogen in the liver and muscles','Oxygen in the lungs','Salt in the blood','Water in the bones','Storing glucose as glycogen is anabolism; breaking it down later is catabolism.']],
+ /* C9 · safe handling, storage and disposal of chemicals */
+ ['c_sol','C9',['Why should you never store a chemical in a soft-drink bottle?','Someone could mistake it for a drink and be poisoned','The bottle will melt right away','It makes the chemical stronger','Soft-drink bottles are too small','Keep chemicals in their original labeled containers so no one drinks them by mistake.']],
+ ['c_sol','C9',['A bottle shows a corrosion pictogram (liquid eating a hand and metal). It means the chemical…','Can burn skin and damage metals','Is safe to touch','Glows in the dark','Is only flammable','Corrosive chemicals destroy skin and metal: wear gloves and goggles.']],
+ ['c_sol','C9',['Before using a chemical in the lab, the FIRST thing to do is…','Read the label and safety instructions','Smell it directly','Mix it with water','Taste a small amount','The label tells you the hazards, the protective gear needed and first aid.']],
+ ['c_sol','C9',['Leftover paint thinner should be disposed of by…','Bringing it to a hazardous-waste collection point','Pouring it down the sink','Burying it in the garden','Throwing it into a canal','Solvents poison water and soil; they need special disposal.']],
+ ['c_sol','C9',['Which protective gear should you wear when handling a strong acid?','Goggles and gloves','Sunglasses only','Slippers','A paper mask only','Goggles protect the eyes and gloves protect the skin from splashes.']],
+ ['c_sol','C9',['Flammable liquids like alcohol and LPG canisters should be stored…','Away from heat, flames and direct sunlight','Next to the stove','Inside a hot car','Beside an electric heater','Heat and flames can ignite flammable vapors.']],
+ /* C10 · salt and plant growth investigation */
+ ['c_sol','C10',['In the salt-and-plant investigation, what is the dependent variable?','The growth of the plant (for example, its height)','The amount of salt','The type of pot','The amount of sunlight','The dependent variable is what you measure to see the effect of the salt.']],
+ ['c_sol','C10',['Which should stay the SAME in every set-up of the salt investigation?','The type of plant, the pot size and the amount of water','The amount of salt','The plant’s growth','The results','Controlled variables are kept the same so only the salt changes.']],
+ ['c_sol','C10',['A plant watered with very salty water wilts within days. The best explanation is…','Water leaves the root cells by osmosis','Salt is food for the plant','The plant got too much water','Salt makes the soil colder','Salty water outside the roots draws water out of the plant’s cells.']],
+ ['c_sol','C10',['Pots with 0 g, 5 g, 10 g and 20 g of salt per liter are watered for two weeks. You would most likely see…','Poorer growth as the salt increases','Better growth with more salt','No difference at all','Only the 0 g pot dies','More salt makes it harder for roots to take in water.']],
+ ['c_sol','C10',['A good hypothesis for the salt investigation is…','If more salt is added to the water, the plant will grow less','Plants are green','Salt is white','Water is wet','A hypothesis is a testable “if… then…” prediction about the variables.']],
+ ['c_sol','C10',['Why measure the plants on the same days for every set-up?','So the results can be compared fairly','To make the plants grow faster','To use less salt','It does not matter when you measure','Measuring at the same times keeps the test fair.']],
+ /* B7 · immune system and vaccines */
+ ['b_organ','B7',['Which part of the lymphatic system filters lymph and traps germs?','Lymph nodes','Kidneys','Lungs','Stomach','Lymph nodes are packed with white blood cells that catch germs.']],
+ ['b_organ','B7',['Why do some vaccines need a booster dose?','To refresh and strengthen the immune memory','Because the first dose was a mistake','To cure the disease after infection','To make the vaccine taste better','Boosters remind the immune system so protection stays strong.']],
+ ['b_organ','B7',['A vaccine is safe to give because the germ in it is…','Weakened, killed or only a harmless part','At full strength','Always alive and active','Mixed with antibiotics only','It can train the immune system without causing the full disease.']],
+ ['b_organ','B7',['Getting vaccinated also protects babies too young for some vaccines because…','Fewer people can pass the germ to them (herd immunity)','Babies absorb the vaccine through the air','Vaccines change the weather','Germs avoid babies','When most people are immune, the germ has fewer ways to spread.']],
+ /* B8 · weather, climate and climate change */
+ ['b_eco','B8',['“It is raining hard in Manila this afternoon” describes…','Weather','Climate','Climate change','Season length','Weather is the condition of the air over a short time.']],
+ ['b_eco','B8',['Which is evidence of climate change, not just weather?','Average temperatures rising over several decades','One very hot day in April','A rainy afternoon','A cool morning in Baguio','Climate change is a long-term shift seen over decades, not one day.']],
+ /* B9 · biological responses to climate change */
+ ['b_eco','B9',['Fish moving to deeper, cooler water as the sea warms is an example of…','A range shift','Coral bleaching','Pollination','Hibernation','Organisms move to places where conditions still suit them.']],
+ ['b_eco','B9',['A tree that now flowers weeks earlier than it did 30 years ago shows…','A change in timing caused by a warmer climate','That the tree is dying','That trees cannot respond to climate','A higher sea level','Shifts in the timing of flowering and breeding are responses to climate change.']],
+ ['b_eco','B9',['Mosquitoes that carry dengue are now found in higher, cooler towns. This shows…','Organisms spreading to new places as it warms','That mosquitoes like snow','That climate is not changing','A decrease in temperature','Warming lets some species move uphill into places that used to be too cold.']],
+ ['b_eco','B9',['Why do scientists record the same species in the same place every year?','To detect how living things respond to a changing climate','To make the species famous','To stop the species from moving','To change the weather','Long-term records show trends that a single visit cannot.']],
+ ['b_eco','B9',['Corals that stay bleached for too long…','Can starve and die','Grow faster','Turn into rocks immediately','Become plants','Without their algae, corals lose most of their food.']],
+ ['b_eco','B9',['More acidic seawater from absorbed CO₂ makes it harder for…','Shellfish and corals to build their shells and skeletons','Fish to see','Seaweed to float','Sharks to swim','Acidification reduces the carbonate that shell-building animals need.']],
+ /* B12 · effects of overpopulation */
+ ['b_eco','B12',['Which is a LOCAL effect of overpopulation in Metro Manila?','Heavy traffic and crowded housing','Melting glaciers','A bigger ozone layer','More forests in the city','Many people in a small area strain roads, housing and services.']],
+ ['b_eco','B12',['Which is a GLOBAL effect of a growing world population?','More demand for food, water and energy','Fewer people needing food','Cleaner air everywhere','Less use of land','More people worldwide need more resources.']],
+ ['b_eco','B12',['A barangay’s population doubles but its garbage collection stays the same. A likely result is…','More uncollected garbage and clogged canals','Cleaner streets','Fewer floods','Less waste','Services that do not grow with the population get overwhelmed.']],
+ ['b_eco','B12',['To evaluate a claim about overpopulation, you should first…','Check where the data came from (for example, PSA or the UN)','Believe the first post you read','Ask a friend’s opinion only','Ignore the numbers','Reliable secondary sources give data you can check.']],
+ /* E7 · human modification of landscapes */
+ ['e_haz','E7',['Neolithic people in the Philippines first changed the land mainly by…','Clearing forests for farming and settlements','Building skyscrapers','Making airports','Digging subways','Early farming communities cleared and shaped land for crops.']],
+ ['e_haz','E7',['Building a dam across a river changes the landscape by…','Creating a reservoir and changing the river’s flow downstream','Making the river disappear everywhere','Raising mountains','Turning the river into salt water','Dams store water and change how much sediment and water flow downstream.']],
+ ['e_haz','E7',['Quarrying on a hillside can…','Reshape the hill and increase the risk of landslides','Make the hill taller','Plant new trees','Stop all erosion','Removing rock and soil changes the slope and weakens it.']],
+ ['e_haz','E7',['Converting mangroves into fishponds changes coastlines because…','Shores lose the roots that hold sediment and block waves','Fishponds make the sea calmer everywhere','Mangroves cause erosion','Fish build new land','Without mangroves, coasts erode faster and storm surges reach farther.']],
+ ['e_haz','E7',['Which is the best secondary source to see how a river changed since 1950?','Old maps compared with recent satellite images','A guess from a neighbor','A cartoon','A weather forecast','Comparing maps and images over time shows real changes.']],
+ ['e_haz','E7',['Too much groundwater pumping in parts of Bulacan and Metro Manila has caused…','The land to sink (subsidence)','The land to rise','New volcanoes','More mountains','Removing water from underground lets the land compact and sink.']],
+ ['e_haz','E7',['Straightening and lining a river with concrete usually makes floods downstream…','Faster and stronger','Disappear completely','Slower and smaller','Colder','Water flows faster in smooth channels, so floods arrive quicker downstream.']],
+ ['e_haz','E7',['The Banaue rice terraces show that people…','Shaped steep mountain slopes into flat steps for farming','Built cities underwater','Flattened whole mountains with machines','Created new islands','The terraces are a famous example of people modifying landforms for farming.']]
+];
+/* ---------- new true/false banks for stages that mixed several lessons ---------- */
+const XTF71={
+ x_elsafe:[['Plugging many appliances into one outlet can overheat the wires.',1,'Overloading draws too much current through one circuit.'],['Rubber and plastic are good conductors.',0,'They are insulators: that is why they cover wires.'],['Water makes it easier for current to pass through your body.',1,'Wet skin lowers resistance, so shocks are worse.'],['You may keep using a cord if only a little copper is showing.',0,'Exposed wire can shock you or start a fire: replace it.'],['A circuit breaker cuts the current when too much flows.',1,'It protects the wires from overheating.'],['To help someone being shocked, pull them away with your bare hands.',0,'First cut the power at the breaker, or use a dry non-conductor.'],['Unplug an appliance before cleaning or repairing it.',1,'No current, no shock.'],['Flying a kite near power lines is safe if the string is dry.',0,'The string can still conduct, and contact can be deadly.'],['Faulty wiring is a common cause of house fires.',1,'Loose or damaged connections can spark and overheat.'],['Pulling a plug out by its cord is the safest way.',0,'Pull the plug by its head; yanking the cord damages it.'],['Damp places like bathrooms need extra care with electrical devices.',1,'Moisture makes shocks more likely.'],['A fuse or breaker that keeps tripping should simply be taped down.',0,'It is warning you of an overload or fault: find the cause.']],
+ x_daily:[['Baking powder makes puto rise by releasing carbon dioxide.',1,'Its acid and baking soda react to make CO₂ bubbles.'],['Burning LPG in the stove is a combustion reaction.',1,'The fuel reacts with oxygen and gives off heat and light.'],['Vinegar removes kettle scale because the acid reacts with the carbonate.',1,'Acid + carbonate → salt + water + CO₂.'],['A yellow, sooty stove flame means complete combustion.',0,'It means incomplete combustion, which can make carbon monoxide.'],['Yeast makes pandesal dough rise by producing carbon dioxide.',1,'Yeast ferments sugar into CO₂ and alcohol.'],['Acidic toilet cleaner is safe to leave on chrome faucets.',0,'Acids react with metals and corrode them.'],['A wet blanket puts out a small pan fire by cutting off oxygen.',1,'Fire needs oxygen; smothering removes it.'],['Burning dry leaves in the yard is a decomposition reaction.',0,'It is combustion: the leaves react with oxygen.'],['Toasting bread changes it chemically.',1,'Browning forms new substances.'],['Using a charcoal stove inside a closed room is safe.',0,'Incomplete combustion makes poisonous carbon monoxide.'],['Hydrogen peroxide bubbling on a wound is a decomposition reaction.',1,'It breaks down into water and oxygen gas.'],['Melting butter in a pan is a chemical reaction.',0,'Melting is a physical change: it is still butter.']],
+ x_phEco:[['Warmer seas can bleach the corals of Tubbataha and Apo Reef.',1,'Heat stress makes corals expel their algae.'],['Sea level rise can push salt water into coastal rice fields.',1,'Salt water makes farmland less productive.'],['Cutting mangroves makes coastal barangays safer from storm surges.',0,'Mangroves reduce waves and surges; cutting them raises risk.'],['Fewer coral reefs mean fewer fish for fisherfolk.',1,'Reefs are nurseries and homes for many fish.'],['Endemic species on small islands are safe from climate change.',0,'With small ranges, they have nowhere else to go.'],['Stronger typhoons can damage forests and reefs.',1,'Strong winds and waves break trees and corals.'],['Longer droughts during El Niño can dry up wetlands.',1,'Less rain lowers water levels in wetlands and rivers.'],['Climate change affects only the sea, not mountain forests.',0,'Mountain species also shift uphill or decline as it warms.'],['Seagrass beds and mangroves are important Philippine coastal ecosystems.',1,'They shelter young fish and protect coasts.'],['Warmer temperatures can let pests and diseases spread to new places.',1,'Many pests survive in areas that used to be too cool.'],['Coral bleaching happens when the sea becomes too cold.',0,'Bleaching is mostly caused by water that is too warm.'],['The Philippines is highly vulnerable because of its long coastlines and many typhoons.',1,'An archipelago in a typhoon belt faces many climate hazards.']]
+};
+/* ---------- new matching / word banks (memory and scramble stages) ---------- */
+const XPAIRS71={
+ x_spin:[['MOMENT OF INERTIA','How hard it is to change an object’s spin'],['TUCK','Pulling arms and legs in to spin faster'],['ANGULAR SPEED','How fast something turns (rad/s)'],['LINEAR SPEED','How fast a point moves along its path (m/s)'],['RADIUS','Distance from the axis to the point'],['ERGONOMICS','Designing tools to fit the human body'],['LEVER ARM','Distance from the pivot to where the force acts'],['STEERING WHEEL','Large wheel that turns the car with less force']],
+ x_apply:[['BUOYANCY','Upward push of a fluid'],['ARCHIMEDES','Buoyant force equals weight of fluid pushed aside'],['PASCAL','Pressure spreads equally in a closed fluid'],['HYDRAULIC','Uses liquid pressure to lift or brake'],['SUBMARINE','Fills or empties tanks to sink or rise'],['LIFE VEST','Adds volume with little weight so you float'],['BALLAST','Weight added to keep a boat steady'],['FLOAT','Device in a toilet tank that rises with water']],
+ x_risk:[['FDA','Registers cosmetics and household hazardous products'],['DENR','Enforces laws on toxic substances and waste'],['RA 9003','Ecological Solid Waste Management Act'],['CHLORAMINE','Toxic gas from mixing bleach and ammonia'],['MERCURY','Toxic metal found in some illegal skin whiteners'],['PHOSPHATES','Detergent chemicals that feed algal blooms'],['CORROSIVE','Can burn skin and eat through metal'],['SACHETS','Small plastic packs that clog canals']],
+ x_saltexp:[['OSMOSIS','Water moves to the saltier side of a membrane'],['CONTROL','The set-up with no salt'],['VARIABLE','A factor that can change in a test'],['WILTING','Drooping when a plant loses water'],['TRIALS','Repeats that make results reliable'],['HYPOTHESIS','A testable prediction'],['SALINITY','How salty water or soil is'],['DATA','Measurements you record']],
+ x_struct:[['VILLI','Finger-like folds that absorb food'],['ALVEOLI','Tiny air sacs for gas exchange'],['ROOT HAIRS','Thin extensions that absorb water'],['NEURON','Long cell that carries signals'],['STOMATA','Leaf pores for gas exchange'],['TRACHEA','Windpipe held open by rings'],['PETALS','Colorful parts that attract pollinators'],['DIAPHRAGM','Muscle that pulls air into the lungs']],
+ x_energy:[['MITOCHONDRIA','Release energy from glucose'],['CHLOROPLAST','Where plants make glucose'],['ATP','The energy molecule cells use'],['GLUCOSE','Sugar that fuels cells'],['CELL MEMBRANE','Lets nutrients into the cell'],['FERMENTATION','Making energy without oxygen'],['LACTIC ACID','Made by muscles short of oxygen'],['RESPIRATION','Glucose + oxygen → energy']],
+ x_form:[['ARCHIPELAGO','A group of islands'],['SUBDUCTION','One plate sinking under another'],['TRENCH','Deep ocean valley where a plate sinks'],['RING OF FIRE','Pacific belt of volcanoes and quakes'],['MAGMA','Melted rock below the surface'],['UPLIFT','Land pushed upward by plate forces'],['VOLCANO','Opening where magma comes out'],['FAULT','Crack where rocks move']]
+};
+/* ---------- sorting stages that did not match their lesson ---------- */
+const SORTS71={
+ power:{bins:[{id:'save',n:'Saves energy',i:'🌱',c:'#38c97f'},{id:'waste',n:'Wastes energy',i:'💸',c:'#ff4f6d'}],items:[
+  {n:'LED bulbs',i:'💡',b:'save',why:'Same light, a fraction of the electricity.'},{n:'Aircon set to 25 °C',i:'❄️',b:'save',why:'Each degree cooler makes the aircon work harder.'},{n:'Air-drying clothes',i:'👕',b:'save',why:'The sun dries for free instead of a dryer.'},
+  {n:'Unplugging chargers',i:'🔌',b:'save',why:'Chargers left plugged in still draw a little power.'},{n:'Opening windows for daylight',i:'🪟',b:'save',why:'Natural light means fewer lamps.'},{n:'Cleaning aircon filters',i:'🧽',b:'save',why:'A clean filter lets the aircon cool with less energy.'},{n:'Electric fan instead of aircon',i:'🌀',b:'save',why:'A fan uses far less power than an aircon.'},
+  {n:'Fridge door left open',i:'🧊',b:'waste',why:'Cold air escapes and the compressor runs nonstop.'},{n:'TV on standby all night',i:'📺',b:'waste',why:'Standby still draws power.'},{n:'Lights on in an empty room',i:'🔆',b:'waste',why:'Light nobody uses is wasted energy.'},
+  {n:'Incandescent bulb',i:'🔥',b:'waste',why:'Most of its energy becomes heat, not light.'},{n:'Long thin extension wire',i:'➰',b:'waste',why:'More resistance turns more energy into heat.'},{n:'Aircon with doors open',i:'🚪',b:'waste',why:'Cool air leaks out and the aircon never rests.'},{n:'Ironing one shirt at a time',i:'👔',b:'waste',why:'The iron reheats again and again; iron in batches.'}]},
+ temp:{bins:[{id:'cool',n:'Cools you down',i:'🥵',c:'#46a6ff'},{id:'warm',n:'Warms you up',i:'🥶',c:'#ff9a3d'},{id:'ctrl',n:'Senses or controls',i:'🧠',c:'#c77dff'}],items:[
+  {n:'Sweating',i:'💦',b:'cool',why:'Evaporating sweat takes heat from the skin.'},{n:'Skin blood vessels widen',i:'😳',b:'cool',why:'More blood near the skin lets heat escape.'},{n:'Resting in the shade',i:'🌳',b:'cool',why:'A behavior that reduces heat gain.'},{n:'Drinking cool water',i:'🥤',b:'cool',why:'Replaces lost sweat and absorbs body heat.'},
+  {n:'Shivering',i:'🥶',b:'warm',why:'Quick muscle contractions make heat.'},{n:'Skin blood vessels narrow',i:'🫥',b:'warm',why:'Less blood near the skin keeps heat inside.'},{n:'Goosebumps',i:'🐔',b:'warm',why:'Tiny muscles raise hairs to trap a little warm air.'},{n:'Putting on a jacket',i:'🧥',b:'warm',why:'A behavior that keeps body heat in.'},{n:'Thyroid hormone speeds up metabolism',i:'🔥',b:'warm',why:'Faster metabolism releases more heat.'},
+  {n:'Hypothalamus',i:'🧠',b:'ctrl',why:'The brain’s thermostat compares body temperature with 37 °C.'},{n:'Temperature receptors in the skin',i:'🖐️',b:'ctrl',why:'They sense heat and cold and send signals.'},{n:'Nerves',i:'⚡',b:'ctrl',why:'They carry fast signals between the brain and the body.'},{n:'Hormones in the blood',i:'🩸',b:'ctrl',why:'The endocrine system sends slower, longer-lasting messages.'}]},
+ resp9:{bins:[{id:'move',n:'Moves (range shift)',i:'🧭',c:'#46a6ff'},{id:'time',n:'Changes timing',i:'📅',c:'#ffc600'},{id:'harm',n:'Stressed or harmed',i:'⚠️',c:'#ff4f6d'}],items:[
+  {n:'Fish move to deeper, cooler water',i:'🐟',b:'move',why:'They follow the temperatures they can live in.'},{n:'Dengue mosquitoes reach higher towns',i:'🦟',b:'move',why:'Warming lets them live farther uphill.'},{n:'Butterflies found higher on mountains',i:'🦋',b:'move',why:'Their comfortable zone moves uphill.'},{n:'Tuna follow cooler waters farther away',i:'🐠',b:'move',why:'Fisherfolk must travel farther to catch them.'},
+  {n:'Trees flower weeks earlier',i:'🌸',b:'time',why:'Warmer seasons shift flowering dates.'},{n:'Birds breed earlier in the year',i:'🐦',b:'time',why:'They respond to warmer, earlier seasons.'},{n:'Frogs call earlier in the rainy season',i:'🐸',b:'time',why:'Breeding follows the changing rains.'},{n:'Mango trees flower at odd times',i:'🥭',b:'time',why:'Shifting dry and wet seasons confuse flowering.'},
+  {n:'Coral bleaching',i:'🪸',b:'harm',why:'Heat stress makes corals expel their algae.'},{n:'More female turtle hatchlings',i:'🐢',b:'harm',why:'Warmer sand makes more females, upsetting the balance.'},{n:'Weaker shells from acidic seas',i:'🐚',b:'harm',why:'Acidic water makes shell-building harder.'},{n:'Seagrass dying in heat waves',i:'🌿',b:'harm',why:'Very warm water stresses the seagrass.'}]}
+};
+/* ---------- put-in-order sets for the lab-safety and plant-transport stages ---------- */
+const ORDERS71={
+ chem:[{t:'c_sol',l:'C9',n:'Chemical splash in the eye',i:['Tell the teacher at once','Go to the eyewash or a faucet','Hold the eyelids open','Rinse with running water for about 15 minutes','Get medical help']},
+  {t:'c_sol',l:'C9',n:'Getting rid of an old household chemical',i:['Read the label','Keep it in its original container','Never pour it down the drain','Seal it and label it clearly','Bring it to a hazardous-waste collection point']}],
+ bio:[{t:'b_organ',l:'B4',n:'Sugar from a leaf to the roots',i:['Sunlight reaches the leaf','The leaf makes sugar by photosynthesis','Sugar enters the phloem','Phloem carries sugar down the stem','The roots use or store the sugar']},
+  {t:'b_organ',l:'B4',n:'Transpiration pulls water up',i:['Water evaporates inside the leaf','Water vapor escapes through the stomata','Water is pulled from the leaf veins','Water rises up the stem’s xylem','Roots absorb more water from the soil']}]
+};
+
+/* which lesson each question-bank item belongs to (same order as QB; 'x' = general, used only in reviews, bosses and duels) */
+const QL71={"p_daily":["P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1","P1"],"p_motion":["P2","P2","P2","P2","P2","P2","P2","P3","P3","P2","P3","P3","P2","P2","P2","P3","P3","P3","P2","P2","P2","P2","P2","P2","P3","P2","P2","P2","P3","P3","P2","P2","P2","P2","P2"],"p_mach":["P4","P4","P5","P5","P5","P5","P4","P5","P4","P4","P4","P4","P4","P5","P4","P4","P5","P4","P4","P4","P4","P4","P4","P4","P4","P4","P4","P4","P4","P4","P5","P5","P5","P5","P5"],"p_fluid":["P6","P7","P6","P6","P7","P8","P8","P7","P8","P6","P7","x","P7","P6","P8","P6","P6","P6","P6","P6","P6","P7","P6","P6","P6","P6","P7","P7","P8","P8","P8","P8","P8","P8"],"p_elec":["P10","P9","P9","P9","P10","P10","P10","P9","P10","P9","P10","P9","P9","P9","P9","P9","P10","P9","P9","P9","P9","P9","P9","P9","P9","P10","P10","P10","P10","P10","P10","P10","P9","P10"],"p_ls":["P11","P11","P11","P11","P11","P11","P11","P11","P11","P11","P11","P11","P11","P11","P11","P12","P12","P11","P11","P11","P11","P11","P11","P11","P11","P11","P11","P11","P11","P12","P12","P12","P12"],"c_chem":["C1","C1","C1","C1","C1","C1","C1","C1","C1","C1","C1","x","x","x","C1","C1","C1","C1","C1","C1","C1","C1","C1","C1","C1","C1","C1","C1","C1","x","C1","C1","C1","C1","C1","C1","C1","C1","C1"],"c_prod":["C2","C2","C2","C2","C3","C3","C3","C2","C2","C2","C2","C2","C3","C3","C2","C2","C3","C2","C2","C2","C2","C2","C2","C2","C3","C3","C3","C3","C3","C3","C3","C3","C2","C2","C3","C2","C2","C2","C2","C2","C3","C2"],"c_react":["C4","C4","C4","C4","C4","C6","C6","C7","C5","C4","C5","C6","C6","C4","C5","C7","C4","C4","C4","C4","C4","C4","C5","C4","C4","C5","C4","C4","C5","C5","C5","C5","C5","C6","C6","C6","C6","C7","C7","C7","C7","C6"],"c_sol":["C8","C8","C8","C8","C8","C10","C11","C11","C9","C8","C9","C8","C8","C8","C11","C8","C11","C8","C8","C8","C8","C8","C8","C8","C8","C8","C8","C8","C8","C9","C9","C9","C9","C9","C10","C10","C10","C11","C11","C11","C11","C11"],"b_theme":["B1","B1","B2","B2","B2","B1","B6","B2","B1","B2","B1","B2","B1","B1","B1","B1","B1","B1","B1","B1","B1","B1","B2","B2","B2","B2","B2","B2","B2","B4","B4","B1","B1","B2","B2","B2","B2","B2","B1"],"b_cell":["B3","B3","B3","B3","B3","B3","B3","B3","B3","x","x","x","B3","B3","x","B3","B3","B3","B3","B3","B3","B3","B3","B3","B3","B3","B3","B3","B3","B3","B3","x","B3","B3","B3","B3","B3","x","B3","B3"],"b_organ":["B4","B4","B5","B5","B6","B7","B7","B1","B5","B6","B6","B4","B1","B5","B7","B6","B4","B5","B4","B4","B4","B4","B5","B5","B5","B5","B5","B6","B6","B6","B6","B6","B6","B6","B7","B7","B7","B7","B7","B7","B7","B6","B4"],"b_eco":["B8","B9","B11","B11","B11","B8","B12","B10","B10","B10","B10","B11","B8","B10","B10","B10","B11","B8","B8","B8","B8","B9","B9","B9","B11","B10","B10","B11","B11","B11","B11","B11","B12","B12","B12","B12","B12","B10","B8","B11","B10","B11"],"e_earth":["E1","E1","E2","E2","E1","E1","E1","E1","E1","E1","E1","E1","E1","E1","E1","E1","E1","E1","E1","E1","E2","E2","E2","E2","E2","E2","E2","x","x","E1","E1","E2","E2","E2"],"e_ph":["E3","E3","E3","E4","E4","E4","E4","E4","E4","E4","E4","E3","E4","E4","E4","E3","E3","E3","E3","E3","E3","E4","E4","E4","E4","E4","E4","E4","E4","E4","E4","E4","E4","E3"],"e_mat":["E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5","E5"],"e_proc":["E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E6","E8","E10"],"e_haz":["E10","E10","E9","E9","E8","E8","E8","E7","E10","E10","E10","E7","E8","E10","E10","E8","E8","E10","E8","E8","E8","E8","E8","E8","E9","E9","E9","E9","E9","E9","E10","E10","E10","E10","E10","E10","E10","E10"]};
+QB71.forEach(([t,lid,q])=>{if(QB[t]&&QL71[t]){QB[t].push(q);QL71[t].push(lid);}});
+Object.assign(XTF,XTF71);Object.assign(XPAIRS,XPAIRS71);Object.assign(SORTS,SORTS71);
+/* existing put-in-order sets get their lesson, then the new ones are added */
+{const tag={phys:['P11','P10','P2'],chem:['C1','C11','C9'],bio:['B1','B3','B5','B4'],earth:['E10','E8','E6']};Object.keys(tag).forEach(k=>(ORDERS[k]||[]).forEach((o,i)=>{if(!o.l&&tag[k][i])o.l=tag[k][i];}));
+ Object.keys(ORDERS71).forEach(k=>{ORDERS[k]=ORDERS[k]||[];ORDERS71[k].forEach(o=>ORDERS[k].push(o));});}
+/* small content fixes found in the check */
+QB.b_eco[28]=['Raising houses on stilts in flood-prone areas is an example of…','Adaptation','Mitigation','Neither','Global warming','Adaptation helps people live with the effects of climate change; mitigation reduces its causes.'];
+if(QB.e_haz[0])QB.e_haz[0][1]='Duck, cover and hold';
+(SORTS.ready&&SORTS.ready.items||[]).forEach(it=>{if(/Drop, Cover, Hold On/.test(it.n))it.n='Duck, cover and hold';});
+(ORDERS.earth||[]).forEach(o=>{if(o.n==='Earthquake drill')o.i=['Duck','Cover','Hold','Wait for the shaking to stop','Evacuate calmly to an open area'];});
+if(LQ8D.E6&&LQ8D.E6.r&&LQ8D.E6.r[0])LQ8D.E6.r[0]=['During an earthquake indoors, you should…',['Duck, cover and hold','Run outside right away','Use the elevator','Stand near the windows'],'Protect your head under a sturdy table until the shaking stops.'];
+/* each lesson's practice stage now uses a bank made for that lesson */
+{const set=(id,o)=>{const s=stageById(id);if(s)Object.assign(s,o);};
+ set('pt1',{bank:'x_elsafe',blurb:'True or false? Electrical safety at home. Three wrong and you’re out.'});
+ set('kt1',{bank:'x_daily',blurb:'True or false? Reactions in baking, cleaning and burning, against the clock.'});
+ set('bt1',{bank:'x_phEco',blurb:'True or false? How climate change affects Philippine ecosystems.'});
+ set('pm1',{bank:'x_spin',blurb:'Flip cards to match each spin and ergonomics word with its meaning. Fewer moves, more stars.'});
+ set('ps1',{bank:'x_apply',blurb:'Unscramble the Archimedes and Pascal word from its clue. Hints cost stars.'});
+ set('km1',{bank:'x_risk',blurb:'Match each product risk, law or agency with its meaning.'});
+ set('ks1',{bank:'x_saltexp',blurb:'Unscramble the salt-and-plant investigation word from its clue.'});
+ set('bs1',{bank:'x_struct',blurb:'Unscramble the body or plant part from its function.'});
+ set('bm1',{bank:'x_energy',blurb:'Match each cell-energy word with its meaning.'});
+ set('es1',{bank:'x_form',blurb:'Unscramble the words of how the Philippine islands formed.'});
+ set('power',{blurb:'Saves energy or wastes energy? Sort them before they hit the ground.'});
+ set('b3',{sort:'temp',name:'Thermostat Rush',blurb:'Cools you down, warms you up, or senses and controls? Sort each body response.'});
+ set('b5',{sort:'resp9',name:'Nature Responds',blurb:'Moving, changing timing, or harmed? Sort how living things respond to climate change.'});
+ set('ko1',{blurb:'Put lab-safety steps in the right order.'});
+ set('bo1',{blurb:'Trace water and sugar through a plant, in order.'});}
+const lq71Of=id=>{const l=LESSONS.find(x=>x.stage===id);return l?l.id:null;};
+function lq71Keys(lid){const out=[];Object.keys(QL71).forEach(t=>QL71[t].forEach((x,i)=>{if(x===lid&&QB[t]&&QB[t][i])out.push(t+'|'+i);}));return out;}
+/* not enough of a lesson's own questions? add lessons taught BEFORE it on the same island (never later ones) */
+function lq71Pool(lid,need){let pool=lq71Keys(lid);if(pool.length>=need)return pool;const L=LESSONS.find(x=>x.id===lid);if(!L)return pool;const same=LESSONS.filter(x=>x.isl===L.isl);const i=same.findIndex(x=>x.id===lid);
+ for(let j=i-1;j>=0&&pool.length<need;j--)pool=pool.concat(lq71Keys(same[j].id));return pool;}
+/* Adventure: a lesson's boss, dial and lever stages ask only that lesson's questions */
+{const f=getQ;getQ=function(topics,n){let lid=null;try{if(V&&V.name==='lever')lid=lq71Of('lever');else{const st=STAGES.find(s=>s.topics===topics);if(st)lid=lq71Of(st.id);}}catch(e){}
+ if(!lid)return f.apply(this,arguments);const pool=lq71Pool(lid,Math.max(6,n||1));if(!pool.length)return f.apply(this,arguments);
+ return pickRot(pool,n,'').map(k=>{const p=k.split('|');return prepQ(p[0],+p[1]);});};}
+/* Adventure: scramble stages with their own word bank, and order stages with the lesson's own sets */
+{const f=startMini;startMini=function(id){const st=stageById(id);
+ if(st&&st.bank&&st.type==='scramble'&&XPAIRS[st.bank]){const B=XPAIRS[st.bank];MG={st,type:'scramble',run:Date.now(),end:false};
+  const ks=pickRot(B.map((_,i)=>st.bank+'|'+i).filter(k=>B[+k.split('|')[1]][0].replace(/[^A-Z]/g,'').length<=12),6,'sc:');
+  MG.words=[...new Set(ks)].map(k=>{const v=B[+k.split('|')[1]];return {w:v[0],a:v[0].replace(/[^A-Z]/g,''),c:v[1]};});MG.i=0;MG.hints=0;MG.skips=0;MG.wrong=0;scrNew();go('mini');return;}
+ const r=f.apply(this,arguments);
+ if(st&&st.type==='order'&&MG&&MG.st===st){const lid=lq71Of(st.id);const all=ORDERS[st.isl]||[];const pool=all.map((s,i)=>i).filter(i=>all[i].l===lid);
+  if(lid&&pool.length>=2){MG.sets=pickRot(pool.map(String),Math.min(3,pool.length),'or71:'+st.isl+':').map(i=>all[+i]);MG.si=0;MG.miss=0;ordNew();render();}}
+ return r;};}
+/* Live Quest: Elaborate, the exit ticket and the instant poll use only this lesson's questions */
+lq7Plan=function(l){const X=LXS[l.id]||{};const deck=lq7Deck(l);const it=k=>({k,o:shuffle([0,1,2,3])});const qs=[it('p:0')],qr={0:'pred'};
+ deck.forEach(d=>{if(d.t==='chk'){qr[qs.length]='chk';qs.push(it('g:'+d.g));}});
+ const apps=l.slides.map((x,i)=>x[0]==='g'&&/^\s*application\b/i.test(lq7Strip(x[1]))&&Array.isArray(x[2])&&x[2].length===4?i:-1).filter(i=>i>=0);
+ const bank=shuffle(lq71Pool(l.id,6).filter(k=>{const p=k.split('|');const q=QB[p[0]][+p[1]];return q&&q.length>=5;}).map(k=>{const p=k.split('|');return {k:'b:'+k,app:lq7App(String(QB[p[0]][+p[1]][0]))};}));const used=new Set();
+ const take=pred=>{const j=bank.findIndex(b=>!used.has(b.k)&&pred(b));if(j<0)return null;used.add(bank[j].k);return bank[j].k;};
+ const el=[];apps.forEach(i=>{el.push(qs.length);qr[qs.length]='elab';qs.push(it('g:'+i));});const mcOk=(X.mc||[]).length>=3;
+ if(mcOk){el.push(qs.length);qr[qs.length]='elab';qs.push(it('m:0'));}
+ while(el.length<4){const k=take(b=>b.app)||take(()=>true);if(!k)break;el.push(qs.length);qr[qs.length]='elab';qs.push(it(k));}
+ const xs=[];const k1=take(b=>!b.app)||take(()=>true);if(k1)xs.push(it(k1));const k2=take(b=>b.app)||take(()=>true);if(k2)xs.push(it(k2));
+ if(mcOk&&(X.mc||[]).length>=3)xs.push(it('m:'+(X.mc.length>3?3:1)));else{const k3=take(()=>true);if(k3)xs.push(it(k3));}
+ const pool=bank.filter(b=>!used.has(b.k)).slice(0,12).map(b=>b.k);const p={qs,qr,el,xs:xs.slice(0,3),pool};
+ const D=LQ8D[l.id];if(D)(D.r||[]).forEach((x,i)=>{p.qr[p.qs.length]='rec';p.qs.push({k:'r:'+l.id+'|'+i,o:shuffle([0,1,2,3])});});return p;};
+if(window.__T)Object.assign(window.__T,{QL71,lq71Keys,lq71Pool,lq71Of,lq7PlanW:l=>lq7Plan(l),st71:{mini:id=>startMini(id),rush:id=>startRush(id),boss:id=>startBoss(id),MG:()=>MG,R:()=>R,B:()=>B}});
+
 /* ============ BOOT ============ */
 try{if(window.claude&&window.claude.hot&&window.claude.hot.snapshot)window.claude.hot.snapshot(()=>({S}));}catch(e){}
 if(window.claude&&window.claude.hot&&window.claude.hot.ready)window.claude.hot.ready(start);else start((window.claude&&window.claude.hot&&window.claude.hot.data)||{});
 })();
 </script>
 <!-- school server bridge (built from src/main.jsx by "npm run build") -->
-<script src="siklab-cloud.js?b=1006882"></script>
+<script src="siklab-cloud.js?b=1006973"></script>
 </body>
 </html>
