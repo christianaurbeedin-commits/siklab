@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>Project SIKLAB v2.1.0</title>
+<title>Project SIKLAB v2.1.1</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -3274,7 +3274,7 @@ body,button,input,select,textarea{font-family:var(--body)}
 .reel58ask{font-weight:800;color:#ffe27a;padding:10px}
 .lsntitle .reel58go{margin-top:12px}
 /* v64 · version badge (top right of the main screens and the login screen) */
-:root{--appver:"v2.1.0"}
+:root{--appver:"v2.1.1"}
 .hud::after{content:var(--appver);position:absolute;right:10px;bottom:-5px;z-index:3;pointer-events:none;font:800 9px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.4px;color:#ffc600;background:#2b1a03;border:1px solid rgba(255,198,0,.6);border-radius:7px;padding:2px 6px;box-shadow:0 2px 6px rgba(0,0,0,.45)}
 .title.login .lgtop::after{content:var(--appver);position:absolute;top:-10px;right:-6px;z-index:3;pointer-events:none;font:800 10px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.4px;color:#ffc600;background:rgba(43,26,3,.92);border:1px solid rgba(255,198,0,.6);border-radius:8px;padding:3px 7px}
 /* v64 · reset codes */
@@ -39504,7 +39504,7 @@ Object.assign(ART,{
 /* ===================== v10 · TITLE HEADING ===================== */
 function vTitle19(){let h=vTitle9();
  if(!S.hero&&UI.creating)return h.replace('<div class="ptitle outline" style="font-size:24px">CREATE YOUR HEAD SCIENTIST</div>',schoolHead('sm')+'<div class="ptitle outline" style="font-size:24px">CREATE YOUR HEAD SCIENTIST</div>');
- return h.replace(schoolStrip('tstrip'),'').replace('<div class="logowrap">',schoolHead()+'<div class="logowrap">').replace('Prototype v9','v2.1.0');}
+ return h.replace(schoolStrip('tstrip'),'').replace('<div class="logowrap">',schoolHead()+'<div class="logowrap">').replace('Prototype v9','v2.1.1');}
 function vHome10(){let h=vHome9().replace(schoolStrip('lob'),'');const t=S.hb.tr;
  return h.replace('<div class="ltiles">','<div class="ltiles three">').replace('<button class="ltile base"','<button class="ltile sd" data-act="go" data-v="hb"><span class="li sdi">⚔️</span><span><b>CLAN BATTLE</b><small>Hero battle · '+t+' 🏆</small></span></button><button class="ltile base"');}
 /* ===================== v10 · SCIENCE CAPSULES ===================== */
@@ -46967,8 +46967,8 @@ function vLogin(){let h=vLogin44L();const L=UI.lg||{};
  if(L.step==='pick'&&fbOn()){const i=h.indexOf('data-act="lgNew"');if(i>0){const j=h.indexOf('</button>',i)+9;h=h.slice(0,j)+'<button class="gbtn blue block lgcloud" data-act="clLg">☁️ I have an account</button>'+clGetApp()+h.slice(j);}}
  if(L.step==='cloud')h=loginShell('<form class="lgcard" id="clform" novalidate><div class="lgh">LOG IN</div><div class="lgsub">Use the nickname and password you made when you signed up. Your save comes from the school server.</div><input id="clnick" maxlength="14" placeholder="Nickname" autocomplete="username" aria-label="Nickname" value="'+esc(L.nick||'')+'" autocapitalize="off" spellcheck="false">'+clInp('clpw','Password','current-password')+
   '<div class="lgerr" role="alert">'+(L.err||'')+'</div><button class="gbtn green block" type="submit"'+(L.busy?' disabled':'')+'>'+(L.busy?'☁️ Getting your save…':'Log in ▶')+'</button><button class="lglink" type="button" data-act="lgBack">‹ Back</button></form>');
- if(fbOn())h=h.replace('🔐 Saves are encrypted on this device · Project SIKLAB v44','🔐 Encrypted saves · ☁️ synced to the school server · Project SIKLAB v2.1.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));
- return h.replace(/Project SIKLAB v44/g,'Project SIKLAB v2.1.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));}
+ if(fbOn())h=h.replace('🔐 Saves are encrypted on this device · Project SIKLAB v44','🔐 Encrypted saves · ☁️ synced to the school server · Project SIKLAB v2.1.1'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));
+ return h.replace(/Project SIKLAB v44/g,'Project SIKLAB v2.1.1'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));}
 function clGetApp(){if(!window.FB||FB.native)return '';const ua=navigator.userAgent;const ios=/iPad|iPhone|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);const sa=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
  if(/Android/i.test(ua)&&FB.cfg&&FB.cfg.apk)return '<a class="lglink lgapp" href="'+esc(FB.cfg.apk)+'" rel="noopener">📱 Get the Android app</a>';
  if(ios&&!sa)return '<div class="lgsub small lgapp">📱 iPhone: tap Share › <b>Add to Home Screen</b> to open SIKLAB like an app.</div>';return '';}
@@ -50973,7 +50973,7 @@ RL.reels.E10=mkReel2({id:'E10',isle:ISLE,title:'Is your family ready for a disas
 
 /* ============ v64 · SIKLAB 2.0.0: version badge · teacher reset codes · delete Monitoring entries ============ */
 /* version: MAJOR.MINOR.PATCH (MAJOR = big change for a new school year, MINOR = new features, PATCH = fixes only) */
-const APP_VER='2.1.0';window.SIKLAB_VER=APP_VER;
+const APP_VER='2.1.1';window.SIKLAB_VER=APP_VER;
 try{document.documentElement.style.setProperty('--appver','"v'+APP_VER+'"');}catch(e){}
 
 /* ---------- 1. learner: keep a copy of the save key on the server so a teacher can make a reset code ---------- */
@@ -52101,12 +52101,47 @@ Object.assign(A,{lq7AOpen:d=>{UI.lq7a={i:+d.i};render();},lq7ACSV:()=>{const U=U
 if(window.__T){Object.assign(window.__T,{LQ7T,LQ7L,LQ7P,lq7Q,lq7Deck,lq7Plan,lq7Pts,lq7Rows,lq7Record,SIM7,LQ7D,lq7Join,lq7Start,hi7});}
 
 
+/* ============ v66 · SIKLAB 2.1.1: “Start the Live Quest” does nothing ============
+   Cause: to save connections, the app switches the live database (Realtime Database) off after approving a learner,
+   a live duel or a battle room. Live Quest wrote to it without switching it back on, so the write waited forever.
+   Fix: Live Quest switches the live database on while a session is open (and nothing else may switch it off then),
+   every start or join has a time limit with a clear message, and the “Live Quest is on” banner reaches phones through
+   Firestore (lqon/{section}), so learners don't need the live database until they join. */
+function rtOn66(){try{if(window.FB&&FB.rt&&FB.rt.online)FB.rt.online(true);}catch(e){}}
+const lq66Busy=()=>!!(LQ7T.c||LQ7L.c||LQ7P.c||LQ7T.starting||LQ7L.joining);
+(function guard(){if(!window.FB||!FB.rt||!FB.rt.online){setTimeout(guard,500);return;}if(FB.rt.online.__lq66)return;const f=FB.rt.online;const g=on=>{if(!on&&lq66Busy())return;return f(on);};g.__lq66=1;FB.rt.online=g;})();
+const lq66TO=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r({code:'timeout'}),ms))]);
+lq7Start=async function(lid,sec,size){if(LQ7T.starting)return;if(!clT()){toast('Sign in to your teacher account first (Teacher › Account).');return;}const l=lsnById(lid);if(!l)return;if(!LQ7D[lid]){toast('This lesson has no Live Quest content yet.');return;}
+ const btn=document.querySelector('[data-act=lqStart]');const busy=on=>{if(btn){btn.disabled=on;btn.textContent=on?'⏳ Starting…':'📡 Start the Live Quest';}};
+ LQ7T.starting=1;busy(true);rtOn66();
+ const c=lqCode(),plan=lq7Plan(l),now=Date.now();
+ const m={v:2,h:CL.uid,l:lid,sec,size:size||5,t0:now,t1:0,ph:'join',st:'',qi:-1,sid:1,dur:0,tEnd:0,open:'',qs:plan.qs,qr:plan.qr,el:plan.el,xs:plan.xs,pool:plan.pool,tm:{},tn:[],nT:1,done:[],sc:[],xr:0,c,pl:lq7Plan0(),pt:now,pz:0,pzT:0,pzT0:0,dk:0,rv:99,hl:-1,fx:0,it:0,sim:{},an:{p:0,off:0,at:now},big:1};
+ try{await lq66TO(FB.rt.set('lq/'+c,m),15000);await lq66TO(FB.rt.set('lqs/'+sec,{c,l:lid,t:now}),15000);}
+ catch(e){clWarn(e,'lq7start');LQ7T.starting=0;busy(false);const cc=clCode(e);
+  toast(cc==='timeout'?'The live database did not answer. Check the internet, then tap Start again.':/permission|denied/i.test(cc)?'The school server refused. Publish the Realtime Database rules from the 2.1.x zip (Firebase › Realtime Database › Rules), then try again.':'Could not start the Live Quest. Try again.');
+  FB.rt.remove('lq/'+c).catch(()=>{});return;}
+ FB.set('lqon/'+sec,{c,l:lid,t:now}).catch(e=>clWarn(e,'lqon'));
+ LQ7T.starting=0;LQ7T.c=c;LQ7T.m=m;LQ7T.P={};LQ7T.seen={};LQ7T.show={};lq7Save();lq7Listen();queue.length=0;showQueue();sfx('go');go('lqT');};
+{const f=lq7Resume;lq7Resume=function(){rtOn66();return f.apply(this,arguments);};}
+{const f=lq7Listen;lq7Listen=function(){rtOn66();return f.apply(this,arguments);};}
+{const f=lq7ProjStart;lq7ProjStart=function(){rtOn66();return f.apply(this,arguments);};}
+{const f=lq7CloseAll;lq7CloseAll=async function(){const m=LQ7T.m;rtOn66();if(m&&m.sec)FB.del('lqon/'+m.sec).catch(()=>{});const r=await f.apply(this,arguments);setTimeout(()=>{if(!lq66Busy())try{FB.rt.online(false);}catch(e){}},12000);return r;};}
+/* learners: join with a time limit and a clear message */
+{const f=lq7Join;lq7Join=async function(c,quiet){if(LQ7L.joining)return;LQ7L.joining=1;rtOn66();if(!quiet)toast('Joining the Live Quest…');
+ try{await lq66TO(f.apply(this,arguments),15000);}catch(e){clWarn(e,'lq7join');if(!quiet)toast('Could not reach the live database. Check the internet, then tap the banner again.');}finally{LQ7L.joining=0;}};}
+{const f=A.lqLeave;A.lqLeave=function(){const r=f.apply(this,arguments);setTimeout(()=>{if(!lq66Busy())try{FB.rt.online(false);}catch(e){}},3000);return r;};}
+/* the banner on learners' home screens comes from Firestore, which is always connected */
+function lq66Watch(){if(LQ7L.fsw||UI.teach||!clOk()||!FB.listenDoc)return;const sec=mySec();if(!sec||sec==='gst')return;LQ7L.fsw=[];
+ [sec,'all'].forEach(s=>{try{LQ7L.fsw.push(FB.listenDoc('lqon/'+s,v=>{LQL.av=LQL.av||{};LQL.av['fs:'+s]=v&&v.c?{c:v.c,l:v.l,t:v.t}:null;if(V.name==='home'&&!isTyping())render();},e=>clWarn(e,'lqon')));}catch(e){clWarn(e,'lqon');}});}
+{const f=render;render=function(){const r=f.apply(this,arguments);try{if(!UI.teach)lq66Watch();}catch(e){}return r;};}
+if(window.__T)Object.assign(window.__T,{rtOn66,lq66Busy});
+
 /* ============ BOOT ============ */
 try{if(window.claude&&window.claude.hot&&window.claude.hot.snapshot)window.claude.hot.snapshot(()=>({S}));}catch(e){}
 if(window.claude&&window.claude.hot&&window.claude.hot.ready)window.claude.hot.ready(start);else start((window.claude&&window.claude.hot&&window.claude.hot.data)||{});
 })();
 </script>
 <!-- school server bridge (built from src/main.jsx by "npm run build") -->
-<script src="siklab-cloud.js?b=1006688"></script>
+<script src="siklab-cloud.js?b=1006732"></script>
 </body>
 </html>
