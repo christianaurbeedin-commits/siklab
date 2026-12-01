@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>Project SIKLAB v2.3.0</title>
+<title>Project SIKLAB v2.4.0</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -3274,7 +3274,7 @@ body,button,input,select,textarea{font-family:var(--body)}
 .reel58ask{font-weight:800;color:#ffe27a;padding:10px}
 .lsntitle .reel58go{margin-top:12px}
 /* v64 · version badge (top right of the main screens and the login screen) */
-:root{--appver:"v2.3.0"}
+:root{--appver:"v2.4.0"}
 .hud::after{content:var(--appver);position:absolute;right:10px;bottom:-5px;z-index:3;pointer-events:none;font:800 9px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.4px;color:#ffc600;background:#2b1a03;border:1px solid rgba(255,198,0,.6);border-radius:7px;padding:2px 6px;box-shadow:0 2px 6px rgba(0,0,0,.45)}
 .title.login .lgtop::after{content:var(--appver);position:absolute;top:-10px;right:-6px;z-index:3;pointer-events:none;font:800 10px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.4px;color:#ffc600;background:rgba(43,26,3,.92);border:1px solid rgba(255,198,0,.6);border-radius:8px;padding:3px 7px}
 /* v64 · reset codes */
@@ -3527,6 +3527,42 @@ body,button,input,select,textarea{font-family:var(--body)}
 .q8T .q7alert .gbtn{margin-top:6px}
 @media (max-width:400px){.q8steps{gap:3px}.q8st{flex-basis:33px}.q8st.on{font-size:12px;padding:0 6px;gap:4px}.q8tool span{font-size:10.5px}}
 .q8name{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+
+/* v69 · 2.4.0 */
+/* mirror mode: the class view with a small remote bar that hides itself */
+.q9dock{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));background:rgba(10,7,32,.92);border-top:2px solid #2c2580;transition:transform .3s ease,opacity .3s ease}
+.q9dock.hide{transform:translateY(110%);opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.q9dock{transition:none}}
+.q9dk{display:flex;align-items:center;gap:6px;flex-wrap:wrap;max-width:1100px;margin:0 auto}
+.q9b{flex:none;width:42px;height:40px;border-radius:11px;border:2px solid #2c2580;background:#1b1650;color:#fff;font-size:17px;cursor:pointer}
+.q9b.on{border-color:#ffc600;background:#3a2c08;color:#ffc600}
+.q9cnt{flex:none;font:800 13px var(--body,inherit);color:#c9c3f0;white-space:nowrap;padding:0 4px}
+.q9dk .q8seg{flex:none}.q9dk .q8sb{flex:none;height:40px;padding:0 10px}
+.q9pos{display:flex;align-items:center;padding:0 8px;background:#120e33;color:#ffc600;font:900 13px var(--body,inherit);border-left:2px solid #2c2580}
+.q9pos+.q8sb{border-left:2px solid #2c2580}
+.q9act{flex:1 1 220px;min-width:0;display:flex;justify-content:flex-end}
+.q9act .q8act{position:static;flex-direction:row;align-items:center;justify-content:flex-end;margin:0;padding:0;background:none;border:0;box-shadow:none;width:100%}
+.q9act .q8secs{flex:0 1 auto}.q9act .q8sec{flex:0 0 auto;min-height:40px;padding:4px 10px}
+.q9act .q8prim{width:auto!important;min-width:0;min-height:42px!important;font-size:15px!important;padding:0 16px}
+.q9mir .q7stage{padding-bottom:0}
+.q8stats .q9off{color:#fff;background:#d91e40;border-radius:8px;padding:1px 8px;font-weight:800}
+.q9warn{background:rgba(255,154,61,.18)!important;border-color:#ff9a3d!important}
+/* the TV help dialog and the learner's Live Quest dialog */
+.q9opt{display:flex;flex-direction:column;gap:6px;margin:8px 0;padding:10px;border-radius:14px;border:2px solid #38e08f;background:rgba(56,224,143,.08);text-align:left}
+.q9opt b{font-size:15px}.q9opt span{font-size:13px;line-height:1.4}
+.q9more{margin:4px 0 8px;text-align:left}.q9more summary{cursor:pointer;font-weight:800;font-size:13px;color:#c9c3f0}
+.q9on{display:flex;flex-direction:column;gap:2px;margin:8px 0;padding:10px 12px;border-radius:14px;border:2px solid #ffe27a;background:linear-gradient(90deg,#ffc600,#ffb000);color:#3a1f00;text-align:left}
+.q9on b{font-size:16px}.q9on small{font-size:13px;font-weight:700}
+.q9row{display:flex;gap:8px;align-items:stretch;margin:6px 0 10px}
+.q9row input{flex:1;min-width:0;text-align:center;font-size:24px;letter-spacing:6px;text-transform:uppercase}
+.q9row .gbtn{flex:none;width:auto;min-height:48px;padding:0 18px}
+/* home rail: labels on one line; the Live button glows while a Live Quest is on */
+.rb span{white-space:nowrap!important;letter-spacing:0!important;max-width:100%;font-size:clamp(8.5px,2.45vw,10.5px)!important}
+.rb.q9live{animation:q9glow 1.6s ease-in-out infinite}
+.rb.q9live .rbn{background:linear-gradient(180deg,#5ef2a5,#14935a)}
+@keyframes q9glow{50%{filter:drop-shadow(0 3px 0 #02040c) drop-shadow(0 0 10px rgba(255,79,109,.85))}}
+@media (prefers-reduced-motion:reduce){.rb.q9live{animation:none}}
+@media (max-width:340px){.rb span{font-size:7.8px!important}}
 
 </style>
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#140f36"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="SIKLAB"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png"><meta name="description" content="Project SIKLAB: a G11 General Science adventure game for Manuel Luis Quezon Senior High School, SDO Manila.">
@@ -39328,7 +39364,7 @@ function vHome9(){
  const busy=Object.values(S.base.plots).some(p=>p.up)||S.base.hqUp;const ev=activeEvents()[0];const ec=evClaimable();
  return '<div class="lobby">'+hud()+
  '<div class="lstage">'+(gfx3()?'<div class="s3d" id="s3h"></div>':'<div class="l2d"><div class="l2hero">'+portrait()+'</div></div>')+'<div class="vign"></div>'+
- '<div class="rail l">'+rb('store','go','store','Store')+rb('cards','go','collection','Cards',own?own+'/'+CARDS.length:'')+rb('quests','go','quests','Quests',cl?String(cl):'')+rb('review','review','','Recharge',rv?String(rv):'')+'</div>'+
+ '<div class="rail l">'+rb('store','go','store','Store')+rb('cards','go','collection','Cards',own?own+'/'+CARDS.length:'')+rb('quests','go','quests','Quests',cl?String(cl):'')+rb('review','review','','Recharge',rv?String(rv):'')+lq69Rail()+'</div>'+
  '<div class="rail r">'+rb('ranks','go','ranks','Ranks')+rb('hero','go','hero','Hero')+rb('tutor','openTutor','','Siklab')+rb('events','go','events','Events',ec?String(ec):ev?'★':'')+'</div>'+
  schoolStrip('lob')+
  '<div class="isle"><small>MAIN QUEST · QUARTER '+I.q+' · '+I.s.toUpperCase()+'</small><b>'+I.n.toUpperCase()+'</b><span class="num">★ '+stars+' / '+L.length*3+'</span></div>'+
@@ -39593,7 +39629,7 @@ Object.assign(ART,{
 /* ===================== v10 · TITLE HEADING ===================== */
 function vTitle19(){let h=vTitle9();
  if(!S.hero&&UI.creating)return h.replace('<div class="ptitle outline" style="font-size:24px">CREATE YOUR HEAD SCIENTIST</div>',schoolHead('sm')+'<div class="ptitle outline" style="font-size:24px">CREATE YOUR HEAD SCIENTIST</div>');
- return h.replace(schoolStrip('tstrip'),'').replace('<div class="logowrap">',schoolHead()+'<div class="logowrap">').replace('Prototype v9','v2.3.0');}
+ return h.replace(schoolStrip('tstrip'),'').replace('<div class="logowrap">',schoolHead()+'<div class="logowrap">').replace('Prototype v9','v2.4.0');}
 function vHome10(){let h=vHome9().replace(schoolStrip('lob'),'');const t=S.hb.tr;
  return h.replace('<div class="ltiles">','<div class="ltiles three">').replace('<button class="ltile base"','<button class="ltile sd" data-act="go" data-v="hb"><span class="li sdi">⚔️</span><span><b>CLAN BATTLE</b><small>Hero battle · '+t+' 🏆</small></span></button><button class="ltile base"');}
 /* ===================== v10 · SCIENCE CAPSULES ===================== */
@@ -47056,8 +47092,8 @@ function vLogin(){let h=vLogin44L();const L=UI.lg||{};
  if(L.step==='pick'&&fbOn()){const i=h.indexOf('data-act="lgNew"');if(i>0){const j=h.indexOf('</button>',i)+9;h=h.slice(0,j)+'<button class="gbtn blue block lgcloud" data-act="clLg">☁️ I have an account</button>'+clGetApp()+h.slice(j);}}
  if(L.step==='cloud')h=loginShell('<form class="lgcard" id="clform" novalidate><div class="lgh">LOG IN</div><div class="lgsub">Use the nickname and password you made when you signed up. Your save comes from the school server.</div><input id="clnick" maxlength="14" placeholder="Nickname" autocomplete="username" aria-label="Nickname" value="'+esc(L.nick||'')+'" autocapitalize="off" spellcheck="false">'+clInp('clpw','Password','current-password')+
   '<div class="lgerr" role="alert">'+(L.err||'')+'</div><button class="gbtn green block" type="submit"'+(L.busy?' disabled':'')+'>'+(L.busy?'☁️ Getting your save…':'Log in ▶')+'</button><button class="lglink" type="button" data-act="lgBack">‹ Back</button></form>');
- if(fbOn())h=h.replace('🔐 Saves are encrypted on this device · Project SIKLAB v44','🔐 Encrypted saves · ☁️ synced to the school server · Project SIKLAB v2.3.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));
- return h.replace(/Project SIKLAB v44/g,'Project SIKLAB v2.3.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));}
+ if(fbOn())h=h.replace('🔐 Saves are encrypted on this device · Project SIKLAB v44','🔐 Encrypted saves · ☁️ synced to the school server · Project SIKLAB v2.4.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));
+ return h.replace(/Project SIKLAB v44/g,'Project SIKLAB v2.4.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));}
 function clGetApp(){if(!window.FB||FB.native)return '';const ua=navigator.userAgent;const ios=/iPad|iPhone|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);const sa=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
  if(/Android/i.test(ua)&&FB.cfg&&FB.cfg.apk)return '<a class="lglink lgapp" href="'+esc(FB.cfg.apk)+'" rel="noopener">📱 Get the Android app</a>';
  if(ios&&!sa)return '<div class="lgsub small lgapp">📱 iPhone: tap Share › <b>Add to Home Screen</b> to open SIKLAB like an app.</div>';return '';}
@@ -51062,7 +51098,7 @@ RL.reels.E10=mkReel2({id:'E10',isle:ISLE,title:'Is your family ready for a disas
 
 /* ============ v64 · SIKLAB 2.0.0: version badge · teacher reset codes · delete Monitoring entries ============ */
 /* version: MAJOR.MINOR.PATCH (MAJOR = big change for a new school year, MINOR = new features, PATCH = fixes only) */
-const APP_VER='2.3.0';window.SIKLAB_VER=APP_VER;
+const APP_VER='2.4.0';window.SIKLAB_VER=APP_VER;
 try{document.documentElement.style.setProperty('--appver','"v'+APP_VER+'"');}catch(e){}
 
 /* ---------- 1. learner: keep a copy of the save key on the server so a teacher can make a reset code ---------- */
@@ -52332,12 +52368,121 @@ function lq68Nav(m,l,deck){const d=deck[m.dk]||{};const S=(act,lab,on,extra)=>'<
  XVIEW.lqT=()=>vLqT7();}
 if(window.__T)Object.assign(window.__T,{LQ68,lq68Act,lq68Fit});
 
+/* ============ v69 · SIKLAB 2.4.0: TV mirroring, reliable joining, a Live Quest button on Home ============
+   1. Screen mirroring (Smart View / Wireless projection that only copies the phone): when the phone reports no second
+      screen, the teacher can use 📱 Mirror mode. The phone (and so the TV) shows only the class view, with a small
+      remote bar that hides itself after a few seconds (tap the screen to bring it back). The bar never shows answers,
+      names or notes. When the phone does report a second screen, 📺 TV works as in 2.2.0.
+   2. Joining and the banner:
+      - the teacher's phone sends a heartbeat every 30 s (lq/{code}.hb) and refreshes Firestore lqon/{section}.t every 2 min;
+      - the “Live Quest is on” banner trusts Firestore first and hides a session whose teacher has gone (no update for 10 min),
+        an ended session, or a code that already failed;
+      - joining checks the session first: an old or abandoned session (the cause of “Your teacher is forming teams…”
+        forever) is refused with a clear message;
+      - a learner who stops hearing the teacher for 75 s reconnects by itself, and sees the session end as soon as the
+        teacher ends it (Firestore signal), even if the live connection is down;
+      - the teacher's command center shows when its own live connection drops, and reconnects.
+   3. Home: a 📡 LIVE button under Recharge (shows ON when a Live Quest is on), with “join with a code”.
+   4. Home: the Recharge label is no longer cut. */
+const LQ69={dead:{},fsHad:{},lastL:0,lastHb:null,hbSeen:0,kickAt:0,warn:false,dh:false,dt:0,tconn:true,tOffAt:0,tcOn:0,fsT:0,banK:null,diag:'',hint:0};
+const LQ69_STALE=10*60000;
+/* force the live database to reconnect now (the normal retry can wait 30 s or more) */
+function rtKick(){const s=[LQ7T.c,LQ7L.c,LQ7P.c,LQ7T.starting,LQ7L.joining];LQ7T.c=null;LQ7L.c=null;LQ7P.c=null;LQ7T.starting=0;LQ7L.joining=0;
+ try{FB.rt.online(false);}catch(e){}LQ7T.c=s[0];LQ7L.c=s[1];LQ7P.c=s[2];LQ7T.starting=s[3];LQ7L.joining=s[4];setTimeout(()=>{try{FB.rt.online(true);}catch(e){}},400);}
+/* ---------- teacher: heartbeat and connection ---------- */
+setInterval(()=>{if(!LQ7T.c||!LQ7T.m)return;const now=Date.now(),m=LQ7T.m;lq7Put({hb:now});
+ if(now-LQ69.fsT>120000&&m.sec){LQ69.fsT=now;FB.set('lqon/'+m.sec,{c:LQ7T.c,l:m.l,t:now}).catch(e=>clWarn(e,'lqon'));}},30000);
+function lq69TWatch(){if(LQ69.tcOn||!LQ7T.c)return;LQ69.tcOn=1;try{FB.rt.on('.info/connected',v=>{const on=v!==false;if(on===LQ69.tconn)return;LQ69.tconn=on;LQ69.tOffAt=on?0:Date.now();if(V.name==='lqT')lq7Render(true);});}catch(e){}}
+setInterval(()=>{const now=Date.now();
+ if(LQ7T.c){lq69TWatch();if(!LQ69.tconn&&LQ69.tOffAt&&now-LQ69.tOffAt>8000&&now-LQ69.kickAt>30000){LQ69.kickAt=now;rtKick();}}
+ /* learner in a session */
+ const c=LQ7L.c,m=LQ7L.m;if(c&&m&&!m.gone){const av=LQL.av||{},k='fs:'+m.sec,fs=av[k];
+  if(fs&&fs.c===c)LQ69.fsHad[c]=1;else if(LQ69.fsHad[c]&&Object.prototype.hasOwnProperty.call(av,k)&&(!fs||fs.c!==c)){lq69End(c);return;}
+  if(LQ69.hbSeen&&now-LQ69.lastL>75000){if(!LQ69.warn){LQ69.warn=true;if(V.name==='lq')render();}
+   if(now-LQ69.kickAt>30000){LQ69.kickAt=now;rtKick();setTimeout(async()=>{try{const v=await lq66TO(FB.rt.get('lq/'+c),10000);if(LQ7L.c!==c)return;if(!v||v.ph==='end'&&v.gone){lq69End(c);return;}LQ7L.m=v;lq7LMeta();}catch(e){}},1500);}}}
+ /* home: drop a banner that went stale, show a new one */
+ if(V.name==='home'&&!UI.teach&&!isTyping()){const a=lqlAvail(),key=a?a.c:'';if(key!==LQ69.banK){const first=LQ69.banK===null;LQ69.banK=key;if(!first)render();}}
+},3000);
+function lq69End(c){LQ69.dead[c]=1;if(LQ7L.c!==c)return;LQ7L.m=Object.assign({},LQ7L.m||{},{ph:'end',gone:1});LQ69.warn=false;lq7LMeta();}
+{const f=lq7LMeta;lq7LMeta=function(){const m=LQ7L.m;if(m){const k=(m.hb||0)+'|'+(m.sid||0);if(k!==LQ69.lastHb){LQ69.lastHb=k;LQ69.lastL=Date.now();if(m.hb)LQ69.hbSeen=1;LQ69.warn=false;}if(m.gone&&LQ7L.c)LQ69.dead[LQ7L.c]=1;}return f.apply(this,arguments);};}
+/* ---------- learner: check a session before joining ---------- */
+function lq69Why(m){if(!m)return 'There is no Live Quest with that code. Check the code on the TV.';if(m.ph==='end'||m.gone)return 'That Live Quest has ended.';const now=Date.now();
+ if(m.hb?now-m.hb>LQ69_STALE:(m.t0&&now-m.t0>6*3600e3))return 'That Live Quest is not running any more (your teacher’s screen is not connected). Ask your teacher for the code on the TV.';return '';}
+{const f=lq7Join;lq7Join=async function(c,quiet){c=String(c||'').toUpperCase().replace(/[^A-Z0-9]/g,'');if(!c)return;if(quiet&&LQ69.dead[c]){try{localStorage.removeItem('siklab-lq7l');}catch(e){}return;}
+ if(clOk()){let m,ok=false;try{rtOn66();m=await lq66TO(FB.rt.get('lq/'+c),12000);ok=true;}catch(e){}
+  if(ok){const why=lq69Why(m);if(why){LQ69.dead[c]=1;try{const cur=JSON.parse(localStorage.getItem('siklab-lq7l')||'null');if(cur&&cur.c===c)localStorage.removeItem('siklab-lq7l');}catch(e){}
+   if(!quiet)toast(why);if(V.name==='home')render();return;}}}
+ LQ69.lastL=Date.now();LQ69.lastHb=null;LQ69.hbSeen=0;LQ69.warn=false;return f.call(this,c,quiet);};}
+/* the banner: Firestore first (the teacher refreshes it every 2 minutes), the live database only if Firestore is not working */
+lqlAvail=function(){const av=LQL.av||{},now=Date.now(),sec=mySec();const fsOk=Object.prototype.hasOwnProperty.call(av,'fs:'+sec)||Object.prototype.hasOwnProperty.call(av,'fs:all');
+ const a=Object.keys(av).filter(k=>fsOk?k.indexOf('fs:')===0:true).map(k=>[k,av[k]]).filter(([k,v])=>v&&v.c&&!LQ69.dead[v.c]&&(k.indexOf('fs:')===0?(v.t||0)>now-LQ69_STALE:now-(v.t||0)<4*3600e3)).map(x=>x[1]).sort((x,y)=>(y.t||0)-(x.t||0));
+ return a[0]||null;};
+/* learner warning when the teacher has not been heard for a while */
+{const f=vLq7;vLq7=function(){let h=f.apply(this,arguments);if(LQ69.warn&&LQ7L.c&&LQ7L.m&&!LQ7L.m.gone)h=h.replace(/(<button class="q7fs"[\s\S]*?<\/button><\/div>)/,'$1<div class="q7off q9warn">📶 Reconnecting to your teacher… If this stays, tap ← and join again with the code on the TV.</div>');return h;};XVIEW.lq=()=>vLq7();}
+/* ---------- teacher: second screen, or mirror mode ---------- */
+lq67Show=async function(){const P=lq67Plug();if(!P)return false;
+ let a=null;try{a=await P.available();}catch(e){clWarn(e,'tv');queue.unshift({t:'lq67how',why:'old'});showQueue();return true;}
+ if(!a||!a.ok){LQ69.diag='';try{const i=await P.info();LQ69.diag=(i&&i.list)||'';}catch(e){}queue.unshift({t:'lq67how',why:'mirror'});showQueue();return true;}
+ try{const r=await P.show({hash:'#lqx'});LQ67.ext=true;LQ67.name=(r&&r.name)||a.name||'TV';LQ67.last='';toast('📺 Showing on '+LQ67.name);sfx('go');
+  setTimeout(()=>lq67Push(true),2500);setTimeout(()=>lq67Push(true),6000);if(!LQ67.iv)LQ67.iv=setInterval(()=>{if(LQ7T.m)lq67Push(false);},350);lq7Render(true);}
+ catch(e){clWarn(e,'tv');LQ69.diag=clCode(e);queue.unshift({t:'lq67how',why:'mirror'});showQueue();}return true;};
+{const w=warModal;warModal=function(m){
+ if(m.t==='lq67how'){const code=LQ7T.c||'';const why=m.why||(m.web?'web':'mirror');
+  const intro=why==='old'?'<p class="small">This copy of the app does not have the TV part yet. Install the <b>SIKLAB 2.4.0 app</b> (build it after <code>npm run android:update</code>), or use Mirror mode now.</p>':
+   why==='web'?'<p class="small">A phone <b>browser</b> cannot use the TV as a separate screen. Use Mirror mode now, or the SIKLAB app.</p>':
+   '<p class="small">Your phone is <b>copying its whole screen</b> to the TV (mirroring), so the TV shows whatever the phone shows. This phone did not offer the TV as a separate screen.</p>';
+  return '<div class="ptitle outline">📺 SHOW ON THE TV</div>'+intro+
+   '<div class="q9opt"><b>📱 Mirror mode (works with any mirroring)</b><span>Your phone shows only the class view, so the TV does too. A small remote bar at the bottom moves the lesson and hides itself after a few seconds; tap the screen to bring it back. Turn the phone sideways to fill the TV. Notes and answers stay hidden. Tap ⚙ on the bar for the full controls (the TV will see them while they are open).</span>'+
+   '<button class="gbtn green block" data-act="lq69Mirror">📱 Start Mirror mode</button></div>'+
+   '<details class="q9more"><summary>Other ways (TV shows the class view, phone keeps all controls)</summary><ul class="q7how"><li><b>Cable:</b> a USB-C to HDMI adapter (the phone must support video out), then tap 📺 TV again.</li><li><b>Wireless:</b> some phones offer the TV as a separate screen while mirroring (for example a “Desktop” or “Second screen” mode in Wireless projection / Smart View). Choose it, then tap 📺 TV again.</li><li><b>Another device at the TV or projector:</b> a laptop, tablet or spare phone logs in as Teacher, taps <b>📺 This is the projector</b> in Lessons and types the code <b class="q7code">'+esc(code)+'</b>.</li></ul>'+
+   (LQ69.diag?'<p class="tiny muted">Screens this phone reports: '+esc(String(LQ69.diag).slice(0,300))+'</p>':'')+'</details>'+
+   '<button class="gbtn dark block" data-act="qok">Close</button>';}
+ if(m.t==='lq69'){const av=lqlAvail(),inq=LQ7L.c&&LQ7L.m&&!LQ7L.m.gone;const l=av?lsnById(av.l):null;
+  return '<div class="ptitle outline">📡 LIVE QUEST</div>'+
+   (inq?'<div class="q9on"><b>You are in a Live Quest.</b><small>'+esc((lsnById(LQ7L.m.l)||{}).quest||'')+'</small></div><button class="gbtn green block" data-act="lq69Back">▶ Go back to it</button>':
+    av?'<div class="q9on"><b>📡 Live Quest is on!</b><small>'+esc(l?l.quest:'Class quest')+'</small></div><button class="gbtn green block" data-act="lq69Join" data-c="'+esc(av.c)+'">▶ Join now</button>':
+    '<p class="small">No Live Quest is on for your section right now. When your teacher starts one, this button shows <b>ON</b> and a yellow banner appears on Home.</p>')+
+   '<div class="shead">JOIN WITH A CODE</div><p class="small">Type the 5-letter code shown on the TV or projector.</p>'+
+   '<div class="q9row"><input id="q9code" class="rcin" maxlength="6" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="ABCDE" aria-label="Live Quest code"><button class="gbtn blue" data-act="lq69Code">Join</button></div>'+
+   '<button class="gbtn dark block" data-act="qok">Close</button>';}
+ return w.apply(this,arguments);};}
+Object.assign(A,{
+ lq69Mirror:()=>{queue.shift();showQueue();LQ7T.pres=true;LQ69.dh=false;sfx('go');render();lq69DockTimer();try{document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen().catch(()=>{});}catch(e){}
+  if(innerHeight>innerWidth)toast('Turn your phone sideways so the class view fills the TV.');else toast('Tap the screen to show the remote bar.');},
+ lq69Open:()=>{sfx('tap');queue.unshift({t:'lq69'});showQueue();later(()=>{const i=$('q9code');if(i&&!lqlAvail())i.focus();},120);},
+ lq69Join:d=>{queue.shift();showQueue();A.lqJoin(d);},
+ lq69Back:()=>{queue.shift();showQueue();go('lq');},
+ lq69Code:()=>{const c=String((($('q9code')||{}).value)||'').toUpperCase().replace(/[^A-Z0-9]/g,'');if(c.length<4){toast('Type the 5-letter code from the TV.');return;}LQ69.dead[c]=0;queue.shift();showQueue();A.lqJoin({c});}});
+/* the mirror-mode remote bar */
+function lq69DockTimer(){clearTimeout(LQ69.dt);LQ69.dt=setTimeout(()=>{LQ69.dh=true;const d=$('q9dock');if(d)d.classList.add('hide');},6000);}
+document.addEventListener('pointerdown',()=>{if(V.name!=='lqT'||!LQ7T.pres)return;if(LQ69.dh){LQ69.dh=false;const d=$('q9dock');if(d)d.classList.remove('hide');}lq69DockTimer();},true);
+function lq69Dock(m){const l=lsnById(m.l),deck=lq7Deck(l),P=LQ7T.P,n=Object.keys(P).length;const ctl=lq7Ctl(m,l,deck,P);
+ const S=(act,lab,on,extra)=>'<button class="q8sb'+(on?' on':'')+'" data-act="'+act+'"'+(extra||'')+'>'+lab+'</button>';
+ let mid='';if(m.ph==='explain'||(m.ph==='elab'&&m.st==='mini')){const d=deck[m.dk]||{};
+  mid='<div class="q8seg">'+S('lq7Slide','◀',0,' data-d="-1" aria-label="Previous slide"')+'<span class="q9pos">'+(m.dk+1)+'/'+deck.length+'</span>'+S('lq7Slide','▶',0,' data-d="1" aria-label="Next slide"')+'</div>'+
+   (d.t==='s'||d.t==='case'||d.t==='mc'||d.t==='take'||d.t==='obj'?'<div class="q8seg">'+S('lq7Rev','➕ Reveal')+S('lq7RevAll','All')+'</div>':'')+
+   (d.t==='reel'?'<div class="q8seg">'+S('lq7Anim',m.an&&m.an.p?'⏸':'▶',m.an&&m.an.p,' aria-label="Play or pause"')+S('lq7AnimR','↺',0,' aria-label="Restart"')+'</div>':'')+
+   (d.t==='sim'?'<div class="q8seg">'+S('lq7Int',m.it?'📱 ON':'📱 Phones',m.it)+'</div>':'');}
+ let cnt='👥 '+n;const op=String(m.open||'');const mm=op.match(/^(\d+)-(\d)$/);if(mm)cnt+=' · ✋ '+lq7Votes(P,+mm[1],+mm[2]).n+'/'+n;
+ const act=lq68Act(String(ctl.act||'').split(' · suggested').join(''));
+ return '<div id="q9dock" class="q9dock'+(LQ69.dh?' hide':'')+'"><div class="q9dk"><button class="q9b" data-act="lq7Pres" aria-label="Full controls" title="Full controls">⚙</button>'+
+  '<button class="q9b'+(m.pz?' on':'')+'" data-act="lq7Pause" aria-label="Pause">'+(m.pz?'▶':'⏸')+'</button><span class="q9cnt">'+cnt+'</span>'+mid+'<div class="q9act">'+act+'</div></div></div>';}
+/* the teacher's own connection, and mirror mode, in the command center */
+{const f0=vLqT7;vLqT7=function(){const m=LQ7T.m;if(m&&LQ7T.c&&LQ7T.pres)return '<div class="q7pres q9mir">'+lq7Stage(m,LQ7T.P,'proj')+lq69Dock(m)+'</div>';
+ let h=f0.apply(this,arguments);if(LQ7T.c&&!LQ69.tconn)h=h.replace('<div class="q8stats">','<div class="q8stats"><span class="q9off">📶 Offline · reconnecting…</span>');return h;};XVIEW.lqT=()=>vLqT7();}
+/* ---------- Home: a Live Quest button under Recharge ---------- */
+HEXC.live='#ff4f6d';
+{const f=hubIcon39;hubIcon39=function(k){if(k==='live')return '<svg viewBox="0 0 40 40"><path d="M20 22v13M14 36h12" stroke="#140f36" stroke-width="3.5" stroke-linecap="round"/><path d="M20 22v13" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="18" r="4.5" fill="#ffc600" stroke="#140f36" stroke-width="2.5"/><path d="M12 10a11 11 0 0 0 0 16M28 10a11 11 0 0 1 0 16" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M7 5a18 18 0 0 0 0 26M33 5a18 18 0 0 1 0 26" stroke="#ffd6dc" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>';return f.apply(this,arguments);};}
+function lq69Rail(){const inq=LQ7L.c&&LQ7L.m&&!LQ7L.m.gone;const av=inq?null:lqlAvail();return rb('live','lq69Open','','Live',inq?'IN':av?'ON':'').replace('class="rb"','class="rb'+(av||inq?' q9live':'')+'"');}
+{const f=rb;rb=function(icon,act,v,label){return f.apply(this,arguments).replace('<span>'+label+'</span>','<span data-fit65="1">'+label+'</span>');};}
+if(window.__T)Object.assign(window.__T,{LQ69,rtKick,lq69Why,lqlAvail:()=>lqlAvail()});
+
 /* ============ BOOT ============ */
 try{if(window.claude&&window.claude.hot&&window.claude.hot.snapshot)window.claude.hot.snapshot(()=>({S}));}catch(e){}
 if(window.claude&&window.claude.hot&&window.claude.hot.ready)window.claude.hot.ready(start);else start((window.claude&&window.claude.hot&&window.claude.hot.data)||{});
 })();
 </script>
 <!-- school server bridge (built from src/main.jsx by "npm run build") -->
-<script src="siklab-cloud.js?b=1006800"></script>
+<script src="siklab-cloud.js?b=1006882"></script>
 </body>
 </html>
