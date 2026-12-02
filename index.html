@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>Project SIKLAB v2.9.0</title>
+<title>Project SIKLAB v2.9.1</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -3274,7 +3274,7 @@ body,button,input,select,textarea{font-family:var(--body)}
 .reel58ask{font-weight:800;color:#ffe27a;padding:10px}
 .lsntitle .reel58go{margin-top:12px}
 /* v64 · version badge (top right of the main screens and the login screen) */
-:root{--appver:"v2.9.0"}
+:root{--appver:"v2.9.1"}
 .hud::after{content:var(--appver);position:absolute;right:10px;bottom:-5px;z-index:3;pointer-events:none;font:800 9px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.4px;color:#ffc600;background:#2b1a03;border:1px solid rgba(255,198,0,.6);border-radius:7px;padding:2px 6px;box-shadow:0 2px 6px rgba(0,0,0,.45)}
 .title.login .lgtop::after{content:var(--appver);position:absolute;top:-10px;right:-6px;z-index:3;pointer-events:none;font:800 10px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.4px;color:#ffc600;background:rgba(43,26,3,.92);border:1px solid rgba(255,198,0,.6);border-radius:8px;padding:3px 7px}
 /* v64 · reset codes */
@@ -3945,6 +3945,10 @@ body.land .oq.m76gd:not(:has(>.oqar)){display:flex}
 /* portrait-made mini games keep a size that fits the screen height on a laptop */
 body.w76 #app[data-v=mini],body.w76 #app[data-v=match],body.w76 #app[data-v=lever],body.w76 #app[data-v=dial],body.w76 #app[data-v=boss],body.w76 #app[data-v=raid],body.w76 #app[data-v=survey]{max-width:min(900px,max(460px,calc(100vh * .66)))}
 body.w76 #app[data-v=rush]{max-width:min(900px,calc(100vh * 1.1))}
+
+.isl77 .isl77i{flex:0 0 auto;font-size:28px;line-height:1}
+.isl77 .row>div:nth-child(2){flex:1 1 auto;min-width:0}
+.isl77 .toggle{margin-top:8px}
 
 </style>
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#140f36"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="SIKLAB"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png"><meta name="description" content="Project SIKLAB: a G11 General Science adventure game for Manuel Luis Quezon Senior High School, SDO Manila.">
@@ -40013,7 +40017,7 @@ Object.assign(ART,{
 /* ===================== v10 · TITLE HEADING ===================== */
 function vTitle19(){let h=vTitle9();
  if(!S.hero&&UI.creating)return h.replace('<div class="ptitle outline" style="font-size:24px">CREATE YOUR HEAD SCIENTIST</div>',schoolHead('sm')+'<div class="ptitle outline" style="font-size:24px">CREATE YOUR HEAD SCIENTIST</div>');
- return h.replace(schoolStrip('tstrip'),'').replace('<div class="logowrap">',schoolHead()+'<div class="logowrap">').replace('Prototype v9','v2.9.0');}
+ return h.replace(schoolStrip('tstrip'),'').replace('<div class="logowrap">',schoolHead()+'<div class="logowrap">').replace('Prototype v9','v2.9.1');}
 function vHome10(){let h=vHome9().replace(schoolStrip('lob'),'');const t=S.hb.tr;
  return h.replace('<div class="ltiles">','<div class="ltiles three">').replace('<button class="ltile base"','<button class="ltile sd" data-act="go" data-v="hb"><span class="li sdi">⚔️</span><span><b>CLAN BATTLE</b><small>Hero battle · '+t+' 🏆</small></span></button><button class="ltile base"');}
 /* ===================== v10 · SCIENCE CAPSULES ===================== */
@@ -47476,8 +47480,8 @@ function vLogin(){let h=vLogin44L();const L=UI.lg||{};
  if(L.step==='pick'&&fbOn()){const i=h.indexOf('data-act="lgNew"');if(i>0){const j=h.indexOf('</button>',i)+9;h=h.slice(0,j)+'<button class="gbtn blue block lgcloud" data-act="clLg">☁️ I have an account</button>'+clGetApp()+h.slice(j);}}
  if(L.step==='cloud')h=loginShell('<form class="lgcard" id="clform" novalidate><div class="lgh">LOG IN</div><div class="lgsub">Use the nickname and password you made when you signed up. Your save comes from the school server.</div><input id="clnick" maxlength="14" placeholder="Nickname" autocomplete="username" aria-label="Nickname" value="'+esc(L.nick||'')+'" autocapitalize="off" spellcheck="false">'+clInp('clpw','Password','current-password')+
   '<div class="lgerr" role="alert">'+(L.err||'')+'</div><button class="gbtn green block" type="submit"'+(L.busy?' disabled':'')+'>'+(L.busy?'☁️ Getting your save…':'Log in ▶')+'</button><button class="lglink" type="button" data-act="lgBack">‹ Back</button></form>');
- if(fbOn())h=h.replace('🔐 Saves are encrypted on this device · Project SIKLAB v44','🔐 Encrypted saves · ☁️ synced to the school server · Project SIKLAB v2.9.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));
- return h.replace(/Project SIKLAB v44/g,'Project SIKLAB v2.9.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));}
+ if(fbOn())h=h.replace('🔐 Saves are encrypted on this device · Project SIKLAB v44','🔐 Encrypted saves · ☁️ synced to the school server · Project SIKLAB v2.9.1'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));
+ return h.replace(/Project SIKLAB v44/g,'Project SIKLAB v2.9.1'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));}
 function clGetApp(){if(!window.FB||FB.native)return '';const ua=navigator.userAgent;const ios=/iPad|iPhone|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);const sa=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
  if(/Android/i.test(ua)&&FB.cfg&&FB.cfg.apk)return '<a class="lglink lgapp" href="'+esc(FB.cfg.apk)+'" rel="noopener">📱 Get the Android app</a>';
  if(ios&&!sa)return '<div class="lgsub small lgapp">📱 iPhone: tap Share › <b>Add to Home Screen</b> to open SIKLAB like an app.</div>';return '';}
@@ -47574,7 +47578,7 @@ function render45(){render44L();if(S&&S.hero&&clOk()&&V.name==='ranks')clBoard()
 const APPCFG={maint:null,ver:null,seen:0,off:null};
 const myBuild=()=>(window.FB&&FB.cfg&&+FB.cfg.build)||0;
 const isNative=()=>!!(window.FB&&FB.native);
-function cfgWatch(){if(!window.FB||!FB.ready||APPCFG.off)return;APPCFG.off=FB.listenDoc('config/app',c=>{APPCFG.maint=(c&&c.maint)||null;APPCFG.ver=(c&&c.ver)||null;APPCFG.voice=(c&&c.voice)||null;APPCFG.lsn=(c&&c.lsn)||null;APPCFG.cev=(c&&c.cev)||null;APPCFG.got=true;cfgApply();if(V.name==='teacher'&&UI.teach)render();},e=>clWarn(e,'config'));}
+function cfgWatch(){if(!window.FB||!FB.ready||APPCFG.off)return;APPCFG.off=FB.listenDoc('config/app',c=>{APPCFG.maint=(c&&c.maint)||null;APPCFG.ver=(c&&c.ver)||null;APPCFG.voice=(c&&c.voice)||null;APPCFG.lsn=(c&&c.lsn)||null;APPCFG.isl=(c&&c.isl)||null;APPCFG.hpq=c?c.hpq:undefined;APPCFG.cev=(c&&c.cev)||null;APPCFG.got=true;cfgApply();if(V.name==='teacher'&&UI.teach)render();},e=>clWarn(e,'config'));}
 const maintOn=()=>{const m=APPCFG.maint;return !!(m&&m.on&&(!m.until||m.until>Date.now()));};
 const teacherCtx=()=>!!(UI.teach||['teacher','tlogin'].includes(V.name)||clT());
 function verState(){const v=APPCFG.ver;const b=myBuild();if(!v||!b)return null;const nat=isNative();const latest=+(nat?v.apk:v.web)||0,min=+(nat?v.minApk:v.minWeb)||0;
@@ -48426,7 +48430,7 @@ const lsnOpen48=id=>!!((S&&S.teacher&&S.teacher.lsn&&S.teacher.lsn[id])||(clOk()
 const stLsn48=s=>!s.lsn||s.lsn.some(lsnOpen48);
 nodeState=function(n){if(n&&n.lsn&&!stLsn48(n)&&!(S.best[n.id]&&S.best[n.id].stars))return 'locked';return nodeState34(n);};
 lsGate=function(s){return !!(s&&s.lsn&&!stLsn48(s)&&!(S.best[s.id]&&S.best[s.id].stars)&&islOpen(s.isl)&&(!s.needs||(S.best[s.needs]&&S.best[s.needs].stars)));};
-{const f=A.lsTog;A.lsTog=function(d){const r=f(d);if(clT()&&window.FB){try{FB.update('config/app',{lsn:Object.assign({},S.teacher.lsn||{})}).catch(e=>clWarn(e,'lsn'));}catch(e){}}return r;};}
+{const f=A.lsTog;A.lsTog=function(d){const r=f(d);if(clT()&&window.FB){cfg77({lsn:Object.assign({},S.teacher.lsn||{})},'lsn');}return r;};}
 {const f=warModal;warModal=function(m){if(m.t==='locked'){const n=stageById(m.id);if(n){const I=islById(n.isl);let why,btn='';
   if(!islOpen(n.isl))why=I.n+' opens when your teacher starts <b>Quarter '+I.q+'</b>.';
   else if(n.needs&&!(S.best[n.needs]&&S.best[n.needs].stars))why='Clear <b>'+esc(stageById(n.needs).name)+'</b> with at least 1 ★ first. You can replay it any time.';
@@ -51482,7 +51486,7 @@ RL.reels.E10=mkReel2({id:'E10',isle:ISLE,title:'Is your family ready for a disas
 
 /* ============ v64 · SIKLAB 2.0.0: version badge · teacher reset codes · delete Monitoring entries ============ */
 /* version: MAJOR.MINOR.PATCH (MAJOR = big change for a new school year, MINOR = new features, PATCH = fixes only) */
-const APP_VER='2.9.0';window.SIKLAB_VER=APP_VER;
+const APP_VER='2.9.1';window.SIKLAB_VER=APP_VER;
 try{document.documentElement.style.setProperty('--appver','"v'+APP_VER+'"');}catch(e){}
 
 /* ---------- 1. learner: keep a copy of the save key on the server so a teacher can make a reset code ---------- */
@@ -54389,12 +54393,61 @@ document.addEventListener('fullscreenchange',()=>{if(V.name==='lqP')render();});
 {const f=oq3ArenaFrame;oq3ArenaFrame=function(s,dt){f.apply(this,arguments);const a=s.cam.aspect||2;if(a<1.9){const k=Math.min(2.4,1.9/a);s.cam.position.z*=k;s.cam.position.y+=(k-1)*.55;s.cam.lookAt(0,1.25,0);}};}
 if(window.__T)Object.assign(window.__T,{stg76:()=>STAGES.slice(0,4).map(x=>x.id),mEnd76:n=>miniEnd(true,n,900,[],[]),sm76:()=>startMatch(),R76,LQ76,rsp76,st76,oq76Why,lq76HTML,lq76PvOn,gd76Stars});
 
+/* ============ v77 · SIKLAB 2.9.1: the teacher's quarters reach every learner online ============
+   Bug: opening Quarter 2–4 only changed the teacher's own phone, and "Unlock all Q…" / "Lock all Q…" in Lessons
+   never reached the cloud. Online learners stayed on Isla Puwersa no matter what the teacher opened.
+   Hero Power: Quarters 2–4 also need Hero Power 400 / 700 / 1000 to play their stages. The teacher can now turn
+   that need off (or on again) for every learner in Lessons; before, the setting could not reach learners at all.
+   Now: an island opens for every learner when the teacher switches its quarter on in Lessons, or opens any of
+   its lessons (one lesson, "Unlock all", or "Unlock the island" in a Live Quest). Quarter 1 is always open. */
+const R77={seen:null};
+/* config/app may not exist yet on a new Firebase project: update fails there, so it is created with a merge */
+function cfg77(o,tag){try{return FB.update('config/app',o).catch(e=>{if(/not-found|no document/i.test(String((e&&(e.code||e.message))||e)))return FB.set('config/app',o,true);throw e;}).catch(e=>clWarn(e,tag||'config'));}catch(e){}}
+function isl77Cloud(id){if(!(typeof clOk==='function'&&clOk()&&APPCFG.got))return false;
+ if(APPCFG.isl&&APPCFG.isl[id])return true;
+ const L=APPCFG.lsn;return !!(L&&typeof L==='object'&&LESSONS.some(l=>l.isl===id&&L[l.id]));}
+function isl77Local(id){const T=S&&S.teacher;if(!T)return false;if(T.isl&&T.isl[id])return true;return !!(T.lsn&&LESSONS.some(l=>l.isl===id&&T.lsn[l.id]));}
+islOpen=function(id){return id==='phys'||!!(S&&S.teacher&&S.teacher.isl&&S.teacher.isl[id])||isl77Cloud(id)||(typeof clT==='function'&&clT()&&isl77Local(id));};
+/* the teacher's quarter switches, saved to the cloud */
+function isl77Map(){const m={};ISLANDS.forEach(I=>{if(I.id!=='phys')m[I.id]=!!((APPCFG.isl&&APPCFG.isl[I.id])||(S.teacher&&S.teacher.isl&&S.teacher.isl[I.id]));});return m;}
+function isl77Push(m){S.teacher.isl=Object.assign({},S.teacher.isl||{},m);save();
+ if(typeof clT==='function'&&clT()&&window.FB){APPCFG.isl=Object.assign({},APPCFG.isl||{},m);cfg77({isl:m},'isl');}}
+function lsn77Push(){if(typeof clT==='function'&&clT()&&window.FB){cfg77({lsn:Object.assign({},S.teacher.lsn||{})},'lsn');}}
+A.isl77=d=>{const I=islById(d.id);if(!I||I.id==='phys')return;const m=isl77Map();m[I.id]=!m[I.id];isl77Push(m);sfx(m[I.id]?'good':'tap');
+ toast(m[I.id]?I.n+' (Quarter '+I.q+') is open for every learner.':I.n+' is closed again (learners keep the stars they won).');render();};
+{const f=A.tIsl;A.tIsl=function(d){const r=f.apply(this,arguments);if(typeof clT==='function'&&clT())isl77Push(isl77Map());return r;};}
+{const f=A.demoIsl;A.demoIsl=function(){const r=f.apply(this,arguments);if(typeof clT==='function'&&clT())isl77Push(isl77Map());return r;};}
+/* "Unlock all" opens the quarter too; both buttons now reach the cloud */
+{const f=A.lsUnAll;A.lsUnAll=function(d){const r=f.apply(this,arguments);lsn77Push();const I=islById(d.t);if(I&&I.id!=='phys'&&!isl77Map()[I.id]){const m=isl77Map();m[I.id]=true;isl77Push(m);toast(I.n+' (Quarter '+I.q+') is open for every learner.');}return r;};}
+{const f=A.lsLkAll;A.lsLkAll=function(d){const r=f.apply(this,arguments);lsn77Push();return r;};}
+/* the Lessons screen: one switch per quarter */
+{const f=vLessons;vLessons=function(){let h=f.apply(this,arguments);const id=UI.lsf||'phys',I=islById(id);if(!I)return h;
+ const on=islOpen(id),sw=id==='phys'?'':'<button class="toggle" data-act="isl77" data-id="'+id+'"><span>Open Quarter '+I.q+' for learners</span><span>'+(isl77Map()[id]?'ON':'OFF')+'</span></button>';
+ const box='<div class="panel plain isl77"><div class="row" style="align-items:center;gap:10px"><div class="isl77i">'+(on?'🏝️':'🔒')+'</div><div style="flex:1"><b>'+esc(I.n)+' · Quarter '+I.q+': '+(on?'open':'closed')+' for learners</b><div class="small muted">'+
+  (id==='phys'?'Quarter 1 is always open.':on?'Every learner’s phone shows this island. Its stages follow the lessons you unlock below.':'Learners see it locked. Switch the quarter on, or unlock any of its lessons, and it opens on every phone.')+'</div></div></div>'+sw+'</div>';
+ const hp=id==='phys'?'':'<button class="toggle" data-act="hpq77"><span>Hero Power needed to play Quarters 2–4 ('+HPREQ.chem+' / '+HPREQ.bio+' / '+HPREQ.earth+')</span><span>'+(hpq77()?'ON':'OFF')+'</span></button>';
+ return h.replace('<div class="panel plain lsunl">',box.replace(/<\/div>$/,hp+'</div>')+'<div class="panel plain lsunl">');};}
+/* Hero Power need: on unless the teacher turns it off (config/app.hpq = false) */
+function hpq77(){if(typeof clOk==='function'&&clOk()&&APPCFG.got&&APPCFG.hpq!==undefined&&APPCFG.hpq!==null)return APPCFG.hpq!==false;return !(S.teacher&&S.teacher.hpReq===false);}
+A.hpq77=()=>{const on=!hpq77();S.teacher.hpReq=on;APPCFG.hpq=on;save();if(typeof clT==='function'&&clT()&&window.FB)cfg77({hpq:on},'hpq');sfx('tap');
+ toast(on?'Learners need Hero Power '+HPREQ.chem+' / '+HPREQ.bio+' / '+HPREQ.earth+' for Quarters 2–4.':'Hero Power is no longer needed: an open quarter is enough.');render();};
+/* learners: a toast when the teacher opens an island */
+{const f=cfgApply;cfgApply=function(){const r=f.apply(this,arguments);try{if(!S||!S.hero||(typeof clT==='function'&&clT()))return r;
+ if(APPCFG.got&&APPCFG.hpq!==undefined&&APPCFG.hpq!==null&&S.teacher){const v=APPCFG.hpq!==false;if(S.teacher.hpReq!==v){S.teacher.hpReq=v;save();if(V.name==='map'&&!isTyping())render();}}
+ const now=ISLANDS.filter(I=>I.id!=='phys'&&islOpen(I.id)).map(I=>I.id);
+ if(R77.seen){const nw=now.filter(x=>!R77.seen.includes(x));if(nw.length){const I=islById(nw[nw.length-1]);toast('🏝️ '+I.n+' is open! Your teacher started Quarter '+I.q+'.');sfx('good');if(['map','home'].includes(V.name)&&!isTyping())render();}}
+ R77.seen=now;}catch(e){}return r;};}
+/* the locked-island message says what really opens it */
+{const w=warModal;warModal=function(m){if(m.t==='islLocked'){const I=islById(m.id);if(I)return '<div class="ptitle outline">'+esc(I.n).toUpperCase()+'</div><div class="small muted" style="text-align:center;font-weight:700">QUARTER '+I.q+' · '+esc(I.s).toUpperCase()+'</div><div style="text-align:center;font-size:48px">🔒</div><p style="margin:0;text-align:center">'+esc(I.n)+' opens when your teacher starts <b>Quarter '+I.q+'</b>. It opens on your phone by itself, no code needed.</p><div class="comp"><b>WHAT YOU’LL LEARN</b><ul class="blist">'+TOPICS.filter(t=>t.isl===I.id).map(t=>'<li>'+esc(t.n)+'</li>').join('')+'</ul></div><button class="gbtn dark block" data-act="qok">OK</button>';}
+ return w.apply(this,arguments);};}
+if(window.__T)Object.assign(window.__T,{islOpen:id=>islOpen(id),hpOk:i=>hpOk(i),hpq77,isl77Map,APPCFG});
+
 /* ============ BOOT ============ */
 try{if(window.claude&&window.claude.hot&&window.claude.hot.snapshot)window.claude.hot.snapshot(()=>({S}));}catch(e){}
 if(window.claude&&window.claude.hot&&window.claude.hot.ready)window.claude.hot.ready(start);else start((window.claude&&window.claude.hot&&window.claude.hot.data)||{});
 })();
 </script>
 <!-- school server bridge (built from src/main.jsx by "npm run build") -->
-<script src="siklab-cloud.js?b=1008903"></script>
+<script src="siklab-cloud.js?b=1009429"></script>
 </body>
 </html>
