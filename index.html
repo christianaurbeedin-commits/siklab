@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>Project SIKLAB v2.6.0</title>
+<title>Project SIKLAB v2.8.0</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -3274,7 +3274,7 @@ body,button,input,select,textarea{font-family:var(--body)}
 .reel58ask{font-weight:800;color:#ffe27a;padding:10px}
 .lsntitle .reel58go{margin-top:12px}
 /* v64 · version badge (top right of the main screens and the login screen) */
-:root{--appver:"v2.6.0"}
+:root{--appver:"v2.8.0"}
 .hud::after{content:var(--appver);position:absolute;right:10px;bottom:-5px;z-index:3;pointer-events:none;font:800 9px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.4px;color:#ffc600;background:#2b1a03;border:1px solid rgba(255,198,0,.6);border-radius:7px;padding:2px 6px;box-shadow:0 2px 6px rgba(0,0,0,.45)}
 .title.login .lgtop::after{content:var(--appver);position:absolute;top:-10px;right:-6px;z-index:3;pointer-events:none;font:800 10px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.4px;color:#ffc600;background:rgba(43,26,3,.92);border:1px solid rgba(255,198,0,.6);border-radius:8px;padding:3px 7px}
 /* v64 · reset codes */
@@ -3729,6 +3729,101 @@ body,button,input,select,textarea{font-family:var(--body)}
 .q72pp{background:#ffc6001a;border:1px solid #ffc60066;border-radius:12px;padding:8px 10px;margin-bottom:8px;font-size:13.5px}
 .q72pp summary{font-weight:800;cursor:pointer}.q72pp p{margin:4px 0;font-style:italic;line-height:1.4}.q72pp small{display:block;opacity:.8}
 .q72pf{background:#2fbf711f;border:1px solid #2fbf7166;border-radius:10px;padding:7px 10px;font-size:13px;line-height:1.35;margin-bottom:8px}
+
+/* ===== v73 · game-like Objective Quest ===== */
+.oqar{position:relative;display:flex;align-items:center;gap:8px;background:linear-gradient(180deg,#ffffff12,#00000040);border:1px solid #ffffff24;border-radius:16px;padding:8px 10px;min-height:76px;overflow:hidden}
+.oqar.shk{animation:oq73shk .45s}
+@keyframes oq73shk{15%{transform:translateX(-7px)}35%{transform:translateX(6px)}55%{transform:translateX(-4px)}75%{transform:translateX(3px)}100%{transform:none}}
+.oqar.shk::after{content:"";position:absolute;inset:0;background:#ff3b3b;opacity:0;animation:oq73red .45s;animation-delay:inherit;pointer-events:none}
+@keyframes oq73red{20%{opacity:.35}100%{opacity:0}}
+.oqhero{display:flex;flex-direction:column;align-items:center;gap:3px;flex:none}
+.oqav .framepv{border-radius:50%;overflow:hidden;box-shadow:0 0 0 2px #ffc600}
+.oqhearts{font-size:11px;letter-spacing:-1px;white-space:nowrap}
+.oqhearts span{opacity:.45}
+.oqhearts.lq{letter-spacing:0;font-weight:800;color:#ffe27a}
+.oqvs{flex:1;text-align:center;font-weight:900}
+.oqvs span{opacity:.5;font-size:13px}
+.oqvs em{font-style:normal;color:#ffc600;font-size:20px;display:inline-block;animation:oq73pop .4s}
+@keyframes oq73pop{40%{transform:scale(1.45)}100%{transform:none}}
+.oqfoe{display:flex;flex-direction:column;align-items:center;gap:2px;width:44%;flex:none}
+.oqfe{font-size:40px;line-height:1}
+.oqfe.hit{animation:oq73hit .5s}
+@keyframes oq73hit{0%{filter:none}20%{transform:translateX(6px) rotate(9deg);filter:brightness(2.2) drop-shadow(0 0 8px #fff)}55%{transform:translateX(-3px) rotate(-5deg)}100%{transform:none;filter:none}}
+.oqfoe b{font-size:11.5px;opacity:.9}
+.oqfoe .oqhp{width:100%}
+.oqbolt{position:absolute;top:22px;left:58px;font-size:26px;pointer-events:none;animation:oq73bolt .45s ease-in forwards;opacity:0}
+.oqbolt.crit{font-size:32px}
+@keyframes oq73bolt{0%{left:58px;opacity:1;transform:scale(.7)}90%{opacity:1}100%{left:72%;opacity:0;transform:scale(1.3)}}
+.oqdmg{position:absolute;right:10px;top:2px;font-weight:900;font-size:15px;text-align:right;color:#ffe27a;text-shadow:0 2px 0 #8a5005;pointer-events:none;opacity:0;animation:oq73dmg 1.05s ease-out forwards}
+.oqdmg.crit{color:#ff9a3c;font-size:18px}
+.oqdmg.bad{left:12px;right:auto;color:#ff8080;text-shadow:0 2px 0 #5c0000}
+.oqdmg small{display:block;font-size:11px;color:#7ef0ae}
+@keyframes oq73dmg{0%{opacity:0;transform:translateY(10px) scale(.8)}20%{opacity:1;transform:translateY(0) scale(1.15)}75%{opacity:1}100%{opacity:0;transform:translateY(-16px)}}
+.oqslash{position:absolute;left:8px;top:8px;font-size:38px;opacity:0;pointer-events:none;animation:oq73sl .6s forwards}
+@keyframes oq73sl{0%{opacity:0;transform:scale(.4) rotate(-20deg)}30%{opacity:1;transform:scale(1.2)}100%{opacity:0;transform:scale(1)}}
+.oqsky{position:relative;height:230px;border-radius:16px;background:linear-gradient(180deg,#1b3a5c 0%,#25507a 60%,#2d6a4f 100%);border:1px solid #ffffff2a;overflow:hidden}
+.oqcnt{position:absolute;right:8px;top:6px;font-size:11.5px;font-weight:800;opacity:.85;z-index:2}
+.oqground{position:absolute;left:0;right:0;bottom:0;height:12px;background:repeating-linear-gradient(90deg,#8a5005 0 14px,#6b3e04 14px 28px)}
+.oqsky .oqcard{position:absolute;left:8%;right:8%;top:8px;font-size:16px;padding:12px 12px;z-index:1}
+.oqsky .oqcard.oqfall{animation-name:oq73fall;animation-timing-function:linear;animation-fill-mode:forwards}
+@keyframes oq73fall{0%{top:-70px}100%{top:calc(100% - 92px)}}
+.oqsky .oqcard.ok,.oqsky .oqcard.no{top:40px}
+.oqbridge{display:flex;align-items:center;gap:4px;background:linear-gradient(180deg,#25507a,#0b1420);border-radius:14px;padding:10px 8px;border:1px solid #ffffff22}
+.oqbridge i{flex:1;height:22px;border-radius:5px;border:2px dashed #ffffff40;display:grid;place-items:center;font-style:normal;font-weight:900;font-size:12px;color:#3b2200}
+.oqbridge i.on{background:linear-gradient(180deg,#d69a4a,#8a5005);border:2px solid #ffc600;animation:oq73plank .35s}
+.oqbridge i.next{border-color:#ffc600;box-shadow:0 0 0 3px #ffc60033}
+@keyframes oq73plank{0%{transform:translateY(-14px);opacity:0}100%{transform:none;opacity:1}}
+.oqb0 .framepv{border-radius:50%;overflow:hidden}
+.oqb1{font-size:24px}
+.oqrules{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.oqrules span{font-size:12px;font-weight:700;background:#ffffff14;border:1px solid #ffffff30;border-radius:999px;padding:4px 10px}
+@media (prefers-reduced-motion:reduce){.oqar.shk,.oqar.shk::after,.oqfe.hit,.oqbolt,.oqvs em,.oqbridge i.on{animation:none!important}.oqdmg,.oqslash{animation-duration:.01s!important}}
+
+/* ===== v74 · Objective Quest in 3D ===== */
+.oq3cv{position:fixed;left:0;top:0;width:100vw;height:100vh;pointer-events:none;z-index:4;display:none}
+.oq3h{position:absolute;inset:0;pointer-events:none}
+.oq3t{font:inherit;font-size:12px;font-weight:900;color:#ffe27a;background:#ffffff14;border:1.5px solid #ffc60088;border-radius:9px;padding:5px 8px;min-width:38px;min-height:32px;cursor:pointer}
+.oqar.d3{height:172px;min-height:172px;padding:0;align-items:flex-start;background:radial-gradient(90% 80% at 50% 100%,color-mix(in srgb,var(--lc2) 55%,#1b3a5c) 0%,#0e1d33 75%)}
+.oqar.d3 .oqav,.oqar.d3 .oqfe,.oqar.d3 .oqbolt,.oqar.d3 .oqslash{visibility:hidden}
+.oqar.d3 .oqhero{position:absolute;left:8px;top:6px;flex-direction:row;z-index:1}
+.oqar.d3 .oqav{display:none}
+.oqar.d3 .oqhearts{font-size:12px;background:#00000055;border-radius:999px;padding:3px 8px}
+.oqar.d3 .oqvs{position:absolute;left:0;right:0;top:4px;z-index:1}
+.oqar.d3 .oqvs span{display:none}
+.oqar.d3 .oqfoe{position:absolute;right:8px;top:6px;width:40%;align-items:flex-end;z-index:1}
+.oqar.d3 .oqfoe b{background:#00000055;border-radius:999px;padding:1px 8px}
+.oqar.d3 .oqdmg{top:34px;right:14px}
+.oqar.d3 .oqdmg.bad{top:34px;left:14px;right:auto;text-align:left}
+.oqsky.d3 .oqcard{visibility:hidden}
+.oqsky.d3{background:linear-gradient(180deg,#14304f 0%,#25507a 55%,#2d6a4f 100%)}
+.oqbridge.d3{position:relative;height:118px;padding:0;overflow:hidden;background:linear-gradient(180deg,#25507a 0%,#14304f 60%,#0b1420 100%)}
+.oqbridge.d3>i,.oqbridge.d3>span{visibility:hidden}
+.oqhint.oq3no{color:#ffd27a;font-weight:800;opacity:1}
+.oqsky.d3 .oqcnt{top:auto;bottom:16px;right:auto;left:8px;background:#00000055;border-radius:999px;padding:2px 8px}
+
+/* ===== v75 · guardian challenge, Review Battle, graded duel ===== */
+.mq75{font-size:12px;line-height:1.3;background:#ffc60022;border:1px solid #ffc60066;border-radius:8px;padding:4px 8px;margin:4px 0}
+.rv75b{display:flex;flex-direction:column;gap:5px;background:linear-gradient(180deg,#ffc60026,#8a500533);border:2px solid #ffc600;border-radius:14px;padding:10px 12px;margin:8px 0}
+.rv75b b{color:#ffc600}.rv75b span{font-size:13px;font-weight:700}.rv75b small{font-size:12px;opacity:.85}
+.rv75{margin-bottom:10px}.rv75r{display:flex;flex-direction:column;gap:2px;padding:6px 0;border-bottom:1px solid #ffffff14}
+.rv75r b{color:#ffc600;font-size:12.5px}.rv75r span{font-size:13px}.rv75r em{font-style:normal;font-weight:800;font-size:12.5px}
+.rv75chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 10px}
+.rv75chips .chip{font:inherit;font-size:13px;font-weight:700;color:#fff;background:#ffffff14;border:1.5px solid #ffffff40;border-radius:999px;padding:6px 12px;min-height:36px;cursor:pointer}
+.rv75chips .chip.on{background:#ffc600;color:#3b2200;border-color:#ffe27a}
+.rv75st{margin-bottom:10px}
+.rv75isl{background:#ffffff0c;border-radius:12px;padding:6px 10px;margin-bottom:6px}
+.rv75isl summary{cursor:pointer;padding:4px 0}
+.rv75l{font:inherit;display:block;width:100%;text-align:left;color:#fff;background:#ffffff0f;border:1.5px solid #ffffff2a;border-radius:10px;padding:8px 10px;margin:5px 0;font-size:13px;cursor:pointer;min-height:40px}
+.rv75l.on{background:#2fbf7133;border-color:#2fbf71}
+.rv75l b{color:#ffc600;margin-right:4px}
+.rv75lo{display:flex;flex-direction:column;gap:6px}
+.rv75row p{margin:0;font-size:13px}.rv75row small{display:block;font-size:12px;opacity:.9}
+.oqhearts.gd{display:flex;align-items:center;gap:6px;letter-spacing:0;font-size:12px}
+.oqhp.me{display:inline-block;width:90px;height:9px}.oqhp.me i{background:linear-gradient(90deg,#2fbf71,#7ef0ae)}
+.oq75tm{float:right;font-size:13px;font-weight:900;color:#7ef0ae;background:#00000055;border-radius:999px;padding:2px 9px;margin-left:6px}
+.oq75tm.low,#oq75tm.low{color:#ff8a65}
+.gd75r{text-align:center;font-weight:800}
+.gd75p{gap:8px}.gd75p span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.gd75p span:last-child{text-align:right}.gd75p i{font-style:normal}
 
 </style>
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#140f36"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="SIKLAB"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png"><meta name="description" content="Project SIKLAB: a G11 General Science adventure game for Manuel Luis Quezon Senior High School, SDO Manila.">
@@ -36850,7 +36945,8 @@ function mobaScene2(host,opt){const M=opt.M,low=opt.low;const SC=1/40,X=x=>(x-80
  const GK=[0,1].map(t=>geo(b=>{b.color('#6b6f8a').prism(hexP(1.9),0,.5);b.color(t?'#5a1a2a':'#1a2f5a').prism(hexP(1.55),.5,.95);b.color('#ffc600');for(let i=0;i<6;i++){const a=i/6*PI*2;b.cyl(.09,.12,.9,6,{p:[Math.cos(a)*1.3,1.3,Math.sin(a)*1.3]});}}));
  const GCamp=geo(b=>{b.color('#7a3fd0').sphere(.5,10,8,{p:[0,.5,0],s:[1,.8,1]});b.color('#ffffff').sphere(.12,6,4,{p:[-.18,.65,.4]}).sphere(.12,6,4,{p:[.18,.65,.4]});b.color('#14112e').sphere(.06,5,3,{p:[-.18,.65,.5]}).sphere(.06,5,3,{p:[.18,.65,.5]});b.color('#c77dff').cyl(0,.12,.35,5,{p:[-.25,1,0]}).cyl(0,.12,.35,5,{p:[.25,1,0]});});
  const GGol=geo(b=>{b.color('#6b6f8a').box(1.4,1.5,1,{p:[0,1.5,0]});b.color('#8a8fa8').sphere(.55,7,5,{p:[0,2.6,0]});b.color('#ffc600').box(.5,.1,.06,{p:[0,2.65,.5]});b.color('#5b5f78').box(.45,1.2,.45,{p:[-1,1.4,0]}).box(.45,1.2,.45,{p:[1,1.4,0]}).box(.45,.8,.45,{p:[-.4,.4,0]}).box(.45,.8,.45,{p:[.4,.4,0]});b.color('#7fe8ff').sphere(.25,6,4,{p:[0,1.6,.5]});});
- const GCrate=geo(b=>{b.color('#8a5005').box(.6,.6,.6);b.color('#ffc600').box(.64,.1,.64).box(.1,.64,.64);});
+const GGD={phys:geo(b=>{b.color('#7d8fa8').box(1.3,1.3,.9,{p:[0,1.5,0]}).box(.8,.6,.7,{p:[0,2.5,0]});b.color('#ffd23f').box(.18,.1,.06,{p:[-.18,2.55,.36]}).box(.18,.1,.06,{p:[.18,2.55,.36]});b.color('#3a4660').box(.4,1.1,.4,{p:[-.9,1.5,0]}).box(.4,1.1,.4,{p:[.9,1.5,0]}).box(.4,.8,.4,{p:[-.35,.4,0]}).box(.4,.8,.4,{p:[.35,.4,0]}).box(.06,.45,.06,{p:[0,3.0,0]});b.color('#46d7ff').sphere(.28,6,4,{p:[0,1.6,.45]});b.color('#7fe8ff').sphere(.12,5,4,{p:[0,3.28,0]});}),chem:geo(b=>{b.color('#38e08f').sphere(.9,8,6,{p:[0,1.2,0]});b.color('#cfefff').box(.42,.8,.42,{p:[0,2.35,0]});b.color('#8a5a2a').box(.48,.22,.48,{p:[0,2.85,0]});b.color('#ffffff').sphere(.14,6,4,{p:[-.28,1.45,.78]}).sphere(.14,6,4,{p:[.28,1.45,.78]});b.color('#9dffc8').sphere(.16,5,4,{p:[-1.15,1.9,0]}).sphere(.13,5,4,{p:[1.1,2.2,.2]}).sphere(.11,5,4,{p:[.2,2.9,-.6]});}),bio:geo(b=>{b.color('#6b4423').box(.7,1.6,.7,{p:[0,.8,0]});b.color('#2fbf71').sphere(.85,6,4,{p:[0,2.1,0]});b.color('#1f8a4c').sphere(.55,6,4,{p:[-.7,1.8,.1]}).sphere(.55,6,4,{p:[.7,1.85,-.1]}).box(.25,.9,.25,{p:[-.65,1,.1]}).box(.25,.9,.25,{p:[.65,1,.1]});b.color('#d8ff5a').sphere(.1,5,4,{p:[-.15,1.15,.36]}).sphere(.1,5,4,{p:[.15,1.15,.36]});}),earth:geo(b=>{b.color('#8a8f99').sphere(.8,5,4,{p:[0,1.3,0]}).sphere(.45,5,4,{p:[0,2.3,0]});b.color('#6f7480').sphere(.42,5,4,{p:[-.95,1.6,0]}).sphere(.42,5,4,{p:[.95,1.6,0]}).sphere(.33,5,4,{p:[-.35,.35,0]}).sphere(.33,5,4,{p:[.35,.35,0]});b.color('#ff8a3d').box(.5,.06,.06,{p:[.15,1.35,.78]}).box(.35,.06,.06,{p:[-.2,1.05,.76]}).box(.14,.08,.06,{p:[-.15,2.35,.42]}).box(.14,.08,.06,{p:[.15,2.35,.42]});})};
+  const GCrate=geo(b=>{b.color('#8a5005').box(.6,.6,.6);b.color('#ffc600').box(.64,.1,.64).box(.1,.64,.64);});
  const GRune=geo(b=>{b.color('#ffc600').prism(hexP(.55),0,.2);b.color('#8a5005').prism(hexP(.36),.2,.25);});
  const wg={};const WG=(t,c)=>wg[t+c]||(wg[t+c]=weaponGeo(t,c));
  const nodes=new Map(),ovs=new Map(),fxn=new Map(),nums=new Map(),pick=new Map();
@@ -36865,7 +36961,7 @@ function mobaScene2(host,opt){const M=opt.M,low=opt.low;const SC=1/40,X=x=>(x-80
   else if(u.kind==='core'&&u.hq){n=new N();n.add(new N({geo:geo(b=>{b.color('#6b6f8a').prism(hexP(2.1),0,.4);b.color(TC[u.side]).prism(hexP(1.9),.4,.5);})}));n.add(new N({geo:geo(b=>bldModel(b,'hq',{roof:u.roof||(u.side?'#ff6b35':'#ff6b35')})),p:[0,.5,0],s:[1.35,1.35,1.35],r:[0,u.side?PI:0,0]}));n.gem=new N({geo:geo(b=>b.color(TC[u.side]).sphere(.8,4,2,{s:[1,1.6,1]})),p:[0,5.2,0],em:.6});n.ring=new N({geo:geo(b=>{b.color('#ffc600');for(let k=0;k<14;k++){const a=k/14*PI*2;b.sphere(.09,4,3,{p:[Math.cos(a)*1.3,0,Math.sin(a)*1.3]});}}),p:[0,5.2,0],em:.8});n.add(n.gem,n.ring);}
   else if(u.kind==='tower'||u.kind==='turret'){const big=u.kind==='turret';n=new N({geo:GT[u.side][big?1:0]});n.gem=new N({geo:geo(b=>b.color(TC[u.side]).sphere(.5,6,4)),p:[0,big?4.75:3.9,0],em:.55});n.add(n.gem);}
   else if(u.kind==='core'){n=new N({geo:GK[u.side]});n.gem=new N({geo:geo(b=>b.color(TC[u.side]).sphere(1.1,4,2,{s:[1,1.6,1]})),p:[0,2.8,0],em:.6});n.ring=new N({geo:geo(b=>{b.color('#ffc600');for(let k=0;k<14;k++){const a=k/14*PI*2;b.sphere(.1,4,3,{p:[Math.cos(a)*1.6,0,Math.sin(a)*1.6]});}}),p:[0,2.8,0],em:.8});n.add(n.gem,n.ring);}
-  else if(u.kind==='camp')n=new N({geo:GCamp});else if(u.kind==='golem')n=new N({geo:GGol});else n=new N({geo:GCamp});
+  else if(u.kind==='camp')n=new N({geo:GCamp});else if(u.kind==='golem')n=new N({geo:(u.gk&&GGD[u.gk])||GGol});else n=new N({geo:GCamp});
   s.add(n);nodes.set(u,n);
   const big=u.kind==='hero'||u.kind==='tower'||u.kind==='turret'||u.kind==='core'||u.kind==='golem';
   const el=s.tag('<div class="m3bar'+(big?' big':'')+(u.side===1?' foe':u.side===2?' neu':'')+(u.me?' me':'')+'">'+(u.kind==='hero'?'<span><b class="lv">1</b>'+(u.me?'YOU':u.nm)+'</span>':u.bname?'<span class="bn">'+u.bname+(u.blv?' Lv'+u.blv:'')+'</span>':'')+'<i></i><em></em></div>','m3t');ovs.set(u,el);u._hp=u.hp;return n;};
@@ -36936,7 +37032,8 @@ function mobaScene3(host,opt){const M=opt.M,low=opt.low;const SC=1/40,HW=opt.W/2
  const GK=[0,1].map(t=>geo(b=>{b.color('#6b6f8a').prism(hexP(1.9),0,.5);b.color(((t?1:0)!==(MR<0?1:0))?'#5a1a2a':'#1a2f5a').prism(hexP(1.55),.5,.95);b.color('#ffc600');for(let i=0;i<6;i++){const a=i/6*PI*2;b.cyl(.09,.12,.9,6,{p:[Math.cos(a)*1.3,1.3,Math.sin(a)*1.3]});}}));
  const GCamp=geo(b=>{b.color('#7a3fd0').sphere(.5,10,8,{p:[0,.5,0],s:[1,.8,1]});b.color('#ffffff').sphere(.12,6,4,{p:[-.18,.65,.4]}).sphere(.12,6,4,{p:[.18,.65,.4]});b.color('#14112e').sphere(.06,5,3,{p:[-.18,.65,.5]}).sphere(.06,5,3,{p:[.18,.65,.5]});b.color('#c77dff').cyl(0,.12,.35,5,{p:[-.25,1,0]}).cyl(0,.12,.35,5,{p:[.25,1,0]});});
  const GGol=geo(b=>{b.color('#6b6f8a').box(1.4,1.5,1,{p:[0,1.5,0]});b.color('#8a8fa8').sphere(.55,7,5,{p:[0,2.6,0]});b.color('#ffc600').box(.5,.1,.06,{p:[0,2.65,.5]});b.color('#5b5f78').box(.45,1.2,.45,{p:[-1,1.4,0]}).box(.45,1.2,.45,{p:[1,1.4,0]}).box(.45,.8,.45,{p:[-.4,.4,0]}).box(.45,.8,.45,{p:[.4,.4,0]});b.color('#7fe8ff').sphere(.25,6,4,{p:[0,1.6,.5]});});
- const GCrate=geo(b=>{b.color('#8a5005').box(.6,.6,.6);b.color('#ffc600').box(.64,.1,.64).box(.1,.64,.64);});
+const GGD={phys:geo(b=>{b.color('#7d8fa8').box(1.3,1.3,.9,{p:[0,1.5,0]}).box(.8,.6,.7,{p:[0,2.5,0]});b.color('#ffd23f').box(.18,.1,.06,{p:[-.18,2.55,.36]}).box(.18,.1,.06,{p:[.18,2.55,.36]});b.color('#3a4660').box(.4,1.1,.4,{p:[-.9,1.5,0]}).box(.4,1.1,.4,{p:[.9,1.5,0]}).box(.4,.8,.4,{p:[-.35,.4,0]}).box(.4,.8,.4,{p:[.35,.4,0]}).box(.06,.45,.06,{p:[0,3.0,0]});b.color('#46d7ff').sphere(.28,6,4,{p:[0,1.6,.45]});b.color('#7fe8ff').sphere(.12,5,4,{p:[0,3.28,0]});}),chem:geo(b=>{b.color('#38e08f').sphere(.9,8,6,{p:[0,1.2,0]});b.color('#cfefff').box(.42,.8,.42,{p:[0,2.35,0]});b.color('#8a5a2a').box(.48,.22,.48,{p:[0,2.85,0]});b.color('#ffffff').sphere(.14,6,4,{p:[-.28,1.45,.78]}).sphere(.14,6,4,{p:[.28,1.45,.78]});b.color('#9dffc8').sphere(.16,5,4,{p:[-1.15,1.9,0]}).sphere(.13,5,4,{p:[1.1,2.2,.2]}).sphere(.11,5,4,{p:[.2,2.9,-.6]});}),bio:geo(b=>{b.color('#6b4423').box(.7,1.6,.7,{p:[0,.8,0]});b.color('#2fbf71').sphere(.85,6,4,{p:[0,2.1,0]});b.color('#1f8a4c').sphere(.55,6,4,{p:[-.7,1.8,.1]}).sphere(.55,6,4,{p:[.7,1.85,-.1]}).box(.25,.9,.25,{p:[-.65,1,.1]}).box(.25,.9,.25,{p:[.65,1,.1]});b.color('#d8ff5a').sphere(.1,5,4,{p:[-.15,1.15,.36]}).sphere(.1,5,4,{p:[.15,1.15,.36]});}),earth:geo(b=>{b.color('#8a8f99').sphere(.8,5,4,{p:[0,1.3,0]}).sphere(.45,5,4,{p:[0,2.3,0]});b.color('#6f7480').sphere(.42,5,4,{p:[-.95,1.6,0]}).sphere(.42,5,4,{p:[.95,1.6,0]}).sphere(.33,5,4,{p:[-.35,.35,0]}).sphere(.33,5,4,{p:[.35,.35,0]});b.color('#ff8a3d').box(.5,.06,.06,{p:[.15,1.35,.78]}).box(.35,.06,.06,{p:[-.2,1.05,.76]}).box(.14,.08,.06,{p:[-.15,2.35,.42]}).box(.14,.08,.06,{p:[.15,2.35,.42]});})};
+  const GCrate=geo(b=>{b.color('#8a5005').box(.6,.6,.6);b.color('#ffc600').box(.64,.1,.64).box(.1,.64,.64);});
  const GRune=geo(b=>{b.color('#ffc600').prism(hexP(.55),0,.2);b.color('#8a5005').prism(hexP(.36),.2,.25);});
  const wg={};const WG=(t,c)=>wg[t+c]||(wg[t+c]=weaponGeo(t,c));
  const nodes=new Map(),ovs=new Map(),fxn=new Map(),nums=new Map(),pick=new Map();
@@ -36985,7 +37082,7 @@ function mobaScene3(host,opt){const M=opt.M,low=opt.low;const SC=1/40,HW=opt.W/2
   else if(u.kind==='core'&&u.hq){n=new N();n.add(new N({geo:geo(b=>{b.color('#6b6f8a').prism(hexP(2.1),0,.4);b.color(TC[u.side]).prism(hexP(1.9),.4,.5);})}));n.add(new N({geo:geo(b=>bldModel(b,'hq',{roof:u.roof||(u.side?'#ff6b35':'#ff6b35')})),p:[0,.5,0],s:[1.35,1.35,1.35],r:[0,(u.ry||0)+RY,0]}));n.gem=new N({geo:geo(b=>b.color(TC[u.side]).sphere(.8,4,2,{s:[1,1.6,1]})),p:[0,5.2,0],em:.6});n.ring=new N({geo:geo(b=>{b.color('#ffc600');for(let k=0;k<14;k++){const a=k/14*PI*2;b.sphere(.09,4,3,{p:[Math.cos(a)*1.3,0,Math.sin(a)*1.3]});}}),p:[0,5.2,0],em:.8});n.add(n.gem,n.ring);}
   else if(u.kind==='tower'||u.kind==='turret'){const big=u.kind==='turret';n=new N({geo:GT[u.side][big?1:0]});n.gem=new N({geo:geo(b=>b.color(TC[u.side]).sphere(.5,6,4)),p:[0,big?4.75:3.9,0],em:.55});n.add(n.gem);}
   else if(u.kind==='core'){n=new N({geo:GK[u.side]});n.gem=new N({geo:geo(b=>b.color(TC[u.side]).sphere(1.1,4,2,{s:[1,1.6,1]})),p:[0,2.8,0],em:.6});n.ring=new N({geo:geo(b=>{b.color('#ffc600');for(let k=0;k<14;k++){const a=k/14*PI*2;b.sphere(.1,4,3,{p:[Math.cos(a)*1.6,0,Math.sin(a)*1.6]});}}),p:[0,2.8,0],em:.8});n.add(n.gem,n.ring);}
-  else if(u.kind==='camp')n=new N({geo:GCamp});else if(u.kind==='golem')n=new N({geo:GGol});else n=new N({geo:GCamp});
+  else if(u.kind==='camp')n=new N({geo:GCamp});else if(u.kind==='golem')n=new N({geo:(u.gk&&GGD[u.gk])||GGol});else n=new N({geo:GCamp});
   s.add(n);nodes.set(u,n);
   {const rr=u.kind==='hero'?.62:u.kind==='minion'||u.kind==='rminion'?.4:u.kind==='cell'?.32:u.kind==='golem'?1.25:u.kind==='camp'?.62:0;if(rr){const sh=new N({geo:GSH,p:[0,.03,0],s:[rr,1,rr],op:.34});n.add(sh);}}
   if(u.kind==='hero'){n.aura=new N({geo:geo(b=>{b.color('#ffc600');for(let k=0;k<16;k++){const a=k/16*PI*2;b.box(.13,.05,.32,{p:[Math.cos(a)*1.05,.06,Math.sin(a)*1.05],r:[0,-a,0]});}b.color('#fff3b0').cyl(.95,.95,.02,24,{p:[0,.04,0]});}),op:.7,em:.9});n.pil=new N({geo:geo(b=>b.color('#ffe27a').cyl(.5,.85,3.4,18,{p:[0,1.7,0]})),op:.22,em:1});n.aura.vis=false;n.pil.vis=false;n.add(n.aura,n.pil);}
@@ -39795,7 +39892,7 @@ Object.assign(ART,{
 /* ===================== v10 · TITLE HEADING ===================== */
 function vTitle19(){let h=vTitle9();
  if(!S.hero&&UI.creating)return h.replace('<div class="ptitle outline" style="font-size:24px">CREATE YOUR HEAD SCIENTIST</div>',schoolHead('sm')+'<div class="ptitle outline" style="font-size:24px">CREATE YOUR HEAD SCIENTIST</div>');
- return h.replace(schoolStrip('tstrip'),'').replace('<div class="logowrap">',schoolHead()+'<div class="logowrap">').replace('Prototype v9','v2.6.0');}
+ return h.replace(schoolStrip('tstrip'),'').replace('<div class="logowrap">',schoolHead()+'<div class="logowrap">').replace('Prototype v9','v2.8.0');}
 function vHome10(){let h=vHome9().replace(schoolStrip('lob'),'');const t=S.hb.tr;
  return h.replace('<div class="ltiles">','<div class="ltiles three">').replace('<button class="ltile base"','<button class="ltile sd" data-act="go" data-v="hb"><span class="li sdi">⚔️</span><span><b>CLAN BATTLE</b><small>Hero battle · '+t+' 🏆</small></span></button><button class="ltile base"');}
 /* ===================== v10 · SCIENCE CAPSULES ===================== */
@@ -40186,7 +40283,7 @@ function warModal12(m){
 /* ===================== v12 · RENDER, ACTIONS, SAVE ===================== */
 function render12(){
  const app=$('app'),v=$('view');
- if(!S.hero&&!['title','tlogin','teacher','lessons','lesson','lqT','lqA','lqP','reel'].includes(V.name))V={name:'title'};
+ if(!S.hero&&!['title','tlogin','teacher','lessons','lesson','lqT','lqA','lqP','reel','rv75'].includes(V.name))V={name:'title'};
  checkJobs();
  app.classList.toggle('nofab',!['home','map','lever'].includes(V.name));
  v.classList.toggle('fixed',['rush','lever','boss','match','home','raid','moba'].includes(V.name)||(V.name==='map'&&gfx3())||(V.name==='title'&&!UI.creating));
@@ -47258,8 +47355,8 @@ function vLogin(){let h=vLogin44L();const L=UI.lg||{};
  if(L.step==='pick'&&fbOn()){const i=h.indexOf('data-act="lgNew"');if(i>0){const j=h.indexOf('</button>',i)+9;h=h.slice(0,j)+'<button class="gbtn blue block lgcloud" data-act="clLg">☁️ I have an account</button>'+clGetApp()+h.slice(j);}}
  if(L.step==='cloud')h=loginShell('<form class="lgcard" id="clform" novalidate><div class="lgh">LOG IN</div><div class="lgsub">Use the nickname and password you made when you signed up. Your save comes from the school server.</div><input id="clnick" maxlength="14" placeholder="Nickname" autocomplete="username" aria-label="Nickname" value="'+esc(L.nick||'')+'" autocapitalize="off" spellcheck="false">'+clInp('clpw','Password','current-password')+
   '<div class="lgerr" role="alert">'+(L.err||'')+'</div><button class="gbtn green block" type="submit"'+(L.busy?' disabled':'')+'>'+(L.busy?'☁️ Getting your save…':'Log in ▶')+'</button><button class="lglink" type="button" data-act="lgBack">‹ Back</button></form>');
- if(fbOn())h=h.replace('🔐 Saves are encrypted on this device · Project SIKLAB v44','🔐 Encrypted saves · ☁️ synced to the school server · Project SIKLAB v2.6.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));
- return h.replace(/Project SIKLAB v44/g,'Project SIKLAB v2.6.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));}
+ if(fbOn())h=h.replace('🔐 Saves are encrypted on this device · Project SIKLAB v44','🔐 Encrypted saves · ☁️ synced to the school server · Project SIKLAB v2.8.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));
+ return h.replace(/Project SIKLAB v44/g,'Project SIKLAB v2.8.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));}
 function clGetApp(){if(!window.FB||FB.native)return '';const ua=navigator.userAgent;const ios=/iPad|iPhone|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);const sa=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
  if(/Android/i.test(ua)&&FB.cfg&&FB.cfg.apk)return '<a class="lglink lgapp" href="'+esc(FB.cfg.apk)+'" rel="noopener">📱 Get the Android app</a>';
  if(ios&&!sa)return '<div class="lgsub small lgapp">📱 iPhone: tap Share › <b>Add to Home Screen</b> to open SIKLAB like an app.</div>';return '';}
@@ -51264,7 +51361,7 @@ RL.reels.E10=mkReel2({id:'E10',isle:ISLE,title:'Is your family ready for a disas
 
 /* ============ v64 · SIKLAB 2.0.0: version badge · teacher reset codes · delete Monitoring entries ============ */
 /* version: MAJOR.MINOR.PATCH (MAJOR = big change for a new school year, MINOR = new features, PATCH = fixes only) */
-const APP_VER='2.6.0';window.SIKLAB_VER=APP_VER;
+const APP_VER='2.8.0';window.SIKLAB_VER=APP_VER;
 try{document.documentElement.style.setProperty('--appver','"v'+APP_VER+'"');}catch(e){}
 
 /* ---------- 1. learner: keep a copy of the save key on the server so a teacher can make a reset code ---------- */
@@ -53248,6 +53345,60 @@ OQ72D.E10=[
  [["sort","Pack the family go-bag.",["Go-bag item","Leave it behind"],[["Drinking water",0],["Flashlight and batteries",0],["First-aid kit and medicines",0],["Copies of IDs in a plastic bag",0],["Whistle",0],["Big television",1],["Glass decorations",1],["Video game console",1]]],["pick","The family plan.",[["Why does a family preparedness plan need an agreed meeting place?","So members can find each other if they get separated","To store the go-bag","To watch TV together","It is not needed"]]]],
  [["order","Put the steps of a community-based DRRM plan in order.",["Map the hazards and the people at risk in the barangay","Set up an early warning system (sirens, text alerts)","Identify evacuation centers and routes","Hold regular drills with residents","Review and improve the plan after drills and real events"]]]];
 
+/* ---------- 2.8.0: a 5th item for every 4-item gate, so each objective has at least 5 graded-duel questions ---------- */
+[["P1",3,["Electric fans and water pumps in Filipino homes run on motors. Which physics idea makes a motor turn?","A current in a coil inside a magnetic field feels a force","Sound waves push the blades","Heat rises and spins the coil","Light presses on the blades"]],
+ ["P2",3,["In the table, the rotational partner of “mass resists changes in motion” is…","Moment of inertia resists changes in spin","Torque resists changes in spin","Angular speed resists changes in spin","Radius resists changes in spin"]],
+ ["P3",1,["A bicycle wheel’s rim moves at 6 m/s and its radius is 0.3 m. Its angular speed is…","20 rad/s","1.8 rad/s","6.3 rad/s","0.05 rad/s"]],
+ ["P3",2,["An ice skater spinning with arms tucked in slowly opens her arms. What happens?","She slows down because her moment of inertia increases","She speeds up because she is lighter","She stops at once","Her spin does not change"]],
+ ["P4",2,["A ramp-like inclined plane is 6 m long and 1.5 m high. IMA = ?","4","9","7.5","0.25"]],
+ ["P5",1,["A jack takes 2,000 J of work input and lifts a car with 1,500 J of work output. Efficiency = ?","75%","133%","50%","25%"]],
+ ["P5",2,["Oiling the gears of a machine raises its efficiency because…","Less input energy is lost to friction as heat","Oil adds energy to the machine","Oil makes the load lighter","Oil makes the machine heavier"]],
+ ["P6",1,["You press on one side of a sealed water balloon and it bulges everywhere. This shows…","Pressure in an enclosed fluid is passed in all directions","Water has no pressure","Air pressure pulls the balloon","Water pressure only goes downward"]],
+ ["P6",2,["Small piston 5 cm², large piston 100 cm². What output force do you get from a 30 N push?","600 N","150 N","3,000 N","1.5 N"]],
+ ["P7",2,["School: the floating ball valve in a water tank shuts off the inflow when the tank is full. Which principle makes the ball rise?","Archimedes’ principle","Pascal’s principle","Ohm’s law","Law of reflection"]],
+ ["P8",3,["A table shows: aluminum foil boat floats, the same foil crushed into a ball sinks. The best explanation is…","Crushing reduces the water it can displace, so its average density becomes greater than water’s","The foil became heavier","Crushed foil absorbs water","The water became less dense"]],
+ ["P9",2,["Why does a thick, short wire carry current more safely than a thin, long wire?","It has lower resistance, so it heats up less","It has higher resistance","It stores more voltage","It blocks the current"]],
+ ["P10",1,["A 1,000 W flat iron is used 30 minutes a day for 30 days. Energy used = ?","15 kWh","30 kWh","900 kWh","1.5 kWh"]],
+ ["P10",3,["Which proposal fits an energy-saving plan for a classroom?","Turn off lights and fans when the room is empty and open windows for daylight","Leave the projector on all day","Add more extension cords","Close all windows and switch on every light"]],
+ ["P11",2,["Why do singers in an empty concrete gym hear their voices bounce back?","Hard, smooth walls reflect sound, making echoes","Concrete absorbs all sound","Sound refracts into the floor","Empty rooms have no air"]],
+ ["C1",1,["Before studying microbes, Pasteur used his chemistry skills to study…","Fermentation, the chemical change caused by yeast","Volcanoes","Planets","Earthquakes"]],
+ ["C2",1,["An insect spray label lists “Active ingredients: tetramethrin 0.2%, cypermethrin 0.1%”. What do these lines tell you?","The substances that kill the insects and how much of each is present","The brand and the price","The size of the can","How long the smell lasts"]],
+ ["C2",3,["Complete the table: Shampoo | Surfactant | ?","Lifts oil and dirt from hair so water can rinse it away","Makes dough rise","Prevents tooth decay","Kills germs on floors"]],
+ ["C3",2,["A rice field near a factory turns yellow after the factory releases wastewater. The farmers should report it to…","DENR","DTI","FDA","PAGASA"]],
+ ["C4",3,["Complete: magnesium + oxygen → ? (the bright white flame when a magnesium ribbon burns)","Magnesium oxide","Magnesium chloride","Hydrogen","Carbon dioxide"]],
+ ["C5",1,["Why does a cake not rise if the baking powder is old and has absorbed moisture?","Its acid and base already reacted, so little CO₂ is left to make bubbles","It became too sweet","It turned into flour","It froze"]],
+ ["C5",2,["Which cleaning action uses a chemical reaction?","Using lemon juice (an acid) to remove rust stains","Wiping dust with a dry cloth","Rinsing a plate with water","Sweeping the floor"]],
+ ["C6",2,["In C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, how many carbon atoms are on each side?","6","12","1","18"]],
+ ["C7",2,["Enzymes are very specific. This means…","Each enzyme speeds up only certain reactions","One enzyme speeds up every reaction","Enzymes work only outside the body","Enzymes are used up after one reaction"]],
+ ["C7",3,["Why do athletes eat carbohydrates before a long game?","Catabolism of glucose provides ATP for their muscles","Carbohydrates stop metabolism","They build bones instantly","They lower body heat"]],
+ ["C8",2,["A 1 L (1,000 mL) bottle of juice drink has 50 mL of juice concentrate. % by volume = ?","5%","50%","20%","0.5%"]],
+ ["C9",2,["A chemical gives off fumes. Where should you work with it?","Under a fume hood or in a well-ventilated area","In a closed cabinet","Near your face","In a crowded corner"]],
+ ["C10",1,["Why are cucumbers sprinkled with salt in making atchara?","Salt draws water out of the cucumber cells by osmosis","Salt adds water to the cells","Salt makes the cells grow","Salt dissolves the cell walls"]],
+ ["C10",3,["Two pots got the same salt level but very different heights. What does this suggest?","Another variable was not controlled, or there was an error; repeat the trial","Salt has no effect at all","The taller plant is the correct one","Graphs are not needed"]],
+ ["C11",1,["Why do mangroves and fish ponds near the coast suffer when rivers carry heavy wastewater?","Pollutants and low oxygen harm fish, shellfish and young mangroves","Wastewater adds healthy oxygen","Wastewater makes the water colder and cleaner","Nothing happens to coastal life"]],
+ ["B1",3,["A person’s heart valve stops closing properly. Predict the effect on the body.","Blood flows poorly, so organs get less oxygen and the person tires easily","Only the heart is affected","The lungs grow bigger","The person grows taller"]],
+ ["B2",1,["Why are a cactus’s leaves shaped like thin spines?","Spines lose less water than wide leaves, which helps in dry places","Spines make more food","Spines absorb water from the air","Spines help the cactus swim"]],
+ ["B3",2,["In which organelle is glucose broken down with oxygen to make most of the cell’s ATP?","Mitochondrion","Ribosome","Chloroplast","Cell membrane"]],
+ ["B5",2,["After an ACL tear, why might the hip or other knee start to hurt?","The body shifts weight to protect the hurt knee, straining other joints","The ACL moves to the hip","Bones stop growing","Muscles turn into ligaments"]],
+ ["B6",1,["Sweating on a hot day is an example of…","Homeostasis: the body keeping its temperature stable","Growth","Digestion","Reproduction"]],
+ ["B7",2,["Which cells make antibodies?","B cells (a kind of white blood cell)","Red blood cells","Nerve cells","Skin cells"]],
+ ["B7",3,["Why do babies get vaccines on a schedule set by the DOH?","So they become immune before they are likely to meet the diseases","So they never get sick from anything","To replace their antibodies","Because vaccines expire"]],
+ ["B9",2,["Rice farmers in some provinces now plant earlier or use drought-tolerant varieties. This is a response to…","Changing rainfall and longer dry spells","Fewer people eating rice","Lower prices of seeds","Colder winters"]],
+ ["B9",3,["Why do scientists compare data from many places instead of one?","To see if a response is a widespread pattern, not a local accident","Because one place has no data","To make the report longer","Because maps require it"]],
+ ["B10",3,["Why do strong typhoons hit Philippine biodiversity hard?","Winds, floods and storm surges destroy forests, reefs and mangroves on many islands","Typhoons only affect cities","Typhoons bring snow","Typhoons cool the sea permanently"]],
+ ["B11",2,["Which helps freshwater fish adapt to warmer, drier seasons?","Keeping riverbanks shaded with native trees and protecting deep pools","Draining the river","Adding more dams with no fish passage","Dumping waste upstream"]],
+ ["B12",1,["Which keeps a population near its carrying capacity in nature?","Limits like food, water, space, predators and disease","Unlimited resources","No deaths at all","Constant migration in only"]],
+ ["B12",2,["A UN report predicts slower world population growth in coming decades. What is the best way to use it?","Compare it with other reliable sources and check how the projection was made","Ignore it because it is a prediction","Share it without reading","Change the numbers to fit your opinion"]],
+ ["E1",3,["Why does Earth keep liquid water while Venus cannot?","Earth’s distance and atmosphere keep temperatures where water stays liquid","Earth has no atmosphere","Venus is farther from the Sun","Earth has no gravity"]],
+ ["E2",3,["Why are scientists worried about rising CO₂ in the atmosphere?","More CO₂ traps more heat, raising Earth’s average temperature","CO₂ blocks all sunlight","CO₂ makes the air colder","CO₂ removes the ozone layer only"]],
+ ["E3",3,["In a model, a sheet of paper is pulled apart from the middle and “magma” (clay) fills the gap. This shows…","A divergent boundary where new crust forms","Subduction","A transform boundary","Erosion"]],
+ ["E4",2,["Why is Baguio cooler than Manila even though both are in the tropics?","It is high in the mountains, and air is cooler at higher elevation","It is closer to the equator","It is near the sea","It has more typhoons"]],
+ ["E4",3,["Mindanao and Palawan have different animals. Which best explains it?","They were separated by deep water for a long time, so species evolved separately","They have the same climate","Animals were moved by people","Both islands are deserts"]],
+ ["E6",2,["Which typhoon warning tells you how strong the winds will be in your area?","PAGASA Tropical Cyclone Wind Signal (No. 1 to No. 5)","PHIVOLCS alert level","Heat index level","Air quality index"]],
+ ["E7",2,["Which piece of evidence best shows that Manila Bay’s shoreline has changed?","Old and new maps and satellite images compared side by side","A song about Manila Bay","One person’s memory","A tourist photo with no date"]],
+ ["E9",1,["On which day will the heat index be highest?","32 °C with high humidity","32 °C with low humidity","25 °C with high humidity","25 °C with low humidity"]]
+].forEach(([id,r,x])=>{const R=OQ72D[id]&&OQ72D[id][r-1];if(R&&R[0]&&(R[0][0]==='pick'||R[0][0]==='calc'))R[0][2].push(x);});
+
 const OQ72={go:null,IAT:480,
  M:{match:['🔗','Link Up'],sort:['🗂️','Sort Storm'],order:['🔢','Sequence Lock'],pick:['🎯','Scenario Strike'],calc:['🧮','Calc Blast']},
  LV:{A:['✅','Attained'],D:['🟡','Developing'],N:['🔁','Not yet']},
@@ -53257,10 +53408,11 @@ const oqPct=a=>a&&a[1]?Math.round(a[0]/a[1]*100):0;
 function oqLid(st){const l=st&&lsnOfStage(st);return l&&OQ72D[l.id]?l.id:null;}
 function oqCount(t){return t[0]==='match'||t[0]==='order'?t[2].length:t[0]==='sort'?t[3].length:t[2].length;}
 function oqStars(p){const a=p.filter(x=>oqLv(x)==='A').length;const avg=(p[0]+p[1]+p[2])/3;return a?a:avg>=50?1:0;}
-function oqStart(o){const l=lsnById(o.lid),R=OQ72D[o.lid];if(!l||!R)return;const tot=R.reduce((s,r)=>s+r.reduce((q,t)=>q+oqCount(t),0),0);
- UI.oq={lid:o.lid,sid:o.sid||l.stage,mode:o.mode||'play',who:o.who||0,ph:'intro',r:0,t:0,k:null,sc:[[0,0],[0,0],[0,0]],miss:[[],[],[]],score:0,combo:0,best:0,hp:100,tot,hit:0,t0:Date.now(),qq:0};
+const oqR=G=>G.R||OQ72D[G.lid];
+function oqStart(o){const l=lsnById(o.lid),R=o.R||OQ72D[o.lid];if(!l||!R)return;const tot=R.reduce((s,r)=>s+r.reduce((q,t)=>q+oqCount(t),0),0);
+ UI.oq={R:o.R||null,lid:o.lid,sid:o.sid||l.stage,mode:o.mode||'play',who:o.who||0,ph:'intro',r:0,t:0,k:null,sc:[[0,0],[0,0],[0,0]],miss:[[],[],[]],score:0,combo:0,best:0,hp:100,tot,hit:0,t0:Date.now(),qq:0};
  S.isl=l.isl;sfx('go');go('oq');}
-function oqPrep(G){const T=OQ72D[G.lid][G.r][G.t];const k={type:T[0],T};
+function oqPrep(G){const T=oqR(G)[G.r][G.t];const k={type:T[0],T};
  if(T[0]==='match'){k.L=shuffle(T[2].map((_,i)=>i));k.R=shuffle(T[2].map((_,i)=>i));k.done={};k.mx={};k.sel=null;k.bad=null;}
  else if(T[0]==='sort'){k.cards=shuffle(T[3].map((_,i)=>i));k.ci=0;k.cnt=T[2].map(()=>0);k.fb=null;}
  else if(T[0]==='order'){k.pool=shuffle(T[2].map((_,i)=>i));k.got=0;k.mx={};k.bad=null;}
@@ -53269,7 +53421,7 @@ function oqPrep(G){const T=OQ72D[G.lid][G.r][G.t];const k={type:T[0],T};
 function oqHit(G,ok,rev){const s=G.sc[G.r];s[1]++;G.hit++;
  if(ok){s[0]++;G.combo++;G.best=Math.max(G.best,G.combo);G.score+=100+20*Math.min(G.combo-1,10);G.hp=Math.max(0,G.hp-100/G.tot);sfx('good');}
  else{G.combo=0;if(rev)G.miss[G.r].push(rev);sfx('bad');try{buzz(40);}catch(e){}}}
-function oqNextTask(G){G.t++;if(G.t<OQ72D[G.lid][G.r].length){oqPrep(G);}else{G.ph='gate';G.k=null;sfx('win');burst();}render();}
+function oqNextTask(G){G.t++;if(G.t<oqR(G)[G.r].length){oqPrep(G);}else{G.ph='gate';G.k=null;sfx('win');burst();}render();}
 function oqEnd(G){G.ph='end';const p=G.sc.map(oqPct);G.p=p;G.stars=oqStars(p);G.secs=Math.round((Date.now()-G.t0)/1000);
  S.oq=S.oq||{};const prev=S.oq[G.lid]||{};S.oq[G.lid]={p,s:G.stars,t:Date.now(),b:Math.max(prev.b||0,G.stars),n:(prev.n||0)+1,lq:G.mode==='lq'?1:(prev.lq||0)};save();
  if(G.mode==='lq')oqSend(G);sfx(G.stars?'win':'tap');if(G.stars)burst();}
@@ -53291,7 +53443,7 @@ function oqTaskHTML(G){const k=G.k,T=k.T;
  return '<div class="oqq"><small>'+(k.qi+1)+' of '+k.items.length+'</small><h3>'+esc(it.q)+'</h3></div><div class="oqopts">'+it.o.map((o,j)=>'<button class="oqo'+(k.ans!=null?(j===it.a?' ok':j===k.ans?' no':' dim'):'')+'" data-act="oqP" data-j="'+j+'"'+(k.ans!=null?' disabled':'')+'><b>'+'ABCD'[j]+'</b><span>'+esc(o)+'</span></button>').join('')+'</div>'+
   (k.ans!=null?'<div class="oqfb '+(k.ans===it.a?'ok':'no')+'">'+(k.ans===it.a?'✅ Correct!':'💡 The answer is <b>'+esc(it.c)+'</b>.')+'</div><button class="gbtn green block" data-act="oqNext">'+(last?'Continue ›':'Next ›')+'</button>':'');}
 function oqLvHTML(i,p){const v=oqLv(p),L=OQ72.LV[v];return '<span class="oqlv '+v+'">'+L[0]+' '+L[1]+' · '+p+'%</span>';}
-function vOQ(){const G=UI.oq;const l=G&&lsnById(G.lid);if(!l)return vMap();const I=islById(l.isl),obj=l.obj||[],gd=OQ72.GD[l.isl]||['🛡️','Island Guardian'],R=OQ72D[G.lid];
+function vOQ(){const G=UI.oq;const l=G&&lsnById(G.lid);if(!l)return vMap();const I=islById(l.isl),obj=l.obj||[],gd=OQ72.GD[l.isl]||['🛡️','Island Guardian'],R=oqR(G);
  const top='<div class="oqtop"><button class="gbtn red sm" data-act="oqQuit" aria-label="Quit the quest">✕</button><div class="oqttl"><b>'+(G.mode==='lq'?'🏝️ Island assessment':'🏝️ Objective Quest')+(G.who?' · '+esc(((LQ7L.my||{}).sh||[])[G.who-1]||''):'')+'</b><small>'+esc(l.quest)+'</small></div><div class="oqsc num" aria-label="Score">'+G.score+'</div></div>';
  const gates='<div class="oqgates" aria-label="Gate '+(G.r+1)+' of 3">'+[0,1,2].map(i=>'<span class="'+(i<G.r||(i===G.r&&G.ph==='gate')?'done':i===G.r?'now':'')+'">'+(i<G.r||(i===G.r&&G.ph==='gate')?'✓':i+1)+'</span>').join('<i></i>')+'</div>';
  const guard='<div class="oqguard"><span class="e h'+(G.hit%2)+'" aria-hidden="true">'+gd[0]+'</span><div class="oqgn"><b>'+gd[1]+'</b><div class="oqhp"><i style="width:'+Math.max(0,G.hp).toFixed(1)+'%"></i></div></div>'+(G.combo>1?'<em class="h'+(G.hit%2)+'">×'+G.combo+'</em>':'')+'</div>';
@@ -53443,12 +53595,472 @@ lq7CSV=function(rec){const q=v=>'"'+csvSafe(v==null?'':v).replace(/"/g,'""')+'"'
  const k='<div class="panel plain"><div class="shead">❓ QUESTION BY QUESTION';return h.indexOf(k)>=0?h.replace(k,p+k):h+p;};}
 if(window.__T)Object.assign(window.__T,{OQ72,OQ72D,oqStart,oqLv,oqStars,oqLid,lq72IAStats,lq72PrStats,lq72PrSum,lq72Phone,lq72Stage,prItemsW:l=>prItems(l),lq7PlanW:l=>lq7Plan(l),lq7Plan0W:()=>lq7Plan0(),lq7QW:(l,i)=>lq7Q(l,i),lsnByIdW:id=>lsnById(id),vOQW:()=>vOQ()});
 
+/* ============ v73 · SIKLAB 2.6.1: a game-like Objective Quest ============
+   Same items and the same scoring per objective as 2.6.0; only the play changes.
+   - Battle arena: your avatar with hearts against the island guardian. Every right answer fires a bolt and shows the
+     damage; a wrong answer is a guardian strike (screen shake, lose a heart). 3 in a row = critical hits (🔥 combo).
+   - 🗂️ Sort Storm: cards fall from the sky; sort each one before it lands.
+   - 🔢 Sequence Lock: every right step lays a plank of the bridge to the guardian's gate.
+   - 🎯 Scenario Strike / 🧮 Calc Blast: boss battle; a quick right answer (under 10 s) earns a ⚡ Quick bonus.
+   - Adventure: 5 hearts; losing all of them is a knockout (try again). Island assessment (Live Quest): no hearts, no
+     knockout, no quick bonus, and cards fall slower (15 s) so slower readers are not penalized. */
+const OQ73={FALL:{play:9,lq:15},HEARTS:5,QUICK:10};
+const oq73Age=at=>Math.max(0,(Date.now()-(at||0))/1000);
+{const f=oqStart;oqStart=function(o){f.apply(this,arguments);const G=UI.oq;if(G){G.maxh=G.mode==='play'?OQ73.HEARTS:0;G.hearts=G.maxh;G.fx=null;}};}
+function oq73Card(G,k){k.t0=Date.now();const ci=k.ci,D=OQ73.FALL[G.mode]||9;
+ later(()=>{if(UI.oq!==G||G.k!==k||k.ci!==ci||k.fb||G.ph!=='task')return;const c=k.T[3][k.cards[ci]];k.cnt[c[1]]++;k.fb={ok:false,p:-1,late:1};
+  oqHit(G,false,esc(c[0])+' → <b>'+esc(k.T[2][c[1]])+'</b> (it landed)');render();
+  later(()=>{if(UI.oq!==G||G.k!==k)return;k.fb=null;k.ci++;if(k.ci>=k.cards.length)oqNextTask(G);else{oq73Card(G,k);render();}},1500);},D*1000);}
+{const f=oqPrep;oqPrep=function(G){f.apply(this,arguments);const k=G.k;if(!k)return;if(k.type==='sort')oq73Card(G,k);if(k.items)k.qt0=Date.now();};}
+function oq73Hurt(G){G.fx={ok:false,at:Date.now(),dmg:0};if(G.maxh&&G.hearts>0){G.hearts--;if(!G.hearts){G.ko=1;later(()=>{if(UI.oq===G&&G.ko&&G.ph==='task')oq73KO(G);},1100);}}}
+{const f=oqHit;oqHit=function(G,ok,rev){f.apply(this,arguments);if(ok){G.fx={ok,at:Date.now(),dmg:100+20*Math.min(G.combo-1,10),crit:G.combo>=3};}else if(!G.inner73)oq73Hurt(G);};}
+function oq73KO(G){G.k=null;oqEnd(G);G.defeat=1;G.stars=0;if(S.oq&&S.oq[G.lid]){S.oq[G.lid].s=0;S.oq[G.lid].ko=1;save();}sfx('bad');render();}
+Object.assign(A,{
+ oqS:d=>{const G=UI.oq;const k=G&&G.k;if(!k||k.type!=='sort'||k.fb||G.ko)return;const j=+d.j,c=k.T[3][k.cards[k.ci]],ok=j===c[1];k.cnt[c[1]]++;k.fb={ok,p:j};
+  oqHit(G,ok,ok?'':esc(c[0])+' → <b>'+esc(k.T[2][c[1]])+'</b>');render();
+  later(()=>{if(UI.oq!==G||G.k!==k)return;k.fb=null;k.ci++;if(k.ci>=k.cards.length)oqNextTask(G);else{oq73Card(G,k);render();}},ok?650:1500);},
+ oqP:d=>{const G=UI.oq;const k=G&&G.k;if(!k||!k.items||k.ans!=null||G.ko)return;const j=+d.j,it=k.items[k.qi],ok=j===it.a;k.ans=j;
+  oqHit(G,ok,ok?'':esc(it.q)+' → <b>'+esc(it.c)+'</b>');
+  if(ok&&G.mode==='play'&&oq73Age(k.qt0)<OQ73.QUICK){G.score+=50;G.fx.quick=1;}render();},
+ oqNext:()=>{const G=UI.oq;const k=G&&G.k;if(!k||!k.items||k.ans==null)return;if(k.qi<k.items.length-1){k.qi++;k.ans=null;k.qt0=Date.now();sfx('whoosh');render();}else oqNextTask(G);}});
+{const f=A.oqML;A.oqML=d=>{const G=UI.oq;if(G&&G.ko)return;f(d);};}
+/* match and order: a wrong tap strikes at once (one heart per item at most); the item is scored when it is completed */
+{const f=A.oqMR;A.oqMR=d=>{const G=UI.oq;const k=G&&G.k;if(!k||G.ko)return;const i=+d.i,s0=k.sel;const wrong=k.type==='match'&&s0!=null&&i!==s0&&!k.done[i];
+ G.inner73=1;try{f(d);}finally{G.inner73=0;}if(wrong){k.hx=k.hx||{};if(!k.hx[s0]){k.hx[s0]=1;oq73Hurt(G);}else G.fx={ok:false,at:Date.now(),dmg:0};render();}};}
+{const f=A.oqO;A.oqO=d=>{const G=UI.oq;const k=G&&G.k;if(!k||G.ko)return;const i=+d.i,g0=k.got;const wrong=k.type==='order'&&i!==g0&&i>g0;
+ G.inner73=1;try{f(d);}finally{G.inner73=0;}if(wrong){k.hx=k.hx||{};if(!k.hx[g0]){k.hx[g0]=1;oq73Hurt(G);}else G.fx={ok:false,at:Date.now(),dmg:0};render();}};}
+/* the arena: hero vs guardian, with bolts, damage numbers and strikes (the animations keep their place across re-renders) */
+function oq73Arena(G,gd){const fx=G.fx&&oq73Age(G.fx.at)<1.1?G.fx:null,dl=fx?' style="animation-delay:-'+oq73Age(fx.at).toFixed(2)+'s"':'';
+ const hearts=G.maxh?'<div class="oqhearts" aria-label="'+G.hearts+' hearts left">'+'❤️'.repeat(G.hearts)+'<span>'+'🖤'.repeat(G.maxh-G.hearts)+'</span></div>':'<div class="oqhearts lq">🛡️ Assessment</div>';
+ return '<div class="oqar'+(fx&&!fx.ok?' shk':'')+'"'+(fx&&!fx.ok?dl:'')+'>'+
+  '<div class="oqhero"><div class="oqav">'+avaWithFrame(46)+'</div>'+hearts+'</div>'+
+  '<div class="oqvs">'+(G.combo>1?'<em'+(fx&&fx.ok?dl:'')+'>🔥×'+G.combo+'</em>':'<span>VS</span>')+'</div>'+
+  '<div class="oqfoe"><div class="oqfe'+(fx&&fx.ok?' hit':'')+'"'+(fx&&fx.ok?dl:'')+' aria-hidden="true">'+gd[0]+'</div><b>'+esc(gd[1])+'</b><div class="oqhp"><i style="width:'+Math.max(0,G.hp).toFixed(1)+'%"></i></div></div>'+
+  (fx?(fx.ok?'<span class="oqbolt'+(fx.crit?' crit':'')+'"'+dl+'>'+(fx.crit?'☄️':'⚡')+'</span><span class="oqdmg'+(fx.crit?' crit':'')+'"'+dl+'>'+(fx.crit?'CRITICAL ':'')+'−'+fx.dmg+(fx.quick?' <small>⚡ Quick +50</small>':'')+'</span>'
+   :'<span class="oqslash"'+dl+'>💥</span>'+(G.maxh?'<span class="oqdmg bad"'+dl+'>−1 ❤️</span>':'')):'')+'</div>';}
+{const f=oqTaskHTML;oqTaskHTML=function(G){const k=G.k,T=k.T;
+ if(k.type==='sort'){const n=k.cards.length,ci=Math.min(k.ci,n-1),c=T[3][k.cards[ci]],fb=k.fb,D=OQ73.FALL[G.mode]||9;
+  const fall=fb?'':' style="animation-duration:'+D+'s;animation-delay:-'+oq73Age(k.t0).toFixed(2)+'s"';
+  return '<div class="oqsky"><span class="oqcnt">Card '+(ci+1)+' / '+n+'</span><div class="oqcard'+(fb?(fb.ok?' ok':' no'):' oqfall')+'"'+fall+'>'+esc(c[0])+(fb&&!fb.ok?'<em>'+(fb.late?'It landed! ':'')+'Goes in: <b>'+esc(T[2][c[1]])+'</b></em>':'')+'</div><div class="oqground"></div></div>'+
+   '<div class="oqbins n'+T[2].length+'">'+T[2].map((b,j)=>'<button class="oqbin'+(fb&&j===c[1]?' ok':'')+(fb&&!fb.ok&&j===fb.p?' no':'')+'" data-act="oqS" data-j="'+j+'"'+(fb?' disabled':'')+'><b>'+esc(b)+'</b><small>'+k.cnt[j]+'</small></button>').join('')+'</div>'+
+   '<p class="oqhint">Tap the right box before the card lands.</p>';}
+ if(k.type==='order'){const st=T[2],n=st.length;
+  const bridge='<div class="oqbridge" aria-label="Bridge: '+k.got+' of '+n+' planks"><span class="oqb0">'+avaWithFrame(30)+'</span>'+st.map((_,i)=>'<i class="'+(i<k.got?'on':i===k.got?'next':'')+'">'+(i<k.got?i+1:'')+'</i>').join('')+'<span class="oqb1">'+(k.got>=n?'🔓':'🚪')+'</span></div>';
+  return bridge+'<ol class="oqtrack">'+st.slice(0,k.got).map(x=>'<li>'+esc(x)+'</li>').join('')+(k.got<n?'<li class="next">Plank '+(k.got+1)+': which step comes next?</li>':'')+'</ol>'+
+   '<div class="oqchips">'+k.pool.filter(i=>i>=k.got).map(i=>'<button class="oqc'+(k.bad===i?' bad':'')+'" data-act="oqO" data-i="'+i+'">'+esc(st[i])+'</button>').join('')+'</div>';}
+ if(k.items){const h=f.apply(this,arguments);return k.ans==null&&G.mode==='play'?h.replace('<div class="oqq"><small>','<div class="oqq"><small>⚡ Answer in 10 s for a Quick bonus · '):h;}
+ return f.apply(this,arguments);};}
+{const f=vOQ;vOQ=function(){let h=f.apply(this,arguments);const G=UI.oq;const l=G&&lsnById(G.lid);if(!l)return h;const gd=OQ72.GD[l.isl]||['🛡️','Island Guardian'];
+ if(G.ph==='task'||G.ph==='gate'){const a=h.indexOf('<div class="oqguard">'),b=h.indexOf('<div class="oqbody">');if(a>=0&&b>a)h=h.slice(0,a)+oq73Arena(G,gd)+h.slice(b);}
+ if(G.ph==='intro'){const rules=G.mode==='lq'?'<div class="oqrules"><span>🗂️ Cards fall slowly: sort before they land</span><span>🔢 Build the bridge step by step</span><span>⚔️ Right answers hit the guardian</span></div>'
+   :'<div class="oqrules"><span>❤️ 5 hearts: a wrong answer costs one</span><span>🗂️ Sort falling cards before they land</span><span>🔢 Build the bridge step by step</span><span>⚔️ 3 in a row = 🔥 critical hits</span><span>⚡ Answer in 10 s for a Quick bonus</span></div>';
+  h=h.replace('<ol class="oqlist">',rules+'<ol class="oqlist">');}
+ if(G.ph==='end'){const t=G.mode==='lq'?null:G.defeat?'Knocked out! Train and try again':G.stars===3?'Island guardian defeated!':G.stars?'Gate cleared, but the guardian escaped!':null;
+  if(G.defeat)h=h.replace('<div class="e">🌱</div>','<div class="e">😵</div>');
+  if(t)h=h.replace(/<h2>[^<]*<\/h2>/,'<h2>'+t+'</h2>'+(G.defeat?'<p class="oqhint">You ran out of hearts. Gates you did not reach count as 0%.</p>':G.stars&&G.stars<3?'<p class="oqhint">Get ✅ on all 3 objectives to defeat the guardian.</p>':''));
+  if(G.defeat)h=h.replace('Collect rewards ›','Continue ›');}
+ return h;};}
+if(window.__T)Object.assign(window.__T,{OQ73,vOQ73:()=>vOQ(),oqStart:o=>oqStart(o)});
+
+/* ============ v74 · SIKLAB 2.7.0: the Objective Quest in 3D ============
+   Same items, same timing and the same rating per objective as 2.6.1. Only the picture changes.
+   - Arena: the learner's hero (their skin, hair and coat colors) and the island guardian stand on a floating island.
+     Right answers fire a spark bolt (bigger on critical hits); wrong answers are a guardian lunge and shockwave.
+     Losing all hearts knocks the hero down; the guardian falls when its HP runs out.
+   - Sort Storm: each card is a 3D card that tumbles down; when sorted it flies into the box that was tapped.
+   - Sequence Lock: planks drop onto a 3D bridge, the hero walks across and the gate opens.
+   - One shared WebGL canvas, drawn only where the 3D boxes are on screen. It is skipped when Settings → Graphics is 2D,
+     when WebGL2 is missing, when the phone is too slow (it switches itself to 2D), or with the 2D button on the quest. */
+const OQ3={R:null,cv:null,on:false,raf:0,dead:false,off:false,sc:{},t:0,slow:[],kill:0,glow:null,last:0};
+function oq3Can(){try{return !OQ3.dead&&typeof THREE!=='undefined'&&logo3gl()&&!(S.settings&&S.settings.gfx==='2d');}catch(e){return false;}}
+function oq3Ok(){return oq3Can()&&!OQ3.off&&!(S.settings&&S.settings.oq3==='off');}
+const oq3Low=()=>!!(S.settings&&S.settings.gfx==='low');
+const oq3RM=()=>{try{return matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){return false;}};
+const oq3M=(c,o)=>new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:.75,metalness:.05,flatShading:true},o||{}));
+function oq3Mesh(geo,mat,x,y,z){const m=new THREE.Mesh(geo,mat);m.position.set(x||0,y||0,z||0);return m;}
+function oq3GlowTex(){if(OQ3.glow)return OQ3.glow;const c=document.createElement('canvas');c.width=c.height=64;const g=c.getContext('2d');const r=g.createRadialGradient(32,32,0,32,32,32);
+ r.addColorStop(0,'rgba(255,255,255,1)');r.addColorStop(.3,'rgba(255,230,120,.9)');r.addColorStop(1,'rgba(255,200,0,0)');g.fillStyle=r;g.fillRect(0,0,64,64);OQ3.glow=new THREE.CanvasTexture(c);return OQ3.glow;}
+function oq3Glow(col,s){const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:oq3GlowTex(),color:col,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending}));sp.scale.set(s,s,1);return sp;}
+function oq3Lights(sc){sc.add(new THREE.HemisphereLight(0xeaf2ff,0x4a3a2a,1.6));const d=new THREE.DirectionalLight(0xfff1d6,2.2);d.position.set(-3,6,5);sc.add(d);}
+/* ---------- the learner's hero (original low-poly design in their own colors) ---------- */
+function oq3Hero(){const lk=(S.hero&&S.hero.look)||{};const skin=SKINT[lk.skin|0]||SKINT[1],hair=HAIRC[lk.hc|0]||HAIRC[0],coat=SKINS.find(k=>k.id===(lk.coat||'classic'))||SKINS[0];
+ const g=new THREE.Group(),mats=[];const m=c=>{const x=oq3M(c);mats.push(x);return x;};
+ const pants=m(0x2b2f55),coatM=m(coat.c),trim=m(coat.t),skinM=m(skin),hairM=m(hair);
+ [-.11,.11].forEach(x=>g.add(oq3Mesh(new THREE.CylinderGeometry(.09,.08,.46,7),pants,x,.23,0)));
+ g.add(oq3Mesh(new THREE.CylinderGeometry(.24,.32,.62,8),coatM,0,.75,0));
+ g.add(oq3Mesh(new THREE.BoxGeometry(.08,.56,.04),trim,0,.76,.29));
+ const armL=oq3Mesh(new THREE.CylinderGeometry(.07,.07,.5,6),coatM,-.33,.8,0),armR=oq3Mesh(new THREE.CylinderGeometry(.07,.07,.5,6),coatM,.33,.82,.05);armL.rotation.z=.25;armR.rotation.z=-.9;g.add(armL,armR);
+ g.add(oq3Mesh(new THREE.SphereGeometry(.25,12,10),skinM,0,1.28,0));
+ const hr=oq3Mesh(new THREE.SphereGeometry(.27,12,8,0,Math.PI*2,0,Math.PI*.55),hairM,0,1.3,-.02);g.add(hr);
+ const eye=new THREE.MeshBasicMaterial({color:0x1a1030});[-.09,.09].forEach(x=>g.add(oq3Mesh(new THREE.SphereGeometry(.035,6,6),eye,x,1.3,.23)));
+ const orb=oq3Mesh(new THREE.IcosahedronGeometry(.09,0),new THREE.MeshStandardMaterial({color:0xffc600,emissive:0xffb000,emissiveIntensity:1.6,flatShading:true}),.56,1.0,.08);g.add(orb);
+ const gl=oq3Glow(0xffd23f,.55);gl.position.copy(orb.position);g.add(gl);
+ return {g,mats,orb,gl};}
+/* ---------- the four island guardians (original designs) ---------- */
+function oq3Foe(isl){const g=new THREE.Group(),mats=[],spin=[],orbit=[];const m=(c,o)=>{const x=oq3M(c,o);mats.push(x);return x;};const em=(c,i)=>m(c,{emissive:c,emissiveIntensity:i||1.4});
+ if(isl==='phys'){const steel=m(0x7d8fa8,{metalness:.55,roughness:.45}),dark=m(0x3a4660,{metalness:.5}),eye=em(0xffd23f,2);
+  [-.25,.25].forEach(x=>g.add(oq3Mesh(new THREE.BoxGeometry(.24,.6,.3),dark,x,.3,0)));
+  g.add(oq3Mesh(new THREE.BoxGeometry(1,.95,.7),steel,0,1.05,0));g.add(oq3Mesh(new THREE.BoxGeometry(.62,.46,.52),steel,0,1.8,0));
+  [-.14,.14].forEach(x=>g.add(oq3Mesh(new THREE.BoxGeometry(.13,.08,.04),eye,x,1.84,.27)));
+  [-.64,.64].forEach(x=>{g.add(oq3Mesh(new THREE.SphereGeometry(.2,8,6),dark,x,1.4,0));g.add(oq3Mesh(new THREE.BoxGeometry(.2,.62,.22),steel,x*1.05,.95,0));});
+  g.add(oq3Mesh(new THREE.CylinderGeometry(.03,.03,.32,5),dark,0,2.18,0));const tip=oq3Mesh(new THREE.SphereGeometry(.08,8,6),em(0x7fe8ff,2),0,2.37,0);g.add(tip);
+  const coil=oq3Mesh(new THREE.TorusGeometry(.2,.06,6,14),em(0x46d7ff,1.8),0,1.1,.37);g.add(coil);spin.push(coil);}
+ else if(isl==='chem'){const glass=m(0xcfefff,{transparent:true,opacity:.38,roughness:.1,metalness:.1}),liq=em(0x38e08f,1.2),cork=m(0x8a5a2a);
+  g.add(oq3Mesh(new THREE.ConeGeometry(.72,1.1,10),glass,0,.95,0));g.add(oq3Mesh(new THREE.CylinderGeometry(.18,.2,.5,10),glass,0,1.72,0));
+  g.add(oq3Mesh(new THREE.ConeGeometry(.56,.62,10),liq,0,.72,0));g.add(oq3Mesh(new THREE.CylinderGeometry(.2,.17,.18,8),cork,0,2.03,0));
+  const eye=m(0xffffff,{emissive:0xffffff,emissiveIntensity:1.5});[-.16,.16].forEach(x=>g.add(oq3Mesh(new THREE.SphereGeometry(.07,8,6),eye,x,1.12,.45)));
+  for(let i=0;i<3;i++){const w=oq3Mesh(new THREE.IcosahedronGeometry(.1,0),em(0x9dffc8,1.8),0,1.3,0);g.add(w);orbit.push(w);}}
+ else if(isl==='bio'){const bark=m(0x6b4423),leaf=m(0x2fbf71),leaf2=m(0x1f8a4c),eye=em(0xd8ff5a,2);
+  g.add(oq3Mesh(new THREE.CylinderGeometry(.3,.42,1.25,8),bark,0,.62,0));
+  [[0,1.62,0,.62,leaf],[-.42,1.42,.1,.42,leaf2],[.44,1.46,-.05,.44,leaf2],[0,2.02,-.05,.4,leaf]].forEach(a=>g.add(oq3Mesh(new THREE.IcosahedronGeometry(a[3],0),a[4],a[0],a[1],a[2])));
+  [-.11,.11].forEach(x=>g.add(oq3Mesh(new THREE.SphereGeometry(.06,6,6),eye,x,.92,.33)));
+  [-1,1].forEach(s=>{const v=oq3Mesh(new THREE.TorusGeometry(.32,.05,5,10,Math.PI),leaf2,s*.42,.85,0);v.rotation.z=s>0?-.6:Math.PI+.6;g.add(v);spin.push(v);});}
+ else{const rock=m(0x8a8f99),rock2=m(0x6f7480),lava=em(0xff8a3d,1.8);
+  [-.28,.28].forEach(x=>g.add(oq3Mesh(new THREE.DodecahedronGeometry(.24,0),rock2,x,.25,0)));
+  g.add(oq3Mesh(new THREE.DodecahedronGeometry(.6,0),rock,0,1,0));g.add(oq3Mesh(new THREE.DodecahedronGeometry(.34,0),rock,0,1.8,0));
+  [-.7,.7].forEach(x=>{g.add(oq3Mesh(new THREE.DodecahedronGeometry(.3,0),rock2,x,1.3,0));g.add(oq3Mesh(new THREE.DodecahedronGeometry(.24,0),rock,x*1.08,.82,.05));});
+  [[.18,1.15,.55,.3],[-.2,.85,.56,.22],[0,1.3,.52,.16]].forEach(a=>{const c=oq3Mesh(new THREE.BoxGeometry(a[3],.04,.04),lava,a[0],a[1],a[2]);c.rotation.z=a[0]*3;g.add(c);});
+  [-.12,.12].forEach(x=>g.add(oq3Mesh(new THREE.BoxGeometry(.1,.06,.04),lava,x,1.84,.32)));}
+ return {g,mats,spin,orbit};}
+function oq3Island(col){const g=new THREE.Group();const top=oq3M(col),side=oq3M(0x8a5a2a),rk=oq3M(0x5a3c20);
+ g.add(oq3Mesh(new THREE.CylinderGeometry(3.3,2.9,.45,14),side,0,-.25,0));g.add(oq3Mesh(new THREE.CylinderGeometry(3.32,3.32,.08,14),top,0,0,0));
+ const c=oq3Mesh(new THREE.ConeGeometry(2.8,1.6,12),rk,0,-1.25,0);c.rotation.x=Math.PI;g.add(c);
+ [[-2.7,.1,.6,.18],[2.6,.12,-.4,.22],[-.3,.1,1.4,.14]].forEach(a=>g.add(oq3Mesh(new THREE.DodecahedronGeometry(a[3],0),rk,a[0],a[1],a[2])));
+ const sh=new THREE.MeshBasicMaterial({color:0x000000,transparent:true,opacity:.25,depthWrite:false});[-1.6,1.6].forEach(x=>{const d=oq3Mesh(new THREE.CircleGeometry(.55,16),sh,x,.05,0);d.rotation.x=-Math.PI/2;g.add(d);});
+ return g;}
+/* ---------- particles ---------- */
+function oq3Burst(s,pos,col,n,sp){const mat=new THREE.MeshBasicMaterial({color:col,transparent:true});for(let i=0;i<n;i++){const p=oq3Mesh(new THREE.TetrahedronGeometry(.07,0),mat.clone(),pos.x,pos.y,pos.z);
+ const a=Math.random()*Math.PI*2,b=Math.random()*1.2+.2;p.userData={v:new THREE.Vector3(Math.cos(a)*b*sp,Math.random()*2*sp+.5,Math.sin(a)*b*sp*.6),life:.7};s.sc.add(p);s.fx.push(p);}}
+function oq3Parts(s,dt){s.fx=s.fx.filter(p=>{const u=p.userData;u.life-=dt;if(u.life<=0){s.sc.remove(p);p.geometry.dispose();p.material.dispose();return false;}
+ if(u.v){p.position.addScaledVector(u.v,dt);u.v.y-=5*dt;p.rotation.x+=dt*6;p.material.opacity=Math.min(1,u.life*2);}else if(u.ring){const k=1-u.life/u.max;p.scale.setScalar(.3+k*3);p.material.opacity=(1-k)*.8;p.position.x=u.x0+(u.x1-u.x0)*k;}return true;});}
+/* ---------- arena scene ---------- */
+function oq3Arena(){const s={sc:new THREE.Scene(),cam:new THREE.PerspectiveCamera(32,2,.1,60),fx:[],bolts:[],isl:null,sh:0,lastAt:0,hp:100};oq3Lights(s.sc);
+ s.cam.position.set(0,2.1,6.9);s.cam.lookAt(0,1.6,0);return s;}
+function oq3ArenaSet(s,G){const l=lsnById(G.lid);const isl=l&&l.isl||'phys';
+ if(s.G===G&&s.isl===isl)return;s.G=G;
+ ['island','hero','foe'].forEach(k=>{if(s[k]){s.sc.remove(s[k].g||s[k]);}});
+ s.island=oq3Island({phys:0x45c4b0,chem:0x8f86e8,bio:0x5ccf7a,earth:0xd9b65a}[isl]||0x5ccf7a);s.sc.add(s.island);
+ s.hero=oq3Hero();s.hero.g.position.set(-1.6,.04,0);s.hero.g.rotation.y=.9;s.sc.add(s.hero.g);
+ s.foe=oq3Foe(isl);s.foe.g.position.set(1.6,.04,0);s.foe.g.rotation.y=-.75;s.sc.add(s.foe.g);s.isl=isl;s.ko=0;s.dead=0;s.flash=0;s.hurt=0;s.kb=0;s.lunge=0;s.hp=G.hp;
+ s.lastAt=G.fx?G.fx.at:0;}
+function oq3ArenaFrame(s,dt){const G=UI.oq;if(!G)return;oq3ArenaSet(s,G);const t=OQ3.t,h=s.hero,f=s.foe,rm=oq3RM();
+ const fx=G.fx;if(fx&&fx.at!==s.lastAt){s.lastAt=fx.at;if(oq73Age(fx.at)<.6){
+  if(fx.ok){const b=oq3Mesh(new THREE.IcosahedronGeometry(fx.crit?.2:.13,0),new THREE.MeshBasicMaterial({color:fx.crit?0xff9a3c:0xffe27a}));const gl=oq3Glow(fx.crit?0xff8a3d:0xffd23f,fx.crit?1.5:1);b.add(gl);
+   const p0=new THREE.Vector3();h.orb.getWorldPosition(p0);b.position.copy(p0);b.userData={t:0,p0,p1:new THREE.Vector3(1.55,1.25,.2),crit:fx.crit};s.sc.add(b);s.bolts.push(b);h.jump=fx.crit?1:.5;sfx('whoosh');}
+  else{s.lunge=1;s.hurt=1;const r=oq3Mesh(new THREE.TorusGeometry(.4,.06,6,24),new THREE.MeshBasicMaterial({color:0xff5a5f,transparent:true}),1.2,1,.1);r.rotation.y=Math.PI/2;r.userData={ring:1,life:.45,max:.45,x0:1.2,x1:-1.4};s.sc.add(r);s.fx.push(r);if(!rm)s.sh=.35;}}}
+ s.bolts=s.bolts.filter(b=>{const u=b.userData;u.t+=dt/.33;const k=Math.min(1,u.t);b.position.lerpVectors(u.p0,u.p1,k);b.position.y+=Math.sin(k*Math.PI)*.55;b.rotation.x+=dt*10;
+  if(k>=1){s.sc.remove(b);b.geometry.dispose();oq3Burst(s,u.p1,u.crit?0xff9a3c:0xffe27a,u.crit?18:10,u.crit?1.6:1.1);s.flash=1;s.kb=u.crit?.45:.25;if(u.crit&&!rm)s.sh=.3;return false;}return true;});
+ /* hero */
+ if(G.ko&&!s.ko)s.ko=.001;if(s.ko&&s.ko<1)s.ko=Math.min(1,s.ko+dt*2);
+ h.jump=Math.max(0,(h.jump||0)-dt*3);const hb=Math.sin(t*2.2)*.04+Math.sin(Math.min(1,1-h.jump)*Math.PI)*(h.jump>0?.35:0);
+ h.g.position.y=.04+(s.ko?-.15*s.ko:hb);h.g.rotation.z=s.ko?s.ko*1.35:0;h.g.position.x=-1.6-(s.hurt>0?Math.sin(s.hurt*Math.PI)*.25:0);
+ h.orb.rotation.y+=dt*3;h.gl.material.opacity=.7+Math.sin(t*6)*.3;
+ s.hurt=Math.max(0,s.hurt-dt*2.4);h.mats.forEach(mm=>{mm.emissive.setRGB(s.hurt*.9,0,0);});
+ /* guardian */
+ s.hp+=(G.hp-s.hp)*Math.min(1,dt*4);if(G.hp<=.5&&!s.dead)s.dead=.001;if(s.dead&&s.dead<1)s.dead=Math.min(1,s.dead+dt*.9);
+ s.lunge=Math.max(0,s.lunge-dt*2.6);s.kb=Math.max(0,s.kb-dt*1.6);s.flash=Math.max(0,s.flash-dt*3.5);
+ f.g.position.x=1.6-Math.sin(s.lunge*Math.PI)*.9+s.kb*.6;f.g.position.y=.04+Math.sin(t*1.7+1)*.06-(s.dead?s.dead*1.2:0);f.g.rotation.z=(s.dead?-s.dead*.5:0)+Math.sin(t*1.2)*.03-s.kb*.3;
+ f.mats.forEach(mm=>{if(!mm.userData.e0){mm.userData.e0=1;mm.userData.ec=mm.emissive.clone();mm.userData.ei=mm.emissiveIntensity;}mm.emissive.copy(mm.userData.ec).lerp(new THREE.Color(1,1,1),s.flash);mm.emissiveIntensity=Math.max(mm.userData.ei,s.flash*1.5);
+  if(s.dead){mm.transparent=true;mm.opacity=Math.max(0,1-s.dead);}});
+ f.spin.forEach((o,i)=>{o.rotation.z+=dt*(i%2?-1.5:3);});f.orbit.forEach((o,i)=>{const a=t*1.6+i*2.1;o.position.set(Math.cos(a)*.75,1.3+Math.sin(a*1.3)*.25,Math.sin(a)*.5);});
+ oq3Parts(s,dt);
+ s.sh=Math.max(0,s.sh-dt);const j=s.sh>0?s.sh*.35:0;s.cam.position.set((Math.random()-.5)*j,2.1+(Math.random()-.5)*j,6.9);s.cam.lookAt(0,1.6,0);}
+/* ---------- Sort Storm scene: a 3D card that tumbles down and flies into the box ---------- */
+function oq3CardTex(txt){const c=document.createElement('canvas'),W=1024;c.width=W;const g=c.getContext('2d');const fs=84,lh=100,pad=46;g.font='800 '+fs+'px Lexend, "Arial Black", sans-serif';
+ const words=String(txt).split(/\s+/),lines=[];let ln='';words.forEach(w=>{const tt=ln?ln+' '+w:w;if(g.measureText(tt).width>W-pad*2&&ln){lines.push(ln);ln=w;}else ln=tt;});if(ln)lines.push(ln);
+ const H=Math.max(230,lines.length*lh+pad*2);c.height=H;const g2=c.getContext('2d');g2.fillStyle='#ffffff';g2.fillRect(0,0,W,H);g2.strokeStyle='#ffc600';g2.lineWidth=22;g2.strokeRect(11,11,W-22,H-22);
+ g2.fillStyle='#2a1a00';g2.font='800 '+fs+'px Lexend, "Arial Black", sans-serif';g2.textAlign='center';g2.textBaseline='middle';lines.forEach((l,i)=>g2.fillText(l,W/2,H/2+(i-(lines.length-1)/2)*lh));
+ const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=4;return {t,ar:H/W};}
+function oq3Sky(){const s={sc:new THREE.Scene(),cam:new THREE.PerspectiveCamera(30,1.6,.1,60),fx:[],key:null,card:null};oq3Lights(s.sc);s.cam.position.set(0,0,10);s.cam.lookAt(0,0,0);return s;}
+function oq3SkyFrame(s,dt,r,host){const G=UI.oq;const k=G&&G.k;if(!k||k.type!=='sort'){if(s.card)s.card.visible=false;return;}
+ const vh=2*10*Math.tan(15*Math.PI/180),vw=vh*r.width/r.height;const key=k.cards[k.ci]+':'+k.ci+':'+k.t0;
+ if(s.key!==key){s.key=key;if(s.card){s.sc.remove(s.card);s.card.geometry.dispose();s.card.userData.tex.dispose();s.card.material.forEach(mm=>mm.dispose());}
+  const c=k.T[3][k.cards[Math.min(k.ci,k.cards.length-1)]];const tx=oq3CardTex(c[0]);const w=Math.min(vw*.84,6.2),hh=w*tx.ar;
+  const edge=oq3M(0xffc600,{flatShading:false}),face=new THREE.MeshBasicMaterial({map:tx.t});const mesh=new THREE.Mesh(new THREE.BoxGeometry(w,hh,.09),[edge,edge,edge,edge,face,edge]);
+  mesh.userData={tex:tx.t,w,h:hh,fly:0,fb:null,shake:0};s.sc.add(mesh);s.card=mesh;}
+ const m=s.card,u=m.userData,D=OQ73.FALL[G.mode]||9,fb=k.fb,top=vh/2+u.h/2,ground=-vh/2+.32+u.h/2;
+ if(!fb){u.fly=0;u.fb=null;const a=Math.min(1,oq73Age(k.t0)/D);m.position.set(0,top+(ground-top)*a,0);m.rotation.set(Math.sin(OQ3.t*1.7)*.12,Math.sin(OQ3.t*1.3)*.22,Math.sin(OQ3.t*2)*.05);m.scale.setScalar(1);m.material[4].color.set(0xffffff);m.visible=true;return;}
+ if(!u.fb){u.fb=fb;u.p0=m.position.clone();u.t0=OQ3.t;const c=k.T[3][k.cards[k.ci]];const bins=document.querySelectorAll('.oqbin');const bi=fb.ok?fb.p:c[1];const b=bins[bi];
+  let bx=0;if(b){const br=b.getBoundingClientRect();bx=((br.left+br.width/2-r.left)/r.width-.5)*vw;}u.p1=new THREE.Vector3(bx,-vh/2-u.h,0);
+  m.material[4].color.set(fb.ok?0xd6ffe6:0xffd6d6);if(fb.ok)oq3Burst(s,m.position,0x7ef0ae,12,1.2);}
+ const e=OQ3.t-u.t0,wait=fb.ok?.05:.75;if(e<wait){m.position.x=u.p0.x+Math.sin(e*40)*.08*(fb.ok?0:1);m.rotation.set(0,0,0);}
+ else{const q=Math.min(1,(e-wait)/.45);m.position.lerpVectors(u.p0,u.p1,q*q);m.rotation.z=q*1.2*(u.p1.x>=0?-1:1);m.rotation.x=q*.8;m.scale.setScalar(1-q*.55);if(q>=1)m.visible=false;}
+ oq3Parts(s,dt);}
+/* ---------- Sequence Lock scene: a bridge that grows plank by plank ---------- */
+function oq3Bridge(){const s={sc:new THREE.Scene(),cam:new THREE.PerspectiveCamera(30,3,.1,80),fx:[],n:0,planks:[],got:0,G:null};oq3Lights(s.sc);s.cam.position.set(0,2.3,5.8);s.cam.lookAt(0,.15,0);return s;}
+function oq3BridgeSet(s,n,G){if(s.n===n&&s.G===G)return;if(s.root)s.sc.remove(s.root);const g=new THREE.Group();s.root=g;s.n=n;s.G=G;s.planks=[];s.got=0;s.walk=0;s.door=0;
+ const L=n*.62,top=oq3M(0x3fbf6f),side=oq3M(0x8a5a2a),stone=oq3M(0xb9a27a),wood=oq3M(0xc98a3e);s.x0=-L/2;
+ g.add(oq3Mesh(new THREE.BoxGeometry(2.4,1.6,1.4),side,-L/2-1.2,-.8,0));g.add(oq3Mesh(new THREE.BoxGeometry(2.4,.1,1.4),top,-L/2-1.2,.05,0));
+ g.add(oq3Mesh(new THREE.BoxGeometry(2.4,1.6,1.4),side,L/2+1.2,-.8,0));g.add(oq3Mesh(new THREE.BoxGeometry(2.4,.1,1.4),top,L/2+1.2,.05,0));
+ [-.45,.45].forEach(z=>{const rp=oq3Mesh(new THREE.CylinderGeometry(.025,.025,L,5),oq3M(0x5a3c20),0,.45,z);rp.rotation.z=Math.PI/2;g.add(rp);});
+ const gx=L/2+1.0;[-.55,.55].forEach(z=>g.add(oq3Mesh(new THREE.BoxGeometry(.3,1.5,.3),stone,gx,.8,z)));g.add(oq3Mesh(new THREE.BoxGeometry(.4,.3,1.5),stone,gx,1.65,0));
+ s.doorM=oq3Mesh(new THREE.BoxGeometry(.12,1.3,.8),oq3M(0x8a5005),gx,.7,0);g.add(s.doorM);
+ for(let i=0;i<n;i++){const p=oq3Mesh(new THREE.BoxGeometry(.56,.12,1.1),wood,s.x0+.31+i*.62,.02,0);p.visible=false;p.userData={t:1};g.add(p);s.planks.push(p);}
+ s.hero=oq3Hero();s.hero.g.scale.setScalar(.75);s.hero.g.rotation.y=Math.PI/2;s.hero.g.position.set(s.x0-.5,.08,0);g.add(s.hero.g);s.sc.add(g);s.lastAt=G.fx?G.fx.at:0;}
+function oq3BridgeFrame(s,dt){const G=UI.oq;const k=G&&G.k;if(!k||k.type!=='order')return;const n=k.T[2].length;oq3BridgeSet(s,n,G);
+ if(k.got<s.got)s.got=0;while(s.got<k.got){const p=s.planks[s.got];p.visible=true;p.userData.t=0;s.got++;sfx('tap');}
+ s.planks.forEach(p=>{const u=p.userData;if(u.t<1){u.t=Math.min(1,u.t+dt*3.5);const q=u.t;p.position.y=.02+(1-q)*1.6-Math.sin(q*Math.PI)*.08;}});
+ const fx=G.fx;if(fx&&fx.at!==s.lastAt){s.lastAt=fx.at;if(!fx.ok&&oq73Age(fx.at)<.6&&s.got<n){const p=oq3Mesh(new THREE.BoxGeometry(.56,.12,1.1),oq3M(0xd0574f),s.x0+.31+s.got*.62,1.4,0);p.userData={v:new THREE.Vector3(.4,-1,0),life:1.1};s.sc.add(p);s.fx.push(p);}}
+ const tx=s.got?s.x0+.31+(s.got-1)*.62:s.x0-.5;const hx=s.hero.g.position.x;s.hero.g.position.x=hx+(tx-hx)*Math.min(1,dt*3);s.hero.g.position.y=.08+Math.abs(Math.sin(OQ3.t*8))*(Math.abs(tx-hx)>.05?.08:0);
+ if(s.got>=n)s.door=Math.min(1,s.door+dt*1.5);s.doorM.position.y=.7-s.door*1.4;s.doorM.visible=s.door<1;
+ oq3Parts(s,dt);}
+/* ---------- one shared canvas, drawn only inside the 3D boxes ---------- */
+function oq3Build(){const cv=document.createElement('canvas');cv.className='oq3cv';cv.setAttribute('aria-hidden','true');
+ const R=new THREE.WebGLRenderer({canvas:cv,antialias:!oq3Low(),alpha:true,powerPreference:'default'});R.setPixelRatio(Math.min(window.devicePixelRatio||1,oq3Low()?1:1.6));R.outputColorSpace=THREE.SRGBColorSpace;R.setClearColor(0x000000,0);R.autoClear=false;
+ cv.addEventListener('webglcontextlost',e=>{e.preventDefault();OQ3.dead=true;oq3Free();render();},false);
+ OQ3.R=R;OQ3.cv=cv;OQ3.sc={arena:oq3Arena(),sky:oq3Sky(),bridge:oq3Bridge()};}
+function oq3Free(){oq3Stop();try{Object.values(OQ3.sc||{}).forEach(s=>s.sc.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)[].concat(o.material).forEach(m=>{if(m.map)m.map.dispose();m.dispose();});}));}catch(e){}
+ try{if(OQ3.R){OQ3.R.dispose();OQ3.R.forceContextLoss();}}catch(e){}if(OQ3.cv&&OQ3.cv.parentNode)OQ3.cv.parentNode.removeChild(OQ3.cv);OQ3.R=null;OQ3.cv=null;OQ3.sc={};if(OQ3.glow){OQ3.glow.dispose();OQ3.glow=null;}}
+function oq3Stop(){OQ3.on=false;if(OQ3.raf)cancelAnimationFrame(OQ3.raf);OQ3.raf=0;if(OQ3.cv)OQ3.cv.style.display='none';}
+function oq3Sync(){const want=V.name==='oq'&&UI.oq&&oq3Ok()&&document.querySelector('.oq3h');
+ if(!want){oq3Stop();if(OQ3.R&&!OQ3.kill)OQ3.kill=setTimeout(()=>{OQ3.kill=0;if(!OQ3.on)oq3Free();},20000);return;}
+ clearTimeout(OQ3.kill);OQ3.kill=0;try{if(!OQ3.R)oq3Build();}catch(e){console.error(e);OQ3.dead=true;oq3Free();render();return;}
+ if(OQ3.cv.parentNode!==document.body)document.body.appendChild(OQ3.cv);OQ3.cv.style.display='block';
+ if(!OQ3.on){OQ3.on=true;OQ3.last=performance.now();OQ3.slow=[];OQ3.raf=requestAnimationFrame(oq3Frame);}}
+function oq3Frame(ts){if(!OQ3.on)return;if(V.name!=='oq'||!oq3Ok()){oq3Stop();return;}OQ3.raf=requestAnimationFrame(oq3Frame);let dt=(ts-OQ3.last)/1000;OQ3.last=ts;if(!(dt>0))dt=.016;
+ /* too slow for this phone: switch to the 2D look for the rest of the session */
+ if(document.visibilityState==='visible'){OQ3.slow.push(dt);if(OQ3.slow.length>90)OQ3.slow.shift();if(OQ3.slow.length>=90&&OQ3.slow.filter(x=>x>.05).length>63){OQ3.off=true;oq3Free();toast('Switched to 2D so the quest runs smoothly.');render();return;}}
+ dt=Math.min(dt,.05);OQ3.t+=dt;
+ try{const R=OQ3.R,W=innerWidth,H=innerHeight,sz=R.getSize(new THREE.Vector2());if(sz.x!==W||sz.y!==H)R.setSize(W,H);
+  R.setScissorTest(false);R.clear();R.setScissorTest(true);
+  document.querySelectorAll('.oq3h').forEach(h=>{const r=h.getBoundingClientRect();if(r.width<4||r.height<4||r.bottom<0||r.top>H)return;const s=OQ3.sc[h.dataset.s];if(!s)return;
+   if(h.dataset.s==='arena')oq3ArenaFrame(s,dt);else if(h.dataset.s==='sky')oq3SkyFrame(s,dt,r,h);else oq3BridgeFrame(s,dt);
+   s.cam.aspect=r.width/r.height;s.cam.updateProjectionMatrix();const y=H-r.bottom;R.setViewport(r.left,y,r.width,r.height);R.setScissor(r.left,y,r.width,r.height);R.clear();R.render(s.sc,s.cam);});}
+ catch(e){console.error(e);OQ3.dead=true;oq3Free();render();}}
+{const f=render;render=function(){const r=f.apply(this,arguments);try{oq3Sync();}catch(e){}return r;};}
+/* ---------- the 3D boxes in the quest screens ---------- */
+{const f=oq73Arena;oq73Arena=function(G,gd){const h=f.apply(this,arguments);if(!oq3Ok())return h;return h.replace(/^<div class="oqar/,'<div class="oqar d3').replace(/^(<div class="oqar[^>]*>)/,'$1<div class="oq3h" data-s="arena" aria-hidden="true"></div>');};}
+{const f=oqTaskHTML;oqTaskHTML=function(G){let h=f.apply(this,arguments);if(!oq3Ok())return h;const k=G.k;
+ if(k.type==='sort'){h=h.replace('<div class="oqsky">','<div class="oqsky d3"><div class="oq3h" data-s="sky" aria-hidden="true"></div>');
+  if(k.fb&&!k.fb.ok){const c=k.T[3][k.cards[k.ci]];h=h.replace('<p class="oqhint">Tap the right box before the card lands.</p>','<p class="oqhint oq3no">'+(k.fb.late?'It landed! ':'')+'Goes in: <b>'+esc(k.T[2][c[1]])+'</b></p>');}}
+ if(k.type==='order')h=h.replace(/<div class="oqbridge" aria-label="([^"]*)">/,'<div class="oqbridge d3" aria-label="$1"><div class="oq3h" data-s="bridge" aria-hidden="true"></div>');
+ return h;};}
+{const f=vOQ;vOQ=function(){let h=f.apply(this,arguments);if(!oq3Can()||!UI.oq)return h;const on=oq3Ok();
+ return h.replace('<div class="oqsc num"','<button class="oq3t" data-act="oq3T" aria-label="'+(on?'Switch to the 2D look':'Switch to the 3D look')+'">'+(on?'2D':'3D')+'</button><div class="oqsc num"');};}
+A.oq3T=()=>{S.settings=S.settings||{};const on=oq3Ok();S.settings.oq3=on?'off':'on';if(!on)OQ3.off=false;save();sfx('tap');render();};
+if(window.__T)Object.assign(window.__T,{OQ3,oq3Ok,oq3Can});
+
+/* ============ v75 · SIKLAB 2.8.0: Guardian bosses, the Review Battle and the graded 1v1 duel ============
+   1. Clan Battle (against the computer clan): the jungle Storm Golem is now an island guardian (Volt Titan, Flask Wraith,
+      Vine Warden or Stone Colossus) that carries one learning objective. When it is below 45% HP and your hero is near,
+      you get a Guardian Challenge on that objective: right = a Knowledge Strike on the guardian, wrong = it strikes you.
+      Normal Clan Battles take the objective from lessons you have met; everything else stays the same.
+   2. Review Battle: the teacher opens it for a section and chosen lessons. Learners play a normal 5 v 5 Clan Battle with
+      their own hero, stats and lab, but rune, revive and guardian questions come from those lessons, weak objectives first
+      (from each learner's own Objective Quest results), and runes come more often. The result per objective goes into the
+      learner's progress summary; the teacher sees a report by objective.
+   3. Graded 1v1 duel (Live Quest, Evaluate): 15 questions aligned to the lesson's 3 objectives (5 each when the bank
+      allows), the same questions for both players in a pair, 30 s per question. The grade is the number right; HP,
+      hero level, cards, mastery and winning or losing do not change it. Results per objective go to the record and CSV. */
+const OQ75={cache:{},cfg:{},fsw:null,next:null,used:{},relay:'',QT:30,BOT:'SIKLAB Bot'};
+const rng75=s=>{let a=s>>>0;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};};
+const shuf75=(arr,r)=>{const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));const x=a[i];a[i]=a[j];a[j]=x;}return a;};
+/* ---------- every objective's content as multiple-choice items [question, right, wrong…] ---------- */
+function oq75Items(lid,lo){const key=lid+':'+lo;if(OQ75.cache[key])return OQ75.cache[key];const out=[];const R=(OQ72D[lid]||[])[lo]||[];
+ const three=(arr,i,skip)=>{const o=arr.filter((x,j)=>j!==i&&!(skip||[]).includes(j));const k=o.length?i%o.length:0;return o.slice(k).concat(o.slice(0,k)).slice(0,3);};
+ R.forEach(t=>{
+  if(t[0]==='pick'||t[0]==='calc')t[2].forEach(x=>out.push(x.slice(0,5)));
+  else if(t[0]==='match'){const P=t[2];P.forEach((p,i)=>{out.push(['What does “'+p[0]+'” mean?',p[1]].concat(three(P.map(x=>x[1]),i)));out.push(['Which term matches this: “'+p[1]+'”?',p[0]].concat(three(P.map(x=>x[0]),i)));});}
+  else if(t[0]==='sort'){const B=t[2],ask=t[1].replace(/\s*Sort each [a-z ]+\.?$/i,'');t[3].forEach(c=>out.push(['“'+c[0]+'”: '+ask,B[c[1]]].concat(B.filter((_,j)=>j!==c[1]))));}
+  else if(t[0]==='order'){const st=t[2];out.push(['Which step comes first? ('+t[1]+')',st[0]].concat(three(st,0)));for(let i=0;i<st.length-1;i++)out.push(['Which step comes right after: “'+st[i]+'”?',st[i+1]].concat(three(st,i+1,[i])));}});
+ OQ75.cache[key]=out;return out;}
+function oq75Q(lid,lo,used){const L=oq75Items(lid,lo);if(!L.length)return null;let idx=L.map((_,i)=>i).filter(i=>!(used&&used[lid+':'+lo+':'+i]));if(!idx.length)idx=L.map((_,i)=>i);
+ const i=idx[Math.floor(Math.random()*idx.length)];if(used)used[lid+':'+lo+':'+i]=1;const x=L[i];const o=shuffle(x.slice(1));const l=lsnById(lid);const st=l&&stageById(l.stage);
+ return {q:x[0],o,a:o.indexOf(x[1]),t:(st&&st.topics&&st.topics[0])||'',f:'LO'+(lo+1)+' · '+esc((l&&l.obj||[])[lo]||''),lid,lo};}
+/* weak objectives first: Not yet ×4, Developing ×3, not tried ×2, Attained ×1 */
+function oq75Pick(lids){const C=[];(lids||[]).forEach(lid=>{if(!OQ72D[lid])return;const p=((S.oq||{})[lid]||{}).p;[0,1,2].forEach(lo=>{const v=p?p[lo]:null;C.push([lid,lo,v==null?2:v<50?4:v<75?3:1]);});});
+ if(!C.length)return null;let t=C.reduce((a,c)=>a+c[2],0)*Math.random();for(const c of C){t-=c[2];if(t<=0)return c;}return C[C.length-1];}
+function oq75Met(){const L=LESSONS.filter(l=>OQ72D[l.id]&&(((S.best||{})[l.stage]||{}).stars||(S.oq||{})[l.id]||(S.primer||{})[l.id]));return L.length?L.map(l=>l.id):['P1'];}
+/* ---------- 1. the island guardian in the jungle ---------- */
+function oq75GuardSet(M,g){const lids=M.rv?M.rv.l:oq75Met();const c=oq75Pick(lids)||['P1',0];const l=lsnById(c[0]);const isl=(l&&l.isl)||'phys';
+ g.gk=isl;g.glid=c[0];g.glo=c[1];g.life75=(g.life75||0)+1;const gn=(OQ72.GD[isl]||['','Island Guardian'])[1];g.gname=gn;g.bname=gn+' · LO'+(c[1]+1);M.g75=g;}
+{const f=mInv;mInv=function(){const r=f.apply(this,arguments);try{const M=MB;if(M&&!M.net&&!M.g75set&&M.state==='play'&&M.U){M.g75set=1;if(OQ75.next){M.rv={l:OQ75.next.l.slice(),t:OQ75.next.t,log:{}};OQ75.next=null;M.runeT=Math.min(M.runeT||20,20);}
+ const g=M.U.find(u=>u.kind==='golem');if(g)oq75GuardSet(M,g);}}catch(e){console.error(e);}return r;};}
+{const f=mbMsg;mbMsg=function(s){if(MB&&MB.g75&&typeof s==='string')s=s.replace('Storm Golem',MB.g75.gname||'island guardian');return f.call(this,s);};}
+function oq75Ask(kind,M){const g=M.g75;let c=kind==='guard'&&g?[g.glid,g.glo]:M.rv?oq75Pick(M.rv.l):null;if(!c)return null;M.used75=M.used75||{};return oq75Q(c[0],c[1],M.used75);}
+{const f=mStep14;mStep14=function(dt){const r=f.apply(this,arguments);const M=MB;if(!M||M.net||M.state!=='play')return r;
+ if(M.rv&&M.runeT>18)M.runeT=18;
+ const g=M.g75;if(g){if(g.dead)g.wasDead=1;else if(g.wasDead){g.wasDead=0;oq75GuardSet(M,g);}
+  const me=M.me;if(!g.dead&&!M.quiz&&me&&!me.dead&&g.hp>0&&g.hp<g.max*.45&&g.ask75!==g.life75&&Math.hypot(me.x-g.x,me.y-g.y)<520){const q=oq75Ask('guard',M);if(q){g.ask75=g.life75;g.aggro=me;M.quiz={kind:'guard',q,a:null};me.studying=true;me.recall=0;M.joy=null;sfx('shield');mqRender();}}}
+ return r;};}
+{const f=mqShow;mqShow=function(kind){const M=MB;const had=M&&M.quiz;f.apply(this,arguments);if(MB&&MB.quiz&&!had&&MB.rv&&!MB.net){const q=oq75Ask(kind,MB);if(q){MB.quiz.q=q;mqRender();}}};}
+{const f=mqRender;mqRender=function(){f.apply(this,arguments);const Z=MB&&MB.quiz,el=$('mquiz');if(!Z||!el)return;const h=el.querySelector('.mqh');const q=Z.q||{};
+ if(Z.kind==='guard'&&h)h.textContent='🛡️ GUARDIAN CHALLENGE · '+((MB.g75||{}).bname||'')+' · you are protected while you answer';
+ else if(h&&q.lid&&MB.rv)h.textContent=h.textContent+' · REVIEW '+q.lid+' LO'+(q.lo+1);
+ if(q.lid&&!el.querySelector('.mq75')){const d=document.createElement('div');d.className='mq75';d.innerHTML='🎯 '+q.lid+' · '+q.f;const qq=el.querySelector('.q');if(qq)qq.parentNode.insertBefore(d,qq);}};}
+function oq75Log(M,q,ok){if(!q||!q.lid)return;const k=q.lid+':'+q.lo;M.log75=M.log75||{};const a=M.log75[k]=M.log75[k]||[0,0];a[1]++;if(ok)a[0]++;}
+{const f=A.mqAns;A.mqAns=d=>{const M=MB;const Z=M&&M.quiz;if(!Z||Z.a!=null)return f(d);const ok=+d.k===Z.q.a;oq75Log(M,Z.q,ok);if(Z.kind!=='guard')return f(d);
+ Z.a=+d.k;record(Z.q,ok);sfx(ok?'good':'bad');mqRender();
+ later(()=>{if(!MB||MB.quiz!==Z)return;const me=MB.me,g=MB.g75;me.studying=false;me.ivT=1;
+  if(ok&&g&&!g.dead){const h0=g.hp;try{mHit(me,g,g.max*.25+80);}catch(e){}if(!g.dead&&g.hp>h0-g.max*.2)g.hp=Math.max(1,h0-g.max*.25);me.atkUp=Math.max(me.atkUp||0,20);mNum(g.x,g.y-60,'KNOWLEDGE STRIKE','#ffe27a',true);mbMsg('Guardian Challenge: right! Knowledge Strike on '+(g.gname||'the guardian')+'.');}
+  else if(!ok&&!me.dead){me.hp=Math.max(1,me.hp-me.max*.15);me.stun=Math.max(me.stun||0,.6);mbMsg('Guardian Challenge: not quite. '+(g&&g.gname||'The guardian')+' strikes back!');}
+  MB.quiz=null;mqRender();},1400);};}
+/* the match result: what was reviewed, objective by objective */
+{const f=mEnd2;mEnd2=function(win,draw){const M=MB;const live=M&&M.state==='play';const r=f.apply(this,arguments);try{if(live&&M.log75&&Object.keys(M.log75).length){
+ const rows=Object.keys(M.log75).map(k=>{const [lid,lo]=k.split(':');const p=((S.oq||{})[lid]||{}).p;return {lid,lo:+lo,ok:M.log75[k][0],n:M.log75[k][1],b:p?p[+lo]:null};});
+ if(M.rv){S.rvb=S.rvb&&S.rvb.t===M.rv.t?S.rvb:{t:M.rv.t,l:M.rv.l,q:{},m:0};S.rvb.m++;rows.forEach(x=>{const a=S.rvb.q[x.lid+':'+x.lo]=S.rvb.q[x.lid+':'+x.lo]||[0,0];a[0]+=x.ok;a[1]+=x.n;});save();}
+ if(RES)RES.rv75={rv:!!M.rv,rows};}}catch(e){console.error(e);}return r;};}
+function oq75ResHTML(){const R=RES&&RES.rv75;if(!R)return '';
+ return '<div class="panel plain rv75"><div class="shead">'+(R.rv?'🛡️ REVIEW BATTLE · what you reviewed':'🛡️ GUARDIAN CHALLENGE')+'</div>'+R.rows.map(x=>{const l=lsnById(x.lid)||{};const p=Math.round(x.ok/x.n*100);
+  return '<div class="rv75r"><b>'+x.lid+' LO'+(x.lo+1)+'</b><span>'+esc((l.obj||[])[x.lo]||'')+'</span><em>'+(x.b!=null?'Objective Quest '+OQ72.LV[oqLv(x.b)][0]+' '+x.b+'% → ':'')+'now '+x.ok+'/'+x.n+' right ('+p+'%)</em></div>';}).join('')+'</div>';}
+/* ---------- 2. the Review Battle ---------- */
+const oq75On=c=>!!(c&&c.on&&c.l&&c.l.length&&(!c.u||c.u>Date.now()));
+function oq75Cfg(){const s=mySec();const a=OQ75.cfg['rvb_'+s],b=OQ75.cfg.rvb_all;return oq75On(a)?a:oq75On(b)?b:null;}
+function oq75Watch(){if(OQ75.fsw||UI.teach||!window.FB||!FB.listenDoc||!clOk())return;const s=mySec();if(!s||s==='gst')return;OQ75.fsw=[];
+ ['rvb_'+s,'rvb_all'].forEach(k=>{try{OQ75.fsw.push(FB.listenDoc('config/'+k,v=>{const was=!!oq75Cfg();OQ75.cfg[k]=v||null;if(!was&&oq75Cfg()){toast('🛡️ Your teacher opened a Review Battle. Find it in Clan Battle.');}if(V.name==='hb'||V.name==='home')render();},e=>clWarn(e,'rvb')));}catch(e){clWarn(e,'rvb');}});}
+A.rv75Go=()=>{const c=oq75Cfg();if(!c){toast('The Review Battle is closed.');return;}OQ75.next={l:c.l,t:c.t};sfx('go');try{startShowdown('5v5');}finally{if(!(MB&&MB.rv&&MB.state==='play'))OQ75.next=null;}};
+function oq75Banner(){const c=oq75Cfg();if(!c)return '';const L=c.l.map(id=>lsnById(id)).filter(Boolean);
+ return '<div class="rv75b" id="rv75b"><b>🛡️ REVIEW BATTLE is open</b><span>'+L.map(l=>esc(l.id+' '+l.quest)).join(' · ')+'</span><small>A normal 5 v 5 with your own hero and lab. Questions come from these lessons, your weak objectives first.</small><button class="gbtn green block" data-act="rv75Go">⚔️ Play the Review Battle · ⚡1</button></div>';}
+/* the progress summary carries the review and the Objective Quest results for the teacher */
+{const f=pubSum;pubSum=function(){const r=f.apply(this,arguments);if(r){try{const o={};Object.keys(S.oq||{}).forEach(k=>{const p=S.oq[k]&&S.oq[k].p;if(p)o[k]=p.slice(0,3);});r.oq=o;if(S.rvb)r.rvb={t:S.rvb.t,q:S.rvb.q,m:S.rvb.m};}catch(e){}}return r;};}
+/* ---------- the teacher's Review Battle screen ---------- */
+const RV75D=[['1h','1 hour',3600e3],['day','Until tonight',0],['3d','3 days',3*864e5],['open','Until I close it',null]];
+function oq75Until(k){const d=RV75D.find(x=>x[0]===k)||RV75D[1];if(d[2]===null)return 0;if(d[2])return Date.now()+d[2];const t=new Date();t.setHours(23,59,0,0);return +t;}
+function vRv75(){const U=UI.rv75=UI.rv75||{sec:(SECS.find(s=>s[0]!=='gst')||['tbl'])[0],sel:{},dur:'day'};const cur=OQ75.cfg['rvb_'+U.sec];const open=oq75On(cur);
+ const secs=SECS.filter(s=>s[0]!=='gst').concat([['all','All sections']]);
+ let h=topbar('REVIEW BATTLE','lessons')+'<div class="pad rv75t"><div class="panel plain"><div class="small muted">A Review Battle is a normal 5 v 5 Clan Battle (each learner keeps their hero, stats and lab), but the rune, revive and guardian questions come from the lessons you choose, starting with each learner’s weak objectives from the Objective Quest. It is practice: it is not graded.</div></div>'+
+  '<div class="shead">SECTION</div><div class="rv75chips">'+secs.map(s=>'<button class="chip'+(U.sec===s[0]?' on':'')+'" data-act="rv75Sec" data-s="'+s[0]+'" aria-pressed="'+(U.sec===s[0])+'">'+esc(secShort(s[0])||s[1])+'</button>').join('')+'</div>'+
+  '<div class="panel plain rv75st">'+(open?'🟢 <b>Open</b> for '+esc(secShort(U.sec)||'all sections')+': '+cur.l.map(esc).join(', ')+(cur.u?' · until '+new Date(cur.u).toLocaleString():' · until you close it')+'<button class="gbtn red block" data-act="rv75Close">⏹ Close the Review Battle</button>':'⚪ Closed for '+esc(secShort(U.sec)||'all sections')+'.')+'</div>';
+ if(!open){h+='<div class="shead">LESSONS TO REVIEW</div>'+ISLANDS.map(I=>{const L=LESSONS.filter(l=>l.isl===I.id&&OQ72D[l.id]);if(!L.length)return '';
+   return '<details class="rv75isl"'+(L.some(l=>U.sel[l.id])?' open':'')+'><summary><b style="color:'+I.c+'">'+esc(I.n||I.id)+'</b> <small>'+L.filter(l=>U.sel[l.id]).length+' chosen</small></summary>'+L.map(l=>'<button class="rv75l'+(U.sel[l.id]?' on':'')+'" data-act="rv75L" data-l="'+l.id+'" aria-pressed="'+!!U.sel[l.id]+'"><b>'+l.id+'</b> '+esc(l.quest)+'</button>').join('')+'</details>';}).join('')+
+  '<div class="shead">HOW LONG</div><div class="rv75chips">'+RV75D.map(d=>'<button class="chip'+(U.dur===d[0]?' on':'')+'" data-act="rv75Dur" data-d="'+d[0]+'">'+d[1]+'</button>').join('')+'</div>'+
+  '<button class="gbtn green block" data-act="rv75Open"'+(Object.keys(U.sel).length?'':' disabled')+'>🛡️ Open the Review Battle ('+Object.keys(U.sel).length+' lesson'+(Object.keys(U.sel).length===1?'':'s')+')</button>';}
+ h+='<div class="shead">REPORT BY OBJECTIVE</div><button class="gbtn blue block" data-act="rv75Rep">📊 '+(U.rep?'Refresh':'Load')+' the report</button>'+(U.rep?oq75RepHTML(U):'')+'</div>';return h;}
+XVIEW.rv75=()=>vRv75();
+function oq75RepHTML(U){const R=U.rep;if(R.err)return '<div class="panel plain">'+esc(R.err)+'</div>';if(!R.cfg)return '<div class="panel plain">No Review Battle has been opened for this section yet.</div>';
+ const rows=R.rows;const L=R.cfg.l;let h='<div class="small muted">Review Battle opened '+new Date(R.cfg.t).toLocaleString()+' · '+rows.length+' learner'+(rows.length===1?'':'s')+' played.</div>';
+ L.forEach(lid=>{const l=lsnById(lid);if(!l)return;h+='<div class="panel plain rv75lo"><b>'+lid+' · '+esc(l.quest)+'</b>'+[0,1,2].map(lo=>{let ok=0,n=0,who=0;const b={A:0,D:0,N:0};
+  R.all.forEach(s=>{const p=s.oq&&s.oq[lid];if(p&&p[lo]!=null)b[oqLv(p[lo])]++;});rows.forEach(s=>{const a=s.rvb.q[lid+':'+lo];if(a){ok+=a[0];n+=a[1];who++;}});
+  return '<div class="rv75row"><p><b>LO'+(lo+1)+'</b> '+esc((l.obj||[])[lo]||'')+'</p><small>Objective Quest before: ✅ '+b.A+' · 🟡 '+b.D+' · 🔁 '+b.N+'</small><small>Review Battle: '+(n?'<b>'+Math.round(ok/n*100)+'%</b> right ('+ok+'/'+n+' answers, '+who+' learners)':'not practised yet')+'</small></div>';}).join('')+'</div>';});
+ h+='<details class="q72who"><summary>👥 By learner</summary>'+rows.map(s=>{const q=s.rvb.q;let ok=0,n=0;Object.values(q).forEach(a=>{ok+=a[0];n+=a[1];});return '<div class="q72lr"><b>'+esc(s.n||'?')+'</b><em>'+s.rvb.m+' match'+(s.rvb.m===1?'':'es')+' · '+ok+'/'+n+' right'+(n?' ('+Math.round(ok/n*100)+'%)':'')+'</em></div>';}).join('')+'</details>';return h;}
+Object.assign(A,{
+ rv75T:()=>{UI.rv75=UI.rv75||null;oq75TWatch();go('rv75');},
+ rv75Sec:d=>{UI.rv75.sec=d.s;UI.rv75.rep=null;oq75TWatch();render();},
+ rv75L:d=>{const U=UI.rv75;if(U.sel[d.l])delete U.sel[d.l];else U.sel[d.l]=1;render();},
+ rv75Dur:d=>{UI.rv75.dur=d.d;render();},
+ rv75Open:async()=>{const U=UI.rv75;const l=LESSONS.map(x=>x.id).filter(id=>U.sel[id]);if(!l.length||!clT()){toast(clT()?'Choose at least one lesson.':'Connect to the school server first.');return;}
+  const v={on:1,l,t:Date.now(),u:oq75Until(U.dur),by:CL.uid};try{await FB.set('config/rvb_'+U.sec,v);OQ75.cfg['rvb_'+U.sec]=v;sfx('good');toast('🛡️ Review Battle opened. Learners find it in Clan Battle.');U.sel={};}catch(e){clWarn(e,'rvb');toast('Could not reach the server.');}render();},
+ rv75Close:async()=>{const U=UI.rv75;const c=OQ75.cfg['rvb_'+U.sec]||{};try{const v=Object.assign({},c,{on:0,closed:Date.now()});await FB.set('config/rvb_'+U.sec,v);OQ75.cfg['rvb_'+U.sec]=v;sfx('tap');toast('Review Battle closed.');}catch(e){clWarn(e,'rvb');toast('Could not reach the server.');}render();},
+ rv75Rep:async()=>{const U=UI.rv75;const cfg=OQ75.cfg['rvb_'+U.sec];U.rep={rows:[],all:[],cfg:cfg&&cfg.t?cfg:null};if(!U.rep.cfg){render();return;}
+  try{const L=await FB.query('progress',{});const all=L.map(d=>Object.assign({},d.sum||(d.data&&d.data.sum)||{})).filter(s=>U.sec==='all'||s.sec===U.sec);
+   U.rep.all=all;U.rep.rows=all.filter(s=>s.rvb&&s.rvb.t===cfg.t&&s.rvb.q).map(s=>Object.assign(s,{n:s.n||s.nick||s.nm}));}catch(e){clWarn(e,'rvbrep');U.rep.err='Could not load the progress summaries. Check the internet.';}render();}});
+function oq75TWatch(){const U=UI.rv75||{};const k='rvb_'+(U.sec||'tbl');OQ75.tw=OQ75.tw||{};if(OQ75.tw[k]||!window.FB||!FB.listenDoc)return;try{OQ75.tw[k]=FB.listenDoc('config/'+k,v=>{OQ75.cfg[k]=v||null;if(V.name==='rv75')render();},e=>clWarn(e,'rvb'));}catch(e){}}
+/* the Review Battle button on the teacher's Lessons screen, the banner in Clan Battle, the report after a match */
+{const f=render;render=function(){const r=f.apply(this,arguments);try{
+ if(!UI.teach)oq75Watch();
+ if(V.name==='lessons'&&clT()&&!document.getElementById('rv75tb')){const p=document.querySelector('#app .pad');if(p)p.insertAdjacentHTML('afterbegin','<button class="gbtn blue block" id="rv75tb" data-act="rv75T">🛡️ Review Battle: open Clan Battle review for chosen lessons</button>');}
+ if(V.name==='hb'&&!document.getElementById('rv75b')){const b=oq75Banner(),x=document.querySelector('#app [data-act=bOpen]'),m=document.querySelector('#app .hbmodes')||(x&&x.parentNode);if(b&&m)m.insertAdjacentHTML('beforebegin',b);}
+ if(RES&&RES.rv75&&(V.name==='board'||V.name==='results')&&!document.querySelector('.rv75')){const p=document.querySelector('#app .pad')||document.querySelector('#app .mlwrap')||document.querySelector('#app>div');if(p)p.insertAdjacentHTML('afterbegin',oq75ResHTML());}
+}catch(e){}return r;};}
+/* ---------- 3. the graded 1v1 duel (Live Quest · Evaluate) ---------- */
+function oq75Set(lid,seed){const r=rng75(seed);const pools=[0,1,2].map(lo=>shuf75(oq75Items(lid,lo),r));const q=[5,5,5];let short=0;
+ pools.forEach((p,i)=>{if(p.length<q[i]){short+=q[i]-p.length;q[i]=p.length;}});
+ while(short>0){let moved=false;for(let i=0;i<3&&short>0;i++)if(pools[i].length>q[i]){q[i]++;short--;moved=true;}if(!moved)break;}
+ return [0,1,2].map(i=>[['pick','Duel round '+(i+1)+': objective LO'+(i+1),pools[i].slice(0,q[i])]]);}
+function oq75Bot(G){if(!G.botS){const r=rng75((G.seed||1)*7+3);let t=4;G.botS=[];for(let i=0;i<G.tot;i++){t+=7+r()*10;G.botS.push([t,r()<.7]);}}const e=G.ts?(Date.now()-G.ts)/1000:0;let a=0,c=0;G.botS.forEach(x=>{if(x[0]<=e){a++;if(x[1])c++;}});return [a,c];}
+function oq75Opp(G){if(G.opp==='bot'||!G.opp)return oq75Bot(G);const L=(LQ7L.m&&LQ7L.m.gdl)||{};return L[G.opp]||[0,0];}
+function oq75OppName(G){if(G.opp==='bot'||!G.opp)return OQ75.BOT;return (LQ7L.m&&LQ7L.m.gdn&&LQ7L.m.gdn[G.opp])||'Rival';}
+function oq75Mine(){const m=LQ7L.m,me=LQ7L.my||{};const gd=m&&m.gd;const uid=CL.uid;return gd?{opp:(gd.p||{})[uid],seed:(gd.s||{})[uid]}:{};}
+/* the duel runs on the Objective Quest engine in mode 'gd' */
+{const f=oqHit;oqHit=function(G,ok,rev){const r=f.apply(this,arguments);if(G&&G.mode==='gd'){if(!ok){G.fx=null;G.miss75=Date.now();}
+ const a=G.sc.reduce((s,x)=>s+x[1],0),c=G.sc.reduce((s,x)=>s+x[0],0);if(LQ7L.c)lq7Send(G.who?'gps/'+G.who:'gp',{a,c}).catch(()=>{});}return r;};}
+{const f=A.oqGo;A.oqGo=()=>{const G=UI.oq;f();if(G&&G.mode==='gd'){G.ts=Date.now();oq75Arm(G);}};}
+function oq75Arm(G){const k=G.k;if(!k||!k.items)return;k.qt0=Date.now();const qi=k.qi;later(()=>{if(UI.oq!==G||G.k!==k||k.qi!==qi||k.ans!=null||G.ph!=='task')return;k.ans=-1;const it=k.items[k.qi];oqHit(G,false,esc(it.q)+' → <b>'+esc(it.c)+'</b> (time ran out)');k.tout=1;render();later(()=>{if(UI.oq===G&&G.k===k&&k.qi===qi)A.oqNext();},1400);},OQ75.QT*1000);}
+{const f=A.oqP;A.oqP=d=>{const G=UI.oq;const k=G&&G.k;const wasNull=k&&k.ans==null;f(d);if(G&&G.mode==='gd'&&wasNull&&k.ans!=null){const qi=k.qi;later(()=>{if(UI.oq===G&&G.k===k&&k.qi===qi)A.oqNext();},1200);}};}
+{const f=A.oqNext;A.oqNext=()=>{const G=UI.oq;const k=G&&G.k;const qi=k&&k.qi;f();if(G&&G.mode==='gd'){if(G.k&&G.k.items&&(G.k!==k||G.k.qi!==qi)&&G.k.ans==null)oq75Arm(G);}};}
+{const f=oqNextTask;oqNextTask=function(G){f.apply(this,arguments);if(G&&G.mode==='gd'&&G.ph==='gate'){A.oqGate();if(G.ph==='task')oq75Arm(G);}};}
+{const f=oqEnd;oqEnd=function(G){const gd=G&&G.mode==='gd';const prev=gd&&S.oq?S.oq[G.lid]:undefined;f.apply(this,arguments);if(gd){/* the graded duel never replaces the formative Objective Quest record */if(S.oq){if(prev)S.oq[G.lid]=prev;else delete S.oq[G.lid];save();}oq75Send(G);}};}
+async function oq75Send(G){const c=G.sc.reduce((s,x)=>s+x[0],0),n=G.sc.reduce((s,x)=>s+x[1],0);const v={p:G.p.slice(),c,n:Math.max(1,n),k:Math.min(7200,G.secs||0),o:String(G.opp||'bot').slice(0,40)};G.gres=v;G.sent=0;
+ try{await lq7Send(G.who?'gds/'+G.who:'gd',v);const me=LQ7L.my=LQ7L.my||{};if(G.who){me.gds=me.gds||{};me.gds[G.who]=v;}else me.gd=v;G.sent=1;}catch(e){G.sent=-1;}if(V.name==='oq'||V.name==='lq')render();}
+setInterval(()=>{try{const G=UI.oq;if(!G||G.mode!=='gd'||G.ph==='intro')return;const o=oq75Opp(G);if(o[1]>(G.oc||0)){G.oc=o[1];if(G.ph==='task'){G.fx={ok:false,at:Date.now(),dmg:0};sfx('bad');}if(V.name==='oq')render();}G.oa=o[0];
+ const el=document.getElementById('oq75tm'),k=G.k;if(el&&k&&k.items){const left=k.ans!=null?0:Math.max(0,Math.ceil(OQ75.QT-(Date.now()-(k.qt0||Date.now()))/1000));el.textContent='⏱ '+left+' s';el.className=left<=5?'low':'';}
+ if(G.ph==='end'&&V.name==='oq'&&G.opp&&G.opp!=='bot'&&!G.ofin&&o[0]>=G.tot){G.ofin=1;render();}}catch(e){}},400);
+{const f=oq73Arena;oq73Arena=function(G,gd){if(!G||G.mode!=='gd')return f.apply(this,arguments);let h=f.call(this,G,['🤺',oq75OppName(G)]);
+ const my=Math.max(0,100-(G.oc||0)*100/G.tot);h=h.replace(/<div class="oqhearts[^"]*"[^>]*>[\s\S]*?<\/div>/,'<div class="oqhearts gd"><b>You</b><span class="oqhp me"><i style="width:'+my.toFixed(1)+'%"></i></span></div>');
+ if(G.miss75&&Date.now()-G.miss75<1000)h=h.replace(/<\/div>$/,'<span class="oqdmg bad" style="animation-delay:-'+((Date.now()-G.miss75)/1000).toFixed(2)+'s">Miss</span></div>');return h;};}
+{const f=oq3Foe;oq3Foe=function(isl){const G=UI.oq;if(!G||G.mode!=='gd')return f.apply(this,arguments);const L0=S.hero.look;S.hero.look={skin:3,hair:1,hc:4,coat:'neon'};let h;try{h=oq3Hero();}finally{S.hero.look=L0;}h.g.scale.setScalar(1.15);return {g:h.g,mats:h.mats,spin:[],orbit:[]};};}
+{const f=vOQ;vOQ=function(){let h=f.apply(this,arguments);const G=UI.oq;if(!G||G.mode!=='gd')return h;const l=lsnById(G.lid)||{};const obj=l.obj||[];
+ h=h.replace('🏝️ Objective Quest','⚔️ Graded 1v1 duel');
+ const body=s=>h.replace(/<div class="oqbody">[\s\S]*$/,'<div class="oqbody">'+s+'</div></div>');
+ if(G.ph==='intro'){const n=oqR(G).map(r=>r[0][2].length);
+  return body('<div class="oqintro"><div class="e">⚔️</div><h2>You vs '+esc(oq75OppName(G))+'</h2><p><b>'+G.tot+' questions</b>, '+OQ75.QT+' seconds each. You both get the same questions.</p><ol class="oqlist">'+obj.map((o,i)=>'<li><span>'+n[i]+'</span><div><b>Round '+(i+1)+' · LO'+(i+1)+'</b>'+esc(o)+'</div></li>').join('')+'</ol>'+
+   '<div class="oqrules"><span>🎓 Your grade = the number you get right</span><span>⚖️ HP, level, cards and winning do not change it</span><span>🤫 No talking, no help</span></div><button class="gbtn green block" data-act="oqGo">▶ Start the duel</button></div>');}
+ if(G.ph==='task'){h=h.replace('<div class="oqtask">','<div class="oqtask"><span class="oq75tm" id="oq75tm">⏱ '+OQ75.QT+' s</span>');h=h.replace(/<button class="gbtn green block" data-act="oqNext">[^<]*<\/button>/,'');return h;}
+ if(G.ph==='end'){const v=G.gres||{c:0,n:G.tot,p:G.p||[0,0,0]};const o=oq75Opp(G);const ofin=o[0]>=G.tot;const res=!ofin?'⏳ '+esc(oq75OppName(G))+' is still answering ('+o[0]+'/'+G.tot+').':o[1]<v.c?'🏆 You won the duel, '+v.c+' to '+o[1]+'.':o[1]>v.c?esc(oq75OppName(G))+' won the duel, '+o[1]+' to '+v.c+'.':'🤝 A draw, '+v.c+' to '+o[1]+'.';
+  const per=oqR(G).map(r=>r[0][2].length);
+  return body('<div class="oqend"><div class="e">🎓</div><h2>Your score: '+v.c+' / '+v.n+'</h2><p class="oqhint">This is your graded score. The duel result below does not change it.</p>'+
+   '<div class="oqlos">'+[0,1,2].map(i=>'<div class="oqlor '+oqLv((G.p||[])[i]||0)+'"><b>LO'+(i+1)+'</b><p>'+esc(obj[i]||'')+'</p>'+oqLvHTML(i,(G.p||[])[i]||0).replace('</span>',' · '+(G.sc[i]?G.sc[i][0]:0)+'/'+per[i]+'</span>')+'</div>').join('')+'</div>'+
+   '<div class="panel plain gd75r">'+res+'</div>'+(G.miss.some(x=>x.length)?'<details class="oqrev"><summary>Review what you missed</summary>'+G.miss.map((x,i)=>x.length?'<div><b>Round '+(i+1)+'</b><ul>'+x.map(t=>'<li>'+t+'</li>').join('')+'</ul></div>':'').join('')+'</details>':'')+
+   '<div class="oqsent">'+(G.sent===1?'✓ Sent to your teacher':G.sent===-1?'Not sent. Check the internet.':'Sending…')+'</div>'+(G.sent===-1?'<button class="gbtn blue block" data-act="oq75Resend">↻ Send again</button>':'')+'<button class="gbtn green block" data-act="oqBack">Back to the Live Quest</button></div>');}
+ return h;};}
+A.oq75Resend=()=>{const G=UI.oq;if(G&&G.mode==='gd'&&G.ph==='end')oq75Send(G);};
+/* ---------- the teacher: start, pair, watch, close ---------- */
+function oq75Pairs(us,old){const p=Object.assign({},(old&&old.p)||{}),s=Object.assign({},(old&&old.s)||{});const free=shuffle(us.filter(u=>!p[u]));
+ while(free.length>=2){const a=free.pop(),b=free.pop(),sd=1+Math.floor(Math.random()*2e9);p[a]=b;p[b]=a;s[a]=s[b]=sd;}if(free.length){const a=free.pop();p[a]='bot';s[a]=1+Math.floor(Math.random()*2e9);}return {p,s};}
+Object.assign(A,{
+ lq75GD:()=>{const m=LQ7T.m,P=LQ7T.P||{};const us=Object.keys(P);if(!us.length){toast('No learner has joined yet.');return;}const ps=oq75Pairs(us,null);const gdn={};us.forEach(u=>{gdn[u]=String((P[u]||{}).n||'?').slice(0,14);});
+  lq7Step({st:'gd',qi:-1,open:'gd',gd:{t:Date.now(),qt:OQ75.QT,p:ps.p,s:ps.s},gdn,gdl:{},dur:15*OQ75.QT+90});},
+ lq75GDNow:()=>{lq7Go('eval');setTimeout(()=>A.lq75GD(),300);},
+ lq75Pair:()=>{const m=LQ7T.m,P=LQ7T.P||{};const us=Object.keys(P);const ps=oq75Pairs(us,m.gd);const gdn=Object.assign({},m.gdn||{});us.forEach(u=>{gdn[u]=String((P[u]||{}).n||'?').slice(0,14);});lq7Put({gd:Object.assign({},m.gd,{p:ps.p,s:ps.s}),gdn});sfx('tap');lq7Render(true);},
+ lq75GDC:()=>{lq7Step({st:'gdr',open:'',dur:0});},
+ lq75GDO:()=>{lq7Step({st:'gd',open:'gd',dur:180});},
+ lq75Play:d=>{const m=LQ7L.m;if(!m||!m.gd)return;const l=lsnById(m.l);if(!l||!OQ72D[l.id])return;const w=+d.w||0;const mine=oq75Mine();if(!w&&!mine.opp){toast('Ask your teacher to pair you (⚔️ Pair new arrivals).');return;}
+  const seed=w?((mine.seed||m.gd.t||1)+w*7919):(mine.seed||1);oqStart({lid:l.id,sid:l.stage,mode:'gd',who:w,R:oq75Set(l.id,seed)});const G=UI.oq;if(G){G.seed=seed;G.opp=w?'bot':mine.opp;render();}}});
+/* the teacher relays each learner's progress (answered, right) so rivals see each other's hits */
+setInterval(()=>{try{const m=LQ7T.m;if(!LQ7T.c||!m||m.ph!=='eval'||m.st!=='gd')return;const P=LQ7T.P||{},L={};Object.keys(P).forEach(u=>{const g=P[u]&&P[u].gp;if(g)L[u]=[+g.a||0,+g.c||0];});const j=JSON.stringify(L);if(j!==OQ75.relay){OQ75.relay=j;lq7Put({gdl:L});}}catch(e){}},1000);
+function oq75All(P){const out=[];Object.keys(P||{}).forEach(u=>{const p=P[u]||{};out.push({u,n:p.n||'?',r:p.gd||null,g:p.gp||null});(p.sh||[]).forEach((nm,j)=>out.push({u:u+'#'+(j+1),n:nm,r:(p.gds||{})[j+1]||null,g:(p.gps||{})[j+1]||null,sh:p.n}));});return out;}
+function oq75Stats(P){const all=oq75All(P);const done=all.filter(x=>x.r&&x.r.p);const c=[0,1,2].map(()=>({A:0,D:0,N:0}));done.forEach(x=>[0,1,2].forEach(i=>{c[i][oqLv(+((x.r.p||{})[i])||0)]++;}));
+ const avg=done.length?done.reduce((a,x)=>a+(x.r.c||0)/(x.r.n||15),0)/done.length*100:0;return {all,done,c,avg:Math.round(avg)};}
+function oq75Panel(m,l,P){const s=oq75Stats(P);const obj=l.obj||[];const gd=m.gd||{};const nm=u=>(m.gdn||{})[u]||((P[u]||{}).n)||'?';
+ let h='<div class="q7big"><b>'+s.done.length+'</b> / '+s.all.length+' finished'+(s.done.length?' · class average <b>'+s.avg+'%</b>':'')+'</div><div class="q72lob">'+obj.map((o,i)=>{const c=s.c[i],t=c.A+c.D+c.N;return '<div><p><b>LO'+(i+1)+'</b> '+esc(o)+'</p>'+lq72Bar(c)+'<small>✅ '+c.A+' · 🟡 '+c.D+' · 🔁 '+c.N+'</small></div>';}).join('')+'</div>'+lq72Leg;
+ const seen={};h+='<details class="q72who" open><summary>⚔️ Pairs and scores</summary>'+Object.keys(gd.p||{}).filter(u=>{if(seen[u])return false;seen[u]=1;if(gd.p[u]!=='bot')seen[gd.p[u]]=1;return true;}).map(u=>{const v=gd.p[u];const sc=x=>{const p=P[x]||{};return p.gd?'<b>'+p.gd.c+'/'+p.gd.n+'</b>':p.gp?(p.gp.a||0)+' answered':'not started';};
+   return '<div class="q72lr gd75p"><span>'+esc(nm(u))+' · '+sc(u)+'</span><i>⚔️</i><span>'+(v==='bot'?OQ75.BOT:esc(nm(v))+' · '+sc(v))+'</span></div>';}).join('')+
+  s.all.filter(x=>x.sh).map(x=>'<div class="q72lr gd75p"><span>'+esc(x.n)+' <small>(phone of '+esc(x.sh)+')</small> · '+(x.r?'<b>'+x.r.c+'/'+x.r.n+'</b>':x.g?(x.g.a||0)+' answered':'waiting')+'</span><i>⚔️</i><span>'+OQ75.BOT+'</span></div>').join('')+
+  (Object.keys(P).filter(u=>!(gd.p||{})[u]).length?'<div class="q72lr"><em>Not paired yet: '+Object.keys(P).filter(u=>!(gd.p||{})[u]).map(u=>esc(nm(u))).join(', ')+'</em></div>':'')+'</details>';return h;}
+{const f=lq7Ctl;lq7Ctl=function(m,l,deck,P){const r=f.apply(this,arguments);if(!m||!l||!OQ72D[l.id])return r;const GD=B7('lq75GD','⚔️ Graded 1v1 duel (15 items)','blue');
+ if(m.ph==='join')r.act=(r.act||'')+B7('lq75GDNow','⚔️ Graded duel only','dark');
+ else if(m.ph==='eval'&&(m.st==='xr'||m.st==='iar'))r.act=(r.act||'')+GD;
+ else if(m.ph==='eval'&&(m.st==='gd'||m.st==='gdr')){const notes='<div class="q7pan notes"><div class="q7pt">📝 TEACHING NOTES (only you see this)</div><div class="q7note">Graded 1v1 duel: '+OQ75.QT+' seconds per question, the same questions for both players in a pair (each pair gets its own set). The grade is the number right; HP, hero level, cards and the duel result do not change it. Odd numbers and shared-phone partners play '+OQ75.BOT+'. The projector shows no names or scores.</div></div>';
+  r.side=lq72Pan('⚔️ GRADED 1V1 DUEL · '+esc(l.id),oq75Panel(m,l,P))+notes;
+  r.act=m.st==='gd'?B7('lq75GDC','⏹ Close and show the class result','green')+B7('lq75Pair','⚔️ Pair new arrivals','dark')+B7('lq7GoP','▶ Next: Reflect','dark',' data-p="refl"'):B7('lq7GoP','▶ Next: Reflect and reward','green',' data-p="refl"')+B7('lq75GDO','↺ Reopen for late finishers','dark');}
+ else if(m.ph==='end'&&m.gd)r.side=lq72Pan('⚔️ GRADED 1V1 DUEL',oq75Panel(m,l,P))+(r.side||'');
+ return r;};}
+{const f=lq7Stage;lq7Stage=function(m,P,role){const h=f.apply(this,arguments);if(!m||m.ph!=='eval'||(m.st!=='gd'&&m.st!=='gdr')||m.pz)return h;const k='<div class="q7sb">',i=h.indexOf(k);if(i<0)return h;const l=lsnById(m.l);const s=oq75Stats(P);
+ const tm='<span class="q7tmr" id="'+(role==='ctl'?'q7tmc':'q7tm')+'"></span>';let b;
+ if(m.st==='gd')b='<div class="q7cine q72cine"><div class="q7emo">⚔️</div><h1>Graded 1v1 duel</h1><p>'+s.all.length+' learners · '+15+' questions · '+OQ75.QT+' seconds each. Your grade is the number you get right.</p><div class="q7cnt"><b>'+s.done.length+'</b> / '+s.all.length+' finished'+tm+'</div></div>';
+ else b='<div class="q7q"><span class="q7tag">⚔️ GRADED DUEL · our class, objective by objective</span></div><div class="q72lob big">'+(l.obj||[]).map((o,i)=>{const c=s.c[i],t=c.A+c.D+c.N;return '<div><p><b>LO'+(i+1)+'</b> '+esc(o)+'</p>'+lq72Bar(c)+'<em>'+(t?Math.round(c.A/t*100):0)+'% attained</em></div>';}).join('')+'</div>'+lq72Leg;
+ return h.slice(0,i)+k+b+'</div></div>';};}
+function oq75Phone(m){const l=lsnById(m.l);const me=LQ7L.my||{};const sh=me.sh||[];const res=w=>w?(me.gds||{})[w]:me.gd;const mine=oq75Mine();
+ const start=(w,lab)=>'<button class="gbtn green block" data-act="lq75Play" data-w="'+w+'">'+lab+'</button>';
+ const card=r=>r?'<div class="q7wait"><div class="e">🎓</div><h2>Your score: '+r.c+' / '+r.n+'</h2></div>'+lq72Res(r):'';
+ if(!res(0)){if(!mine.opp)return lq7Do('Wait. Your teacher will pair you for the duel.')+'<div class="q7wait"><div class="e">⚔️</div><h2>Not paired yet</h2><p>Tell your teacher you joined. They tap ⚔️ Pair new arrivals.</p></div>';
+  const opp=mine.opp==='bot'?OQ75.BOT:((m.gdn||{})[mine.opp]||'a classmate');
+  return lq7Do(m.st==='gd'?'Start your graded duel. Work on your own.':'The class result is on the screen. You can still finish your duel.')+'<div class="q7lq"><div class="q7lab">⚔️ Graded 1v1 duel<span id="q7tm"></span></div><h2>You vs '+esc(opp)+'</h2><p>15 questions on today’s objectives. Your grade is the number you get right.</p>'+start(0,'▶ Start my duel')+'</div>';}
+ const nx=sh.findIndex((nm,j)=>!res(j+1));if(nx>=0)return lq7Do('Pass the phone to <b>'+esc(sh[nx])+'</b>.')+card(res(0))+start(nx+1,'I am '+esc(sh[nx])+': start my graded duel');
+ return lq7Do(m.st==='gd'?'Wait for your classmates.':'Look at the class result on the screen.')+card(res(0));}
+{const f=vLq7;vLq7=function(){const h=f.apply(this,arguments);const m=LQ7L.m;if(!m||m.gone||m.pz||m.ph!=='eval'||(m.st!=='gd'&&m.st!=='gdr'))return h;const k='<div class="q7pb">',i=h.indexOf(k);if(i<0)return h;return h.slice(0,i)+k+oq75Phone(m)+'</div></div>';};XVIEW.lq=()=>vLq7();}
+/* ---------- records, analytics and the CSV ---------- */
+{const f=lq7Rows;lq7Rows=function(m,l,P){const rows=f.apply(this,arguments);rows.forEach(r=>{const a=String(r.u||'').split('#');const p=(P||{})[a[0]];if(!p)return;const res=a[1]?(p.gds||{})[a[1]]:p.gd;
+ r.gd=res&&res.p?{c:res.c,n:res.n,p:[0,1,2].map(i=>+res.p[i]||0),o:res.o==='bot'?OQ75.BOT:((m.gdn||{})[res.o]||'')}:null;});return rows;};}
+{const f=lq7Record;lq7Record=function(){const rec=f.apply(this,arguments);try{const m=LQ7T.m,l=lsnById(m.l),P=LQ7T.P;if(m.gd){const s=oq75Stats(P);rec.gd={lo:(l.obj||[]).map((t,i)=>({t,c:[s.c[i].A,s.c[i].D,s.c[i].N]})),n:s.done.length,exp:s.all.length,avg:s.avg};}}catch(e){}return rec;};}
+{const f=lq7CSV;lq7CSV=function(rec){if(!rec||!rec.gd)return f.apply(this,arguments);const o=window.fileSave;const of=fileSave;let got=null;
+ fileSave=(name,txt,type)=>{got=[name,txt,type];};try{f.apply(this,arguments);}finally{fileSave=of;}if(!got)return;const q=v=>'"'+csvSafe(v==null?'':v).replace(/"/g,'""')+'"';
+ const lines=got[1].split('\r\n');const per=r=>r&&r.gd?r.gd.p.map(p=>p+'%'):['','',''];
+ lines[0]+=','+['Graded duel score','Graded duel %','Duel LO1 %','Duel LO2 %','Duel LO3 %','Duel opponent'].map(q).join(',');
+ rec.rows.forEach((r,i)=>{if(lines[i+1]!=null)lines[i+1]+=','+[r.gd?r.gd.c+'/'+r.gd.n:'',r.gd?Math.round(r.gd.c/r.gd.n*100):'',...per(r),r.gd?r.gd.o:''].map(q).join(',');});
+ const extra=[[],['Graded 1v1 duel: learning objective','Attained','Developing','Not yet']].concat(rec.gd.lo.map((x,i)=>['LO'+(i+1)+': '+x.t,x.c[0],x.c[1],x.c[2]])).concat([['Class average %',rec.gd.avg]]);
+ fileSave(got[0],lines.concat(extra.map(r=>r.map(q).join(','))).join('\r\n'),got[2]);};}
+{const f=vLqA;vLqA=function(){const h=f.apply(this,arguments);const U=UI.lq7a||{},list=UI.lq7h||[];const rec=U.rec||(U.i!=null?list[U.i]:list[0]);if(!rec||!rec.gd)return h;
+ const p='<div class="panel plain"><div class="shead">⚔️ GRADED 1V1 DUEL (by objective) · '+rec.gd.n+' of '+rec.gd.exp+' finished · average '+rec.gd.avg+'%</div>'+rec.gd.lo.map((x,i)=>{const t=x.c[0]+x.c[1]+x.c[2];return '<div class="q7aq"><div><b>LO'+(i+1)+'</b> '+esc(x.t)+'</div><div class="q7ag"><span>✅ '+x.c[0]+'</span><span>🟡 '+x.c[1]+'</span><span>🔁 '+x.c[2]+'</span><b>'+(t?Math.round(x.c[0]/t*100):0)+'%</b></div></div>';}).join('')+'</div>';
+ const k='<div class="panel plain"><div class="shead">❓ QUESTION BY QUESTION';return h.indexOf(k)>=0?h.replace(k,p+k):h+p;};}
+if(window.__T)Object.assign(window.__T,{clUploadW:()=>clUpload(true),pubSumW:()=>pubSum(),mEnd2W:(w,d)=>mEnd2(w,d),OQ75,oq75Items,oq75Set,oq75Pick,oq75Stats,oq75Cfg,lq7CSVW:r=>lq7CSV(r),mStep14W:dt=>mStep14(dt),startShowdownW:m=>startShowdown(m),lq7GoW:p=>lq7Go(p)});
+
 /* ============ BOOT ============ */
 try{if(window.claude&&window.claude.hot&&window.claude.hot.snapshot)window.claude.hot.snapshot(()=>({S}));}catch(e){}
 if(window.claude&&window.claude.hot&&window.claude.hot.ready)window.claude.hot.ready(start);else start((window.claude&&window.claude.hot&&window.claude.hot.data)||{});
 })();
 </script>
 <!-- school server bridge (built from src/main.jsx by "npm run build") -->
-<script src="siklab-cloud.js?b=1007246"></script>
+<script src="siklab-cloud.js?b=1008751"></script>
 </body>
 </html>
