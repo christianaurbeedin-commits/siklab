@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>Project SIKLAB v2.8.0</title>
+<title>Project SIKLAB v2.9.0</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -3274,7 +3274,7 @@ body,button,input,select,textarea{font-family:var(--body)}
 .reel58ask{font-weight:800;color:#ffe27a;padding:10px}
 .lsntitle .reel58go{margin-top:12px}
 /* v64 · version badge (top right of the main screens and the login screen) */
-:root{--appver:"v2.8.0"}
+:root{--appver:"v2.9.0"}
 .hud::after{content:var(--appver);position:absolute;right:10px;bottom:-5px;z-index:3;pointer-events:none;font:800 9px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.4px;color:#ffc600;background:#2b1a03;border:1px solid rgba(255,198,0,.6);border-radius:7px;padding:2px 6px;box-shadow:0 2px 6px rgba(0,0,0,.45)}
 .title.login .lgtop::after{content:var(--appver);position:absolute;top:-10px;right:-6px;z-index:3;pointer-events:none;font:800 10px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.4px;color:#ffc600;background:rgba(43,26,3,.92);border:1px solid rgba(255,198,0,.6);border-radius:8px;padding:3px 7px}
 /* v64 · reset codes */
@@ -3824,6 +3824,127 @@ body,button,input,select,textarea{font-family:var(--body)}
 .oq75tm.low,#oq75tm.low{color:#ff8a65}
 .gd75r{text-align:center;font-weight:800}
 .gd75p{gap:8px}.gd75p span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.gd75p span:last-child{text-align:right}.gd75p i{font-style:normal}
+
+/* v76 · 2.9.0 3D stars, duel ring, Present, every screen size */
+/* ---------- 1. 3D stars ---------- */
+.st76{position:relative;width:min(380px,92%);height:clamp(120px,19vh,170px);margin:2px auto 4px}
+.oqend .st76{height:clamp(110px,17vh,150px)}
+/* ---------- 2. graded duel in 3D ---------- */
+.fo76{position:relative;width:100%;height:clamp(170px,30vh,300px);border-radius:16px;overflow:hidden;background:radial-gradient(70% 90% at 50% 100%,#3a2c86 0%,#151040 60%,#0b0a24 100%);border:1px solid #ffffff24;margin-bottom:4px}
+.fo76.end{height:clamp(170px,28vh,280px);background:radial-gradient(70% 90% at 50% 100%,#5a3c10 0%,#1d1540 60%,#0b0a24 100%)}
+.fo76 span{position:absolute;top:8px;max-width:42%;padding:3px 10px;border-radius:999px;font:900 13px/1.2 var(--display,inherit);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;z-index:1}
+.fo76a{left:8px;background:#ffc600;color:#2a1a00}.fo76b{right:8px;background:#ff5c7a;color:#fff}
+.oq.m76gd .oqar.d3{height:clamp(190px,30vh,320px);min-height:190px;background:radial-gradient(80% 90% at 50% 100%,#3a2c86 0%,#151040 70%)}
+.oq76why{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin:0;padding:8px 10px;border-radius:12px;background:#ffffff10;border:1px dashed #ffffff40;font-size:13px;color:#d9d4ff}
+.oq76why span{flex:1 1 200px}
+/* ---------- 3. Live Quest command center: fixed frame, only the middle scrolls ---------- */
+#view:has(>.q8T){overflow:hidden}
+.q8T{height:100%;min-height:0!important;overflow:hidden}
+.q8T>.q8hd,.q8T>.q8steps,.q8T>.q8ph{flex:none}
+.q8T>.q7grid{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;padding:0 2px 12px;scrollbar-width:thin}
+.q8T>.q8act{position:relative;flex:none;bottom:auto;margin:0 -10px}
+.q8tools{grid-template-columns:repeat(5,minmax(0,1fr))}
+.q8tool{min-width:0}
+.q8act .q8secs{flex-wrap:wrap}
+.q8act .q8sec{white-space:normal;overflow-wrap:anywhere}
+.q8T .q7side .gbtn{white-space:normal;max-width:100%}
+.q8T .q7side .q7alert{flex-wrap:wrap}
+.q76pvb{display:block;width:100%;min-height:40px;border-radius:12px;border:2px dashed #46a6ff;background:rgba(70,166,255,.1);color:#cfe6ff;font:800 13px/1.2 var(--body,inherit);cursor:pointer;padding:6px 10px}
+.q76nopv .q8prev,.q76nopv .q8lab{display:none}
+@media (min-width:900px){.q8tools{grid-template-columns:repeat(5,auto)}}
+/* short screens (phones turned sideways, small laptops): compact header and a one-row action bar */
+body.s76 .q8T{gap:5px;padding-top:5px}
+body.s76 .q8hd{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:5px 10px}
+body.s76 .q8top{grid-column:1/-1;gap:8px}
+body.s76 .q8ttl .q7k{display:none}
+body.s76 .q8name{font-size:15px;-webkit-line-clamp:1}
+body.s76 .q8code{flex-direction:row;gap:6px;padding:3px 9px}
+body.s76 .q8code b{font-size:15px}
+body.s76 .q8end{height:32px;width:40px}
+body.s76 .q8end span{display:none}
+body.s76 .q8tools{grid-column:1;grid-row:2;grid-template-columns:repeat(5,auto);justify-content:start;gap:4px}
+body.s76 .q8tool{flex-direction:row;min-height:32px;padding:0 9px;gap:5px;font-size:12px}
+body.s76 .q8tool i{font-size:14px}
+body.s76 .q8stats{grid-column:2;grid-row:2;justify-content:flex-end;font-size:12px;gap:2px 8px}
+body.s76 .q8st{height:30px}
+body.s76 .q8ph{font-size:12px;gap:2px 10px}
+body.s76 .q8T>.q8act{flex-direction:row;align-items:center;gap:6px;padding:6px 10px calc(6px + env(safe-area-inset-bottom,0px))}
+body.s76 .q8act .q8secs{flex:0 1 auto;flex-wrap:nowrap;overflow-x:auto}
+body.s76 .q8act .q8sec{flex:0 0 auto;min-height:36px;padding:3px 10px;white-space:nowrap}
+body.s76 .q8act .q8prim{width:auto;flex:1 1 auto;min-width:0;min-height:40px;font-size:15px}
+@media (max-height:600px) and (min-width:700px){body.s76 .q8T>.q7grid{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}}
+@media (max-width:420px){.q8tool span{font-size:10.5px}.q8tool{padding:5px 1px}}
+/* ---------- 4. Present ---------- */
+.p76list{display:flex;flex-direction:column;gap:8px;margin:8px 0 10px}
+.p76o{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:10px 12px;border-radius:14px;border:2px solid #3b3399;background:#1b1650;color:#fff;cursor:pointer;font:inherit}
+.p76o:hover,.p76o:focus-visible{border-color:#ffc600;background:#2a2068;outline:none}
+.p76o i{flex:none;width:40px;height:40px;display:flex;align-items:center;justify-content:center;border-radius:12px;background:#120e33;font-style:normal;font-size:22px}
+.p76o span{display:flex;flex-direction:column;gap:2px;min-width:0}
+.p76o b{font:800 15px/1.2 var(--body,inherit)}
+.p76o small{font-size:12.5px;line-height:1.3;color:#c9c3f0}
+.p76n{margin:0;padding:8px 10px;border-radius:12px;background:#ffffff0d;font-size:13px;color:#d9d4ff}
+.p76now{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:8px 10px;border-radius:12px;background:#3a2c08;border:2px solid #ffc600;font-size:14px}
+.p76how{margin:0 0 6px}
+.p76fs{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:50;display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 22px;border-radius:16px;border:3px solid #ffc600;background:#1b1650;color:#fff;font:900 20px/1.2 var(--display,inherit);cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+.p76fs small{font:700 12px var(--body,inherit);color:#c9c3f0}
+
+/* ---------- 5. every screen size ---------- */
+/* tablets held upright: a wider column */
+body.t76 #app{max-width:760px}
+/* laptops, desktops and tablets turned sideways */
+body.w76 #app{max-width:900px}
+body.w76 #app:has(.ttabs){max-width:1180px}
+body.w76 #app[data-v=map],body.w76 #app[data-v=lq],body.w76 #app[data-v=oq],body.w76 #app[data-v=lqT],body.w76 #app[data-v=lqA],body.w76 #app[data-v=rv75],body.w76 #app[data-v=lqP]{max-width:none}
+body.w76 #view>.pad{padding-left:20px;padding-right:20px}
+/* home: the island on the left, the buttons on the right */
+body.w76 #app:has(.lobby){width:100%!important;max-width:none!important}
+body.w76 .lobby{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(360px,440px);grid-template-rows:auto minmax(0,1fr);height:100%;column-gap:16px}
+body.w76 .lobby>.hud{grid-column:1/-1}
+body.w76 .lobby>.lstage{grid-column:1;grid-row:2;height:auto!important;min-height:0;border-radius:0 18px 0 0}
+body.w76 .lobby>.ldock{grid-column:2;grid-row:2;overflow-y:auto;align-content:start;justify-content:flex-start;padding:12px 16px 16px 0;gap:10px;background:none}
+/* the learner's Live Quest screen */
+body.w76 .q7P{--fs:18px}body.w76 .q7P.fs0{--fs:16px}body.w76 .q7P.fs2{--fs:21px}
+body.w76 .q7ph{padding:10px max(16px,calc(50% - 540px))}
+body.w76 .q7pb{width:100%;max-width:1080px;margin:0 auto;padding:18px 20px 32px;box-sizing:border-box;gap:14px}
+body.w76 .q7lo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+body.w76 .q7lo .q7o{min-height:64px}
+body.w76 .q8lw{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+body.w76 .q7lq{padding:18px 20px}
+body.w76 .q7lq textarea{min-height:120px}
+body.w76 .q7wait{max-width:760px;margin:20px auto 0;width:100%}
+body.w76 .q7phs{max-width:900px;margin:0 auto;width:100%}
+body.t76 .q7lo,body.land .q7lo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+body.land #app[data-v=lq],body.land #app[data-v=oq]{max-width:none}
+body.land .q7pb{max-width:980px;margin:0 auto;width:100%;box-sizing:border-box}
+body.land .q8lw{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}
+/* the Objective Quest and the graded duel: the arena on the left, the question on the right */
+body.w76 .oq,body.land .oq:has(>.oqar){display:grid;grid-template-columns:minmax(0,1.1fr) minmax(360px,1fr);grid-template-rows:auto auto minmax(0,1fr);column-gap:18px;row-gap:10px;height:100%;min-height:0;max-width:1320px;align-content:stretch}
+body.w76 .oq>.oqtop,body.w76 .oq>.oqgates,body.land .oq>.oqtop,body.land .oq>.oqgates{grid-column:1/-1}
+body.w76 .oq>.oqar,body.land .oq>.oqar{grid-column:1;grid-row:3;height:auto!important;min-height:0!important;align-self:stretch}
+body.w76 .oq>.oqbody,body.land .oq>.oqbody{grid-column:2;grid-row:3;min-height:0;overflow-y:auto;padding-right:4px}
+body.w76 .oq:not(:has(>.oqar))>.oqbody{grid-column:1/-1;width:100%;max-width:900px;justify-self:center}
+body.w76 .oq:not(:has(>.oqar))>.oqhearts{grid-column:1/-1}
+body.w76 .oq .oqbody{font-size:17px}
+body.w76 .oq.p76intro .oqbody,body.w76 .oq.p76end .oqbody{max-width:980px}
+body.w76 .oq .fo76{height:clamp(220px,36vh,380px)}
+body.land .oq{padding-top:6px}
+body.land .oq:has(>.oqar){grid-template-columns:minmax(0,1fr) minmax(300px,1fr);row-gap:6px}
+body.land .oq .fo76{height:clamp(150px,44vh,240px)}
+/* results after a game */
+body.w76 .st76{height:180px;width:min(440px,92%)}
+/* pages that scroll (hero, quests, cards, events, my learning…): use the width */
+body.w76 .lr47list,body.w76 .clsgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+body.w76 .cgrid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+body.w76 .lr47tabs{grid-template-columns:repeat(4,minmax(0,1fr))}
+/* the duel intro and ending: the 3D ring beside the text on wide and sideways screens */
+body.w76 .oqintro:has(>.fo76),body.w76 .oqend:has(>.fo76),body.land .oqintro:has(>.fo76),body.land .oqend:has(>.fo76){display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:8px 18px;align-items:start;text-align:left}
+body.w76 .oqintro>.fo76,body.w76 .oqend>.fo76,body.land .oqintro>.fo76,body.land .oqend>.fo76{grid-column:1;grid-row:1/span 12;position:sticky;top:0;height:clamp(220px,62vh,520px)}
+body.land .oqintro>.fo76,body.land .oqend>.fo76{height:calc(100dvh - 90px)}
+body.w76 .oq.p76intro .oqbody:has(.fo76),body.w76 .oq.p76end .oqbody:has(.fo76){max-width:1240px}
+body.land .oq.m76gd:not(:has(>.oqar)){display:flex}
+/* portrait-made mini games keep a size that fits the screen height on a laptop */
+body.w76 #app[data-v=mini],body.w76 #app[data-v=match],body.w76 #app[data-v=lever],body.w76 #app[data-v=dial],body.w76 #app[data-v=boss],body.w76 #app[data-v=raid],body.w76 #app[data-v=survey]{max-width:min(900px,max(460px,calc(100vh * .66)))}
+body.w76 #app[data-v=rush]{max-width:min(900px,calc(100vh * 1.1))}
 
 </style>
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#140f36"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="SIKLAB"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png"><meta name="description" content="Project SIKLAB: a G11 General Science adventure game for Manuel Luis Quezon Senior High School, SDO Manila.">
@@ -39892,7 +40013,7 @@ Object.assign(ART,{
 /* ===================== v10 · TITLE HEADING ===================== */
 function vTitle19(){let h=vTitle9();
  if(!S.hero&&UI.creating)return h.replace('<div class="ptitle outline" style="font-size:24px">CREATE YOUR HEAD SCIENTIST</div>',schoolHead('sm')+'<div class="ptitle outline" style="font-size:24px">CREATE YOUR HEAD SCIENTIST</div>');
- return h.replace(schoolStrip('tstrip'),'').replace('<div class="logowrap">',schoolHead()+'<div class="logowrap">').replace('Prototype v9','v2.8.0');}
+ return h.replace(schoolStrip('tstrip'),'').replace('<div class="logowrap">',schoolHead()+'<div class="logowrap">').replace('Prototype v9','v2.9.0');}
 function vHome10(){let h=vHome9().replace(schoolStrip('lob'),'');const t=S.hb.tr;
  return h.replace('<div class="ltiles">','<div class="ltiles three">').replace('<button class="ltile base"','<button class="ltile sd" data-act="go" data-v="hb"><span class="li sdi">⚔️</span><span><b>CLAN BATTLE</b><small>Hero battle · '+t+' 🏆</small></span></button><button class="ltile base"');}
 /* ===================== v10 · SCIENCE CAPSULES ===================== */
@@ -47355,8 +47476,8 @@ function vLogin(){let h=vLogin44L();const L=UI.lg||{};
  if(L.step==='pick'&&fbOn()){const i=h.indexOf('data-act="lgNew"');if(i>0){const j=h.indexOf('</button>',i)+9;h=h.slice(0,j)+'<button class="gbtn blue block lgcloud" data-act="clLg">☁️ I have an account</button>'+clGetApp()+h.slice(j);}}
  if(L.step==='cloud')h=loginShell('<form class="lgcard" id="clform" novalidate><div class="lgh">LOG IN</div><div class="lgsub">Use the nickname and password you made when you signed up. Your save comes from the school server.</div><input id="clnick" maxlength="14" placeholder="Nickname" autocomplete="username" aria-label="Nickname" value="'+esc(L.nick||'')+'" autocapitalize="off" spellcheck="false">'+clInp('clpw','Password','current-password')+
   '<div class="lgerr" role="alert">'+(L.err||'')+'</div><button class="gbtn green block" type="submit"'+(L.busy?' disabled':'')+'>'+(L.busy?'☁️ Getting your save…':'Log in ▶')+'</button><button class="lglink" type="button" data-act="lgBack">‹ Back</button></form>');
- if(fbOn())h=h.replace('🔐 Saves are encrypted on this device · Project SIKLAB v44','🔐 Encrypted saves · ☁️ synced to the school server · Project SIKLAB v2.8.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));
- return h.replace(/Project SIKLAB v44/g,'Project SIKLAB v2.8.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));}
+ if(fbOn())h=h.replace('🔐 Saves are encrypted on this device · Project SIKLAB v44','🔐 Encrypted saves · ☁️ synced to the school server · Project SIKLAB v2.9.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));
+ return h.replace(/Project SIKLAB v44/g,'Project SIKLAB v2.9.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));}
 function clGetApp(){if(!window.FB||FB.native)return '';const ua=navigator.userAgent;const ios=/iPad|iPhone|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);const sa=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
  if(/Android/i.test(ua)&&FB.cfg&&FB.cfg.apk)return '<a class="lglink lgapp" href="'+esc(FB.cfg.apk)+'" rel="noopener">📱 Get the Android app</a>';
  if(ios&&!sa)return '<div class="lgsub small lgapp">📱 iPhone: tap Share › <b>Add to Home Screen</b> to open SIKLAB like an app.</div>';return '';}
@@ -51361,7 +51482,7 @@ RL.reels.E10=mkReel2({id:'E10',isle:ISLE,title:'Is your family ready for a disas
 
 /* ============ v64 · SIKLAB 2.0.0: version badge · teacher reset codes · delete Monitoring entries ============ */
 /* version: MAJOR.MINOR.PATCH (MAJOR = big change for a new school year, MINOR = new features, PATCH = fixes only) */
-const APP_VER='2.8.0';window.SIKLAB_VER=APP_VER;
+const APP_VER='2.9.0';window.SIKLAB_VER=APP_VER;
 try{document.documentElement.style.setProperty('--appver','"v'+APP_VER+'"');}catch(e){}
 
 /* ---------- 1. learner: keep a copy of the save key on the server so a teacher can make a reset code ---------- */
@@ -54055,12 +54176,225 @@ function oq75Phone(m){const l=lsnById(m.l);const me=LQ7L.my||{};const sh=me.sh||
  const k='<div class="panel plain"><div class="shead">❓ QUESTION BY QUESTION';return h.indexOf(k)>=0?h.replace(k,p+k):h+p;};}
 if(window.__T)Object.assign(window.__T,{clUploadW:()=>clUpload(true),pubSumW:()=>pubSum(),mEnd2W:(w,d)=>mEnd2(w,d),OQ75,oq75Items,oq75Set,oq75Pick,oq75Stats,oq75Cfg,lq7CSVW:r=>lq7CSV(r),mStep14W:dt=>mStep14(dt),startShowdownW:m=>startShowdown(m),lq7GoW:p=>lq7Go(p)});
 
+/* ============ v76 · SIKLAB 2.9.0: 3D stars, a 3D duel ring, Present, and every screen size ============
+   1. After every island game, Objective Quest, island assessment and graded duel, the stars are real 3D stars:
+      they drop in one by one, spin, flash and throw sparks (grey ones for stars not earned). 2D fallback stays.
+   2. The graded 1v1 duel is 3D from start to end: a face-off on a duel ring, the ring during the questions, and a
+      victory or defeat scene with a trophy at the end. If the quest has to use the 2D look, it says why.
+   3. The Live Quest command center has a fixed frame: header on top, the action bar at the bottom, and only the
+      middle part scrolls, so no button is ever drawn over another one. Short screens get a compact header.
+   4. ▶ Present asks first WHERE to present (like Google Slides): a second screen or projector on this computer,
+      the TV connected to this phone, this screen, or another device with the code. This device stays the control
+      screen with the reports. The preview can be hidden to give the reports more room.
+   5. Laptops, tablets and phones turned sideways get their own layouts (no more phone column on a laptop). */
+const R76={k:{}};
+/* ---------- 5. screen size flags: w76 = laptop/tablet landscape, t76 = tablet portrait, s76 = short screen ---------- */
+function rsp76(){const W=innerWidth,H=innerHeight,b=document.body.classList;const w=W>=900&&H>=540;b.toggle('w76',w);b.toggle('t76',!w&&W>=640&&H>=640);b.toggle('s76',H<600);}
+rsp76();addEventListener('resize',rsp76);addEventListener('orientationchange',()=>setTimeout(rsp76,250));
+{const f=render;render=function(){const r=f.apply(this,arguments);try{rsp76();const a=$('app');if(a&&a.dataset.v!==V.name)a.dataset.v=V.name;}catch(e){}return r;};}
+/* redraw the screens whose layout is computed in JavaScript when the window size class changes */
+{let cls=null;addEventListener('resize',()=>{clearTimeout(R76.rt);R76.rt=setTimeout(()=>{const b=document.body.classList;const c=['w76','t76','s76','land'].filter(x=>b.contains(x)).join();if(c===cls)return;cls=c;
+ if(V.name==='lqT'&&!isTyping())lq7Render(true);else if(['lq','oq','results','home','hb','arena'].includes(V.name)&&!isTyping())render();},220);});}
+
+/* ---------- 1–2. the shared 3D canvas now also draws outside the quest (results, Live Quest) ---------- */
+function oq76Clip(h){if(h._c76===undefined){let e=h.parentElement,c=null;for(let i=0;e&&i<12;i++,e=e.parentElement){const o=getComputedStyle(e).overflowY;if(o==='auto'||o==='scroll'||o==='hidden'){c=e;break;}}h._c76=c;}return h._c76;}
+oq3Sync=function(){const any=document.querySelector('.oq3h');const want=any&&oq3Ok()&&(V.name!=='oq'||UI.oq);
+ if(!want){oq3Stop();if(OQ3.R&&!OQ3.kill)OQ3.kill=setTimeout(()=>{OQ3.kill=0;if(!OQ3.on)oq3Free();},20000);return;}
+ clearTimeout(OQ3.kill);OQ3.kill=0;try{if(!OQ3.R)oq3Build();}catch(e){console.error(e);OQ3.dead=true;oq3Free();render();return;}
+ if(OQ3.cv.parentNode!==document.body)document.body.appendChild(OQ3.cv);OQ3.cv.style.display='block';
+ if(!OQ3.on){OQ3.on=true;OQ3.last=performance.now();OQ3.slow=[];OQ3.raf=requestAnimationFrame(oq3Frame);}};
+const MK76={};
+oq3Frame=function(ts){if(!OQ3.on)return;const hs=document.querySelectorAll('.oq3h');if(!hs.length||!oq3Ok()){oq3Stop();return;}OQ3.raf=requestAnimationFrame(oq3Frame);
+ let dt=(ts-OQ3.last)/1000;OQ3.last=ts;if(!(dt>0))dt=.016;
+ if(document.visibilityState==='visible'){OQ3.slow.push(dt);if(OQ3.slow.length>90)OQ3.slow.shift();if(OQ3.slow.length>=90&&OQ3.slow.filter(x=>x>.05).length>63){OQ3.off=true;OQ3.why='slow';oq3Free();toast('Switched to 2D so the game runs smoothly.');render();return;}}
+ dt=Math.min(dt,.05);OQ3.t+=dt;
+ try{const R=OQ3.R,W=innerWidth,H=innerHeight,sz=R.getSize(new THREE.Vector2());if(sz.x!==W||sz.y!==H)R.setSize(W,H);
+  R.setScissorTest(false);R.clear();R.setScissorTest(true);
+  hs.forEach(h=>{const r=h.getBoundingClientRect();if(r.width<4||r.height<4||r.bottom<0||r.top>H)return;const k=h.dataset.s;
+   if(!OQ3.sc[k]&&MK76[k])OQ3.sc[k]=MK76[k]();const s=OQ3.sc[k];if(!s)return;
+   if(k==='arena'){if(!UI.oq)return;oq3ArenaFrame(s,dt);}else if(k==='sky')oq3SkyFrame(s,dt,r,h);else if(k==='bridge')oq3BridgeFrame(s,dt);else if(s.frame)s.frame(s,dt,h,r);
+   /* only the part of the box that is not scrolled away is drawn */
+   let x0=r.left,y0=r.top,x1=r.right,y1=r.bottom;const c=oq76Clip(h);if(c){const q=c.getBoundingClientRect();x0=Math.max(x0,q.left);y0=Math.max(y0,q.top);x1=Math.min(x1,q.right);y1=Math.min(y1,q.bottom);}
+   if(x1-x0<2||y1-y0<2)return;
+   s.cam.aspect=r.width/r.height;s.cam.updateProjectionMatrix();R.setViewport(r.left,H-r.bottom,r.width,r.height);R.setScissor(x0,H-y1,x1-x0,y1-y0);R.clear();R.render(s.sc,s.cam);});}
+ catch(e){console.error(e);OQ3.dead=true;oq3Free();render();}};
+/* the Graphics setting and the 2D button: say why the 3D look is off */
+function oq76Why(){try{if(typeof THREE==='undefined'||!logo3gl())return ['gl','This device or browser has no 3D graphics (WebGL), so the 2D look is used.'];
+ if(OQ3.dead)return ['dead','The 3D picture stopped (the graphics chip reset).'];
+ if(S.settings&&S.settings.gfx==='2d')return ['set','Settings → Graphics → 3D engine is set to 2D.'];
+ if(OQ3.off)return ['slow','The 3D picture was too slow on this device, so it switched to 2D.'];
+ if(S.settings&&S.settings.oq3==='off')return ['btn','You chose the 2D look with the 2D button.'];}catch(e){}return null;}
+A.oq76On=()=>{S.settings=S.settings||{};S.settings.oq3='on';OQ3.off=false;OQ3.dead=false;OQ3.slow=[];save();sfx('tap');render();};
+function oq76WhyHTML(){const w=oq76Why();if(!w)return '';return '<p class="oq76why">🧊 <span>'+w[1]+'</span>'+(['dead','slow','btn'].includes(w[0])?'<button class="gbtn sm blue" data-act="oq76On">Try 3D</button>':'')+'</p>';}
+
+/* ---------- 1. 3D stars ---------- */
+function st76Geo(){const sh=new THREE.Shape();for(let i=0;i<10;i++){const a=Math.PI/2+i*Math.PI/5,r=i%2?.44:1;const x=Math.cos(a)*r,y=Math.sin(a)*r;if(i)sh.lineTo(x,y);else sh.moveTo(x,y);}sh.closePath();
+ const g=new THREE.ExtrudeGeometry(sh,{depth:.26,bevelEnabled:true,bevelThickness:.12,bevelSize:.09,bevelSegments:2,curveSegments:1});g.center();return g;}
+MK76.stars=()=>{const s={sc:new THREE.Scene(),cam:new THREE.PerspectiveCamera(28,2.6,.1,60),fx:[],key:null,st:[],frame:st76Frame};oq3Lights(s.sc);
+ const pl=new THREE.PointLight(0xfff3c0,40,14);pl.position.set(-5,1.5,3.5);s.sc.add(pl);s.pl=pl;s.cam.position.set(0,.15,10.5);s.cam.lookAt(0,.15,0);
+ const geo=st76Geo();
+ for(let i=0;i<3;i++){const g=new THREE.Group();const m=new THREE.Mesh(geo,oq3M(0xffc600,{metalness:.55,roughness:.32,flatShading:true,emissive:0xb06a00,emissiveIntensity:.55}));g.add(m);
+  const gl=oq3Glow(0xffd23f,3.4);gl.position.z=-.4;g.add(gl);g.userData={m,gl};s.sc.add(g);s.st.push(g);}
+ /* a crown of light behind the middle star (3 stars only) */
+ const rays=new THREE.Group();const rm=new THREE.MeshBasicMaterial({color:0xffe27a,transparent:true,opacity:0,depthWrite:false,blending:THREE.AdditiveBlending,side:THREE.DoubleSide});
+ for(let i=0;i<12;i++){const t=new THREE.Mesh(new THREE.ConeGeometry(.35,4.2,3,1,true),rm);t.position.y=2.1;const p=new THREE.Group();p.add(t);p.rotation.z=i*Math.PI/6;rays.add(p);}
+ rays.position.set(0,.4,-1.2);s.sc.add(rays);s.rays=rays;s.rm=rm;return s;};
+function st76Set(s,n,key){s.key=key;s.n=n;s.fx.forEach(p=>{s.sc.remove(p);});s.fx=[];s.conf=0;
+ s.st.forEach((g,i)=>{const on=i<n,m=g.userData.m;m.material.color.set(on?0xffc600:0x4b4878);m.material.metalness=on?.7:.2;m.material.roughness=on?.3:.7;m.material.emissive.set(on?0xb06a00:0x000000);
+  m.material.transparent=!on;m.material.opacity=on?1:.75;g.userData.gl.visible=on;g.userData.on=on;g.userData.land=0;g.userData.bx=(i-1)*2.45;g.userData.by=i===1?.35:-.05;g.userData.bs=i===1?1.18:.94;g.visible=false;});}
+function st76Frame(s,dt,h){const n=Math.max(0,Math.min(3,+h.dataset.n||0)),key=h.dataset.k||'x';const t=OQ3.t;if(R76.k[key]===undefined)R76.k[key]=t;if(s.key!==key)st76Set(s,n,key);
+ const e=t-R76.k[key],rm=oq3RM();let landed=0;
+ s.st.forEach((g,i)=>{const u=g.userData,d=.6+i*.45,a=e-d;if(a<0){g.visible=false;return;}g.visible=true;
+  const k=rm?1:Math.min(1,a/.45),ease=1-Math.pow(1-k,3);
+  g.position.set(u.bx,u.by+(1-ease)*4.6+(k>=1&&!rm?Math.sin(t*2+i)*.07:0),0);
+  const pop=k<1?.35+.65*ease:1+Math.max(0,.3-(a-.45))*1.4;g.scale.setScalar(u.bs*pop);
+  g.rotation.y=rm?0:(1-ease)*Math.PI*4+(k>=1?Math.sin(t*1.3+i*1.7)*(u.on?.38:.15):0);g.rotation.z=(k>=1&&!rm)?Math.sin(t*.9+i)*.05:0;
+  if(k>=1){landed++;if(!u.land){u.land=1;if(u.on){oq3Burst(s,new THREE.Vector3(u.bx,u.by,.3),0xffe27a,18,1.6);oq3Burst(s,new THREE.Vector3(u.bx,u.by,.3),0xffffff,8,1.1);s.sw=t;}
+    else oq3Burst(s,new THREE.Vector3(u.bx,u.by-.6,.3),0x8a86c0,8,.7);}}
+  if(u.on)u.gl.material.opacity=(.45+Math.sin(t*3+i)*.2)*(k>=1?1:.5)+Math.max(0,.6-(a-.45))*1.2;});
+ /* a light sweep across the stars after each landing */
+ if(s.sw!==undefined){const q=Math.min(1,(t-s.sw)/.9);s.pl.position.x=-5+q*10;s.pl.intensity=40+Math.sin(q*Math.PI)*60;}
+ const all=landed>=3&&n===3;s.rm.opacity+=((all?.22:0)-s.rm.opacity)*Math.min(1,dt*3);s.rays.rotation.z+=dt*.25;
+ if(all&&!rm&&(s.conf=(s.conf||0)+dt)<3&&Math.random()<dt*18){const c=[0xffc600,0x46d7ff,0xff5c7a,0x7ef0ae][Math.floor(Math.random()*4)];oq3Burst(s,new THREE.Vector3((Math.random()-.5)*7,2.6,0),c,1,.6);}
+ oq3Parts(s,dt);}
+function st76(n,key,lab){n=Math.max(0,Math.min(3,n|0));if(!oq3Ok())return star3d(n);
+ return '<div class="st76" role="img" aria-label="'+esc(lab||(n+' of 3 stars'))+'"><div class="oq3h" data-s="stars" data-n="'+n+'" data-k="'+esc(key)+'"></div></div>';}
+/* island game results */
+{const f=vResults;vResults=function(){let h=f.apply(this,arguments);try{if(RES&&RES.win&&RES.game!=='arena'&&RES.stars!=null&&oq3Ok()){if(!RES._k76)RES._k76='r'+Date.now();
+ h=h.replace(/<div class="stars3d"[\s\S]*?<\/defs><\/svg><\/div>/,st76(RES.stars,RES._k76));}}catch(e){}return h;};}
+/* Objective Quest and island assessment */
+{const f=vOQ;vOQ=function(){let h=f.apply(this,arguments);const G=UI.oq;if(!G)return h;
+ h=h.replace('<div class="oq" ','<div class="oq m76'+G.mode+(G.ph?' p76'+G.ph:'')+'" ');
+ if(G.ph==='end'&&G.mode!=='gd'&&oq3Ok())h=h.replace(/<div class="oqstars">[\s\S]*?<\/span><\/div>/,st76(G.stars||0,'oq'+G.t0));
+ if((G.ph==='intro'||G.ph==='end')&&!oq3Ok())h=h.replace('<div class="oqbody">','<div class="oqbody">'+oq76WhyHTML());
+ return h;};XVIEW.oq=()=>vOQ();}
+
+/* ---------- 2. the graded duel: a duel ring, a face-off, and a 3D ending ---------- */
+function ring76(){const g=new THREE.Group();const navy=oq3M(0x1c2350),mat=oq3M(0x2b3378),gold=oq3M(0xffc600,{emissive:0xffb000,emissiveIntensity:.8,metalness:.4}),brown=oq3M(0x8a5005);
+ g.add(oq3Mesh(new THREE.CylinderGeometry(3.4,3.1,.5,8),navy,0,-.25,0));g.add(oq3Mesh(new THREE.CylinderGeometry(3.42,3.42,.08,8),mat,0,0,0));
+ const ed=oq3Mesh(new THREE.TorusGeometry(3.36,.06,4,8),gold,0,.05,0);ed.rotation.x=Math.PI/2;ed.rotation.z=Math.PI/8;g.add(ed);
+ const em=oq3Mesh(new THREE.RingGeometry(.85,1.02,32),gold,0,.05,0);em.rotation.x=-Math.PI/2;g.add(em);const ec=oq3Mesh(new THREE.CircleGeometry(.85,32),brown,0,.045,0);ec.rotation.x=-Math.PI/2;g.add(ec);
+ const un=oq3Mesh(new THREE.CylinderGeometry(3.0,1.9,1.1,8),oq3M(0x141a3c),0,-1.05,0);g.add(un);
+ const posts=[[-2.55,-1.7],[2.55,-1.7],[-3.05,.9],[3.05,.9]];posts.forEach(([x,z],i)=>{const hh=i<2?1.25:.55;g.add(oq3Mesh(new THREE.CylinderGeometry(.07,.07,hh,6),gold,x,hh/2,z));const tp=oq3Mesh(new THREE.SphereGeometry(.11,8,6),oq3M(0xfff3b0,{emissive:0xffd23f,emissiveIntensity:2}),x,hh,z);g.add(tp);const gl=oq3Glow(0xffd23f,.6);gl.position.set(x,hh,z);g.add(gl);});
+ const rope=(a,b,y)=>{const A=new THREE.Vector3(a[0],y,a[1]),B=new THREE.Vector3(b[0],y,b[1]);const L=A.distanceTo(B);const c=oq3Mesh(new THREE.CylinderGeometry(.025,.025,L,5),oq3M(0xff5c7a),0,0,0);c.position.copy(A).add(B).multiplyScalar(.5);c.lookAt(B);c.rotateX(Math.PI/2);g.add(c);};
+ [.75,1.1].forEach(y=>rope(posts[0],posts[1],y));rope(posts[0],posts[2],.45);rope(posts[1],posts[3],.45);
+ /* two spotlight beams */
+ const bm=new THREE.MeshBasicMaterial({color:0xfff3c0,transparent:true,opacity:.07,depthWrite:false,blending:THREE.AdditiveBlending,side:THREE.DoubleSide});
+ [-1.6,1.6].forEach(x=>{const c=oq3Mesh(new THREE.ConeGeometry(.9,4.2,16,1,true),bm,x,2.1,0);g.add(c);});
+ return g;}
+{const f=oq3Island;oq3Island=function(){const G=UI.oq;if(G&&G.mode==='gd')return ring76();return f.apply(this,arguments);};}
+function vs76Tex(){if(R76.vs)return R76.vs;const c=document.createElement('canvas');c.width=256;c.height=160;const g=c.getContext('2d');g.font='900 118px Lexend, "Arial Black", sans-serif';g.textAlign='center';g.textBaseline='middle';
+ g.lineWidth=14;g.strokeStyle='#8a5005';g.strokeText('VS',128,84);const gr=g.createLinearGradient(0,30,0,140);gr.addColorStop(0,'#fff3b0');gr.addColorStop(.5,'#ffc600');gr.addColorStop(1,'#ff9a1f');g.fillStyle=gr;g.fillText('VS',128,84);
+ R76.vs=new THREE.CanvasTexture(c);R76.vs.colorSpace=THREE.SRGBColorSpace;return R76.vs;}
+function trophy76(){const g=new THREE.Group();const gm=oq3M(0xffc600,{metalness:.75,roughness:.28,flatShading:false,emissive:0x8a5005,emissiveIntensity:.35});
+ const pts=[[0,0],[.32,0],[.32,.08],[.1,.14],[.08,.4],[.18,.48],[.36,.62],[.42,.95],[.38,.98],[0,.7]].map(p=>new THREE.Vector2(p[0],p[1]));g.add(new THREE.Mesh(new THREE.LatheGeometry(pts,18),gm));
+ [-1,1].forEach(sd=>{const hd=oq3Mesh(new THREE.TorusGeometry(.14,.035,6,12,Math.PI),gm,sd*.4,.75,0);hd.rotation.z=sd>0?-Math.PI/2:Math.PI/2;g.add(hd);});
+ const gl=oq3Glow(0xffd23f,1.6);gl.position.y=.6;g.add(gl);g.scale.setScalar(.9);return g;}
+function duel76Scene(kind){const s={sc:new THREE.Scene(),cam:new THREE.PerspectiveCamera(32,2,.1,60),fx:[],kind,G:null,frame:duel76Frame};oq3Lights(s.sc);return s;}
+MK76.face=()=>duel76Scene('face');MK76.gdend=()=>duel76Scene('end');
+function duel76Set(s,G){if(s.G===G)return;s.G=G;if(s.root)s.sc.remove(s.root);const g=new THREE.Group();s.root=g;
+ g.add(ring76());s.hero=oq3Hero();s.hero.g.position.set(-1.5,.04,0);s.hero.g.rotation.y=1.05;g.add(s.hero.g);
+ s.foe=oq3Foe('phys');s.foe.g.position.set(1.5,.04,0);s.foe.g.rotation.y=-1.05;g.add(s.foe.g);
+ if(s.kind==='face'){const vs=new THREE.Sprite(new THREE.SpriteMaterial({map:vs76Tex(),transparent:true,depthWrite:false}));vs.position.set(0,1.55,.6);vs.scale.set(1.5,.95,1);g.add(vs);s.vs=vs;}
+ else{s.tro=trophy76();g.add(s.tro);s.tro.visible=false;}
+ s.sc.add(g);s.t0=OQ3.t;}
+function duel76Frame(s,dt,h){const G=UI.oq;if(!G)return;duel76Set(s,G);const t=OQ3.t,e=t-s.t0,rm=oq3RM(),H=s.hero,F=s.foe;
+ H.orb.rotation.y+=dt*3;H.gl.material.opacity=.7+Math.sin(t*6)*.3;
+ if(s.kind==='face'){const din=rm?1:Math.min(1,e/1.3),ea=1-Math.pow(1-din,3);const ang=rm?0:Math.sin(t*.35)*.38;const R=(7.4+(1-ea)*5)*Math.max(1,Math.min(2.2,1.9/(s.cam.aspect||2)));
+  s.cam.position.set(Math.sin(ang)*R,2.2+(1-ea)*1.4,Math.cos(ang)*R);s.cam.lookAt(0,1.2,0);
+  H.g.position.y=.04+Math.abs(Math.sin(t*2.6))*.08;F.g.position.y=.04+Math.abs(Math.sin(t*2.6+1.4))*.08;
+  const p=1+Math.sin(t*4)*.06;s.vs.scale.set(1.5*p,.95*p,1);s.vs.material.opacity=Math.min(1,e*1.5);
+  if(!rm&&Math.random()<dt*3)oq3Burst(s,new THREE.Vector3(0,1.4,.3),Math.random()<.5?0xffe27a:0x46d7ff,3,.9);}
+ else{const r=h.dataset.r||'wait';const zk=Math.max(1,Math.min(2.2,1.9/(s.cam.aspect||2)));s.cam.position.set(Math.sin(t*.25)*1.2,2.3+(zk-1)*.5,7.2*zk);s.cam.lookAt(0,1.3,0);
+  const win=r==='win',lose=r==='lose',draw=r==='draw';
+  const W=win?H:lose?F:null,L=win?F:lose?H:null;
+  [H,F].forEach((x,i)=>{x.g.rotation.x=0;x.g.position.y=.04+Math.sin(t*2+i)*.04;});
+  if(W){W.g.position.y=.04+Math.abs(Math.sin(t*4.2))*.45;s.tro.visible=true;s.tro.position.set(W.g.position.x,2.35+Math.sin(t*2)*.1,0);s.tro.rotation.y+=dt*1.6;
+   if(!rm&&Math.random()<dt*6){const c=[0xffc600,0x46d7ff,0xff5c7a,0x7ef0ae][Math.floor(Math.random()*4)];oq3Burst(s,new THREE.Vector3(W.g.position.x+(Math.random()-.5)*2,3,0),c,2,.7);}}
+  else s.tro.visible=false;
+  if(L){L.g.rotation.x=.38;L.g.position.y=-.06;}
+  if(draw){H.g.position.y=F.g.position.y=.04+Math.abs(Math.sin(t*3.4))*.25;}}
+ oq3Parts(s,dt);}
+function gd76Stars(c,n){const p=n?c/n:0;return p>=.9?3:p>=.75?2:p>=.5?1:0;}
+{const f=vOQ;vOQ=function(){let h=f.apply(this,arguments);const G=UI.oq;if(!G||G.mode!=='gd')return h;const ok=oq3Ok();
+ if(G.ph==='intro'&&ok)h=h.replace(/<div class="oqintro"><div class="e">⚔️<\/div>/,'<div class="oqintro"><div class="fo76"><div class="oq3h" data-s="face" aria-hidden="true"></div><span class="fo76a">'+esc((S.hero&&S.hero.name)||'You')+'</span><span class="fo76b">'+esc(oq75OppName(G))+'</span></div>');
+ if(G.ph==='end'){const v=G.gres||{c:0,n:G.tot};const o=oq75Opp(G);const ofin=o[0]>=G.tot;const r=!ofin?'wait':o[1]<v.c?'win':o[1]>v.c?'lose':'draw';const sn=gd76Stars(v.c,v.n);
+  const stars=ok?st76(sn,'gd'+G.t0,sn+' of 3 stars for '+v.c+' of '+v.n):star3d(sn);
+  h=h.replace(/<div class="oqend"><div class="e">🎓<\/div>(<h2>[\s\S]*?<\/h2>)/,'<div class="oqend">'+(ok?'<div class="fo76 end"><div class="oq3h" data-s="gdend" data-r="'+r+'" aria-hidden="true"></div></div>':'<div class="e">🎓</div>')+'$1'+stars);}
+ return h;};XVIEW.oq=()=>vOQ();}
+
+/* ---------- 4. Present: choose the screen first ---------- */
+const LQ76={pv:null,win:null,wl:'',sd:null,scr:null,perm:'',app:null,oth:0};
+function lq76WinOn(){try{return !!(LQ76.win&&!LQ76.win.closed);}catch(e){return false;}}
+function lq76Where(){if(LQ67.ext)return LQ67.name||'TV';if(lq76WinOn())return LQ76.wl||'the projector window';return '';}
+function lq76Url(){return location.href.split('#')[0]+'#lqp='+(LQ7T.c||'');}
+function lq76Re(){if(queue[0]&&queue[0].t==='lq76pres')showQueue();}
+async function lq76Scan(ask){if(!('getScreenDetails' in window))return;
+ try{if(!ask){let st='';try{const p=await navigator.permissions.query({name:'window-management'});st=p&&p.state;}catch(e){}LQ76.perm=st;if(st!=='granted'){lq76Re();return;}}
+  const d=await window.getScreenDetails();LQ76.sd=d;LQ76.perm='granted';
+  const f=()=>{LQ76.scr=d.screens.map((s,i)=>({i,lab:s.label||('Screen '+(i+1)),w:s.width,h:s.height,pri:!!s.isPrimary,int:!!s.isInternal,cur:s===d.currentScreen}));lq76Re();};f();
+  if(!LQ76.sdl){LQ76.sdl=1;d.addEventListener('screenschange',f);}}
+ catch(e){LQ76.perm='denied';lq76Re();}}
+async function lq76AppScan(){const P=lq67Plug();if(!P){LQ76.app=null;return;}LQ76.app={chk:1};lq76Re();
+ try{const a=await P.available();LQ76.app={ok:!!(a&&a.ok),name:(a&&a.name)||'TV'};}catch(e){LQ76.app={old:1};}lq76Re();}
+function lq76Opt(act,ico,b,sm,extra){return '<button class="p76o" data-act="'+act+'"'+(extra||'')+'><i>'+ico+'</i><span><b>'+b+'</b><small>'+sm+'</small></span></button>';}
+function lq76HTML(){const where=lq76Where(),code=esc(LQ7T.c||''),mob=/Android|iPhone|iPad/i.test(navigator.userAgent),api='getScreenDetails' in window;let o='';
+ if(LQ76.app){const a=LQ76.app;o+=lq76Opt('lq76Tv','📺',a.ok?esc(a.name):'TV or projector on this phone',a.chk?'Looking for a second screen…':a.old?'This copy of the app needs the update for TV screens.':a.ok?'Connected (cable or a Smart View second screen). The TV shows only the class view.':'Nothing found yet. Connect a USB-C to HDMI cable or Smart View, then tap here.');}
+ if(api&&!mob){if(LQ76.scr){const ext=LQ76.scr.filter(x=>!x.cur);
+   ext.forEach(x=>{o+=lq76Opt('lq76Scr','🖥️',esc(x.lab),x.w+'×'+x.h+(x.int?' · built-in screen':' · projector or monitor')+(x.pri?' · main screen':''),' data-i="'+x.i+'"');});
+   if(!ext.length)o+='<p class="p76n">Only this screen is connected. Plug in the projector (HDMI), choose <b>Extend</b> (Windows: ⊞ + P → Extend), and the projector appears here.</p>';}
+  else o+=lq76Opt('lq76Find','🔍','Find the projector or second screen',LQ76.perm==='denied'?'Not allowed in this browser. Allow “Window management” for this site, or use the projector window below.':'Your browser asks once to allow window management. Then SIKLAB opens the class view full screen on the screen you pick.');}
+ if(!mob)o+=lq76Opt('lq76Win','🪟','Projector window','Opens the class view in a new window. Drag it to the projector screen, then press F11.');
+ o+=lq76Opt('lq76Here','⛶','This screen',mob?'The class view fills this phone. Use it when the phone is mirrored to the TV. A small remote bar moves the lesson.':'The class view fills this screen. Use it when the projector shows a copy of this screen.');
+ o+=lq76Opt('lq76Other','📱','Another device at the projector','A laptop, tablet or spare phone shows the class view. Code: '+code);
+ if(LQ76.oth)o+='<ol class="q7how p76how"><li>On the device at the projector, open the SIKLAB web link (or the app).</li><li>Log in as <b>Teacher</b> and open <b>Lessons</b>.</li><li>Tap <b>📺 This is the projector</b> and type the code <b class="q7code">'+code+'</b>.</li><li>Keep this device: it stays your control screen with the answers and reports.</li></ol>';
+ return '<div class="ptitle outline">▶ PRESENT ON…</div><p class="small">Pick the screen the class will see. This '+(mob?'phone':'device')+' stays your <b>control screen</b> with the controls, answers and reports.</p>'+
+  (where?'<div class="p76now"><span>📺 Now presenting on <b>'+esc(where)+'</b></span><button class="gbtn sm red" data-act="lq76Stop">■ Stop</button></div>':'')+
+  '<div class="p76list">'+o+'</div><button class="gbtn dark block" data-act="qok">Close</button>';}
+{const w=warModal;warModal=function(m){if(m.t==='lq76pres')return lq76HTML();return w.apply(this,arguments);};}
+function lq76Close(){if(queue[0]&&queue[0].t==='lq76pres'){queue.shift();showQueue();}}
+function lq76Open(feat,lab){const w=window.open(lq76Url(),'siklab-projector',feat||'');if(!w){toast('The browser blocked the window. Allow pop-ups for this site, then try again.');return false;}
+ LQ76.win=w;LQ76.wl=lab;try{w.focus();}catch(e){}sfx('go');lq7Render(true);return true;}
+Object.assign(A,{
+ lq76Present:()=>{LQ76.oth=0;queue.unshift({t:'lq76pres'});showQueue();lq76AppScan();lq76Scan(false);},
+ lq76Find:()=>{lq76Scan(true);},
+ lq76Tv:async()=>{lq76Close();if(!(await lq67Show()))A.lq7Proj();},
+ lq76Scr:d=>{const s=LQ76.sd&&LQ76.sd.screens[+d.i];if(!s){toast('That screen is gone. Tap Find again.');return;}
+  const f='popup=1,left='+s.availLeft+',top='+s.availTop+',width='+s.availWidth+',height='+s.availHeight+',fullscreen=1';
+  if(lq76Open(f,s.label||'the second screen')){lq76Close();toast('Presenting on '+(s.label||'the second screen')+'. Click the class view once if it is not full screen.');}},
+ lq76Win:()=>{if(lq76Open('','the projector window')){lq76Close();toast('Drag the new window to the projector screen, then press F11.');}},
+ lq76Here:()=>{lq76Close();if(!LQ7T.pres)A.lq7Pres();},
+ lq76Other:()=>{LQ76.oth=LQ76.oth?0:1;showQueue();},
+ lq76Stop:()=>{if(LQ67.ext)lq67Hide();if(lq76WinOn()){try{LQ76.win.close();}catch(e){}}LQ76.win=null;lq76Close();toast('Stopped presenting.');lq7Render(true);},
+ lq76Pv:()=>{LQ76.pv=!lq76PvOn();sfx('tap');lq7Render(true);}});
+function lq76PvOn(){return LQ76.pv===null?!(lq76Where()&&innerWidth<900):LQ76.pv;}
+setInterval(()=>{if(LQ76.win&&!lq76WinOn()){LQ76.win=null;if(V.name==='lqT')lq7Render(true);}},1500);
+/* the closing session also closes the projector window */
+{const f=lq7CloseAll;lq7CloseAll=async function(){const r=await f.apply(this,arguments);if(lq76WinOn())setTimeout(()=>{try{LQ76.win&&LQ76.win.close();}catch(e){}LQ76.win=null;},4000);return r;};}
+/* the command center: one Present tool, a preview switch, and the place where the class view is */
+{const f0=vLqT7;vLqT7=function(){let h=f0.apply(this,arguments);if(!LQ7T.m||!LQ7T.c||LQ7T.pres)return h;const where=lq76Where(),pv=lq76PvOn();
+ const T=(act,ico,lab,on,extra)=>'<button class="q8tool'+(on?' on':'')+'" data-act="'+act+'"'+(extra||'')+'><i>'+ico+'</i><span>'+lab+'</span></button>';
+ const pres=where?T('lq76Present','📺','On '+esc(where.length>12?where.slice(0,11)+'…':where),true,' title="Presenting on '+esc(where)+'. Tap to change or stop."'):T('lq76Present','▶','Present',false,' title="Choose where to present the class view"');
+ h=h.replace(/<button class="q8tool[^"]*" data-act="(?:lq7Proj|lq67Stop)"[^>]*>[\s\S]*?<\/button>/,pres).replace(/<button class="q8tool[^"]*" data-act="lq7Pres"[^>]*>[\s\S]*?<\/button>/,T('lq76Pv','👁',pv?'Preview':'Preview off',!pv,' title="'+(pv?'Hide':'Show')+' the copy of the class view here"'));
+ if(lq76WinOn())h=h.replace(/ON THE PROJECTOR NOW <small>\(exact copy\)<\/small>/,'ON '+esc(where.toUpperCase())+' NOW <small>(exact copy)</small>');
+ if(!pv)h=h.replace('<div class="q7T q8T">','<div class="q7T q8T q76nopv">').replace('<div class="q7lab q8lab">','<button class="q76pvb" data-act="lq76Pv">👁 Show the class view here'+(where?' (on '+esc(where)+' now)':'')+'</button><div class="q7lab q8lab">');
+ return h;};XVIEW.lqT=()=>vLqT7();}
+/* the projector window on another screen: one click fills that screen */
+{const f=XVIEW.lqP;XVIEW.lqP=function(){let h=f.apply(this,arguments);try{if(LQ67TV&&/^#lqp=/.test(location.hash||'')&&window.opener&&!document.fullscreenElement&&!R76.fsno&&document.fullscreenEnabled)
+ h+='<button class="p76fs" data-act="p76Fs">⛶ Click here to fill this screen<small>Esc leaves full screen</small></button>';}catch(e){}return h;};}
+A.p76Fs=()=>{try{const p=document.documentElement.requestFullscreen();if(p&&p.catch)p.catch(()=>{R76.fsno=1;render();});}catch(e){R76.fsno=1;}render();};
+document.addEventListener('fullscreenchange',()=>{if(V.name==='lqP')render();});
+
+/* a tall arena (laptop layout) moves the camera back so both fighters fit */
+{const f=oq3ArenaFrame;oq3ArenaFrame=function(s,dt){f.apply(this,arguments);const a=s.cam.aspect||2;if(a<1.9){const k=Math.min(2.4,1.9/a);s.cam.position.z*=k;s.cam.position.y+=(k-1)*.55;s.cam.lookAt(0,1.25,0);}};}
+if(window.__T)Object.assign(window.__T,{stg76:()=>STAGES.slice(0,4).map(x=>x.id),mEnd76:n=>miniEnd(true,n,900,[],[]),sm76:()=>startMatch(),R76,LQ76,rsp76,st76,oq76Why,lq76HTML,lq76PvOn,gd76Stars});
+
 /* ============ BOOT ============ */
 try{if(window.claude&&window.claude.hot&&window.claude.hot.snapshot)window.claude.hot.snapshot(()=>({S}));}catch(e){}
 if(window.claude&&window.claude.hot&&window.claude.hot.ready)window.claude.hot.ready(start);else start((window.claude&&window.claude.hot&&window.claude.hot.data)||{});
 })();
 </script>
 <!-- school server bridge (built from src/main.jsx by "npm run build") -->
-<script src="siklab-cloud.js?b=1008751"></script>
+<script src="siklab-cloud.js?b=1008903"></script>
 </body>
 </html>
