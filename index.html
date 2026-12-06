@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>Project SIKLAB v3.0.0</title>
+<title>Project SIKLAB v3.1.0</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -3275,7 +3275,7 @@ body,button,input,select,textarea{font-family:var(--body)}
 .reel58ask{font-weight:800;color:#ffe27a;padding:10px}
 .lsntitle .reel58go{margin-top:12px}
 /* v64 · version badge (top right of the main screens and the login screen) */
-:root{--appver:"v3.0.0"}
+:root{--appver:"v3.1.0"}
 .hud::after{content:var(--appver);position:absolute;right:10px;bottom:-5px;z-index:3;pointer-events:none;font:800 9px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.4px;color:#ffc53d;background:#2b1a03;border:1px solid rgba(255,198,0,.6);border-radius:7px;padding:2px 6px;box-shadow:0 2px 6px rgba(0,0,0,.45)}
 .title.login .lgtop::after{content:var(--appver);position:absolute;top:-10px;right:-6px;z-index:3;pointer-events:none;font:800 10px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.4px;color:#ffc53d;background:rgba(43,26,3,.92);border:1px solid rgba(255,198,0,.6);border-radius:8px;padding:3px 7px}
 /* v64 · reset codes */
@@ -4115,6 +4115,43 @@ body{font-family:var(--body)}
 @media (prefers-reduced-motion:reduce){.results::before{animation:none}}
 </style>
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#140f36"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="SIKLAB"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png"><meta name="description" content="Project SIKLAB: a G11 General Science adventure game for Manuel Luis Quezon Senior High School, SDO Manila.">
+<style id="v31-heroes">
+.hxgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+@media(max-width:380px){.hxgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hxc{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;background:#121c45;border:2px solid #2b3a80;border-radius:16px;padding:6px 6px 8px;color:#fff;cursor:pointer;text-align:center;font:inherit;min-width:0}
+.hxc.sel{border-color:var(--cc);box-shadow:0 0 0 2px var(--cc) inset,0 6px 18px rgba(0,0,0,.35)}
+.hxi{position:relative;display:block;width:100%;aspect-ratio:1;border-radius:12px;overflow:hidden;background:radial-gradient(circle at 50% 35%,var(--cc),#0e1530 75%)}
+.hxi img{width:100%;height:100%;object-fit:cover;display:block}
+.hxon{position:absolute;left:4px;top:4px;font:700 10px var(--display);font-style:normal;background:#ffc53d;color:#14112e;border-radius:999px;padding:1px 7px}
+.hxc b{font:700 14px var(--display)}
+.hxc small{font-size:11px;line-height:1.25}
+.hxbar{display:block;width:100%;height:6px;border-radius:99px;background:#0b1233;overflow:hidden;margin-top:3px}
+.hxbar em{display:block;height:100%;background:var(--cc,#ffc53d)}
+.hxbar.big{height:10px;margin:4px 0}
+.hxdet{margin-top:10px;border:2px solid var(--cc)!important;display:flex;flex-direction:column;gap:6px}
+.hxhd{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.hxhd>div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.hxhd b{font:700 18px var(--display)}
+.hxhd small{font-size:12px;opacity:.9}
+.hxyou{font:700 13px var(--display);color:var(--good);white-space:nowrap}
+.hx3{width:100%;height:min(46vh,340px);border-radius:14px;background:radial-gradient(circle at 50% 40%,#22306a,#0e1530)}
+.hxvid{width:100%;border-radius:14px;background:#000;aspect-ratio:1;display:block}
+.hxm{display:flex;flex-direction:column}
+.hxsws{display:flex;gap:12px;margin:2px 0}
+.hxsw{width:42px;height:42px;border-radius:50%;border:3px solid #2b3a80;background:var(--sw);cursor:pointer}
+.hxsw.on{border-color:#fff;box-shadow:0 0 0 3px var(--cc)}
+.hxsks{display:flex;flex-direction:column;gap:6px}
+.hxsk{display:flex;gap:8px;align-items:flex-start;background:#121c45;border-radius:12px;padding:8px}
+.hxsk.lk{opacity:.75}
+.hxplay{flex:none;width:40px;height:40px;border-radius:50%;border:0;background:var(--cc);color:#14112e;font-size:16px;cursor:pointer}
+.hxst{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.hxst b{font:700 14px var(--display)}
+.hxst small{font-size:12px;line-height:1.3}
+.hxf{opacity:.85;font-style:italic}
+.hxlk{font:700 12px var(--display);white-space:nowrap;color:#ffe27a}
+.hxreel summary{cursor:pointer;font-weight:700;padding:6px 0}
+.hxcred{text-align:center}
+</style>
 </head>
 <body>
 <div id="app">
@@ -37066,6 +37103,7 @@ function heroScene(host,opt){
  s.cv.addEventListener('wheel',e=>{e.preventDefault();s.zm=Math.max(.5,Math.min(1.7,s.zm*(1+e.deltaY*.0012)));idle=0;},{passive:false});
  s.cam={p:[0,1.75,5.4],t:[0,1.3,0],fov:38};s.hfov=34;
  s.tick=(dt,t)=>{idle+=dt;if(!drag&&!pinch&&idle>2.5)s.ry+=dt*.35;m.r[1]=s.ry;m.p[1]=.04+Math.abs(Math.sin(t*2))*.04;const el=Math.atan2(.45,5.4)+s.tl,R=5.42*s.zm,ty=1.3+Math.max(0,1-s.zm)*.9;s.cam.p=[0,ty+R*Math.sin(el),R*Math.cos(el)];s.cam.t=[0,ty,0];};
+ if(opt.cls){const hd=new N({p:[0,.04,0]});s.add(hd);HEROX.ready(()=>{if(!s.alive&&s.alive!==undefined)return;const R=HEROX.build(opt.cls,opt.look,opt.ho);if(R){R.root.s=[1,1,1];hd.add(R.root);m.vis=false;s.rig=R;}});const tk=s.tick;s.tick=(dt,t)=>{tk(dt,t);hd.r[1]=m.r[1];if(s.rig){const R=s.rig;if(R.act&&R.done)R.play('01',{loop:1});R.step(Math.min(dt,.1));}};}
  return s;
 }
 /* ---------- Clan Clash: raid an enemy base ---------- */
@@ -37186,7 +37224,7 @@ function mobaScene(host,opt){const M=opt.M,low=opt.low;const SC=1/30,X=x=>(x-180
   const sh=new N({geo:geo(b=>b.color('#cdf6ff').sphere(.95,12,8,{p:[0,.75,0]})),op:.22,em:.3,vis:false});g.add(sh);
   const up=new N({geo:geo(b=>b.color('#ffc600').cyl(.85,.85,.05,20,{p:[0,.06,0]})),op:.5,em:.8,vis:false});g.add(up);
   const st=new N({geo:geo(b=>{b.color('#ffc600');for(let k=0;k<4;k++){const a=k/4*PI*2;b.sphere(.08,4,3,{p:[Math.cos(a)*.35,0,Math.sin(a)*.35]});}}),p:[0,1.75,0],em:.8,vis:false});g.add(st);
-  g.body=body;g.sh=sh;g.up=up;g.st=st;return g;};
+  g.body=body;g.sh=sh;g.up=up;g.st=st;HEROX.attach(g,u,u.side?opt.foeLook:opt.meLook);return g;};
  const make=u=>{let n;
   if(u.kind==='hero')n=mkHero(u);else if(u.kind==='minion')n=new N({geo:GM[u.side]});else if(u.kind==='cell')n=new N({geo:GC});
   else if(u.kind==='tower'){n=new N({geo:GT[u.side]});n.gem=new N({geo:geo(b=>b.color(TC[u.side]).sphere(.42,6,4)),p:[0,3.25,0],em:.55});n.add(n.gem);}
@@ -37205,7 +37243,7 @@ function mobaScene(host,opt){const M=opt.M,low=opt.low;const SC=1/30,X=x=>(x-180
    if(u.kind==='tower'||u.kind==='core'){n.p=[x,0,z];if(u.dead&&!n.ruin){n.ruin=1;n.s=[1.1,.25,1.1];n.col=hex('#55556a');n.gem.vis=false;if(n.ring)n.ring.vis=false;}if(!u.dead){n.gem.p[1]=(u.kind==='core'?1.9:3.25)+Math.sin(t*2+u.side)*.1;n.gem.r[1]+=dt;if(n.ring)n.ring.r[1]-=dt*1.5;}}
    else{n.vis=!u.dead;const mv=n._x!=null&&Math.hypot(x-n._x,z-n._z)>.002;n._x=x;n._z=z;n.p=[x,mv?Math.abs(Math.sin(t*12))*.08:0,z];
     if(u.fx||u.fy){const a=Math.atan2(u.fx,u.fy);let d=a-n.r[1];while(d>PI)d-=2*PI;while(d<-PI)d+=2*PI;n.r[1]+=d*Math.min(1,dt*12);}
-    if(u.kind==='hero'){n.sh.vis=u.shield>0;n.up.vis=u.atkUp>0;n.st.vis=u.stun>0;n.st.r[1]+=dt*5;n.body.r[2]=u.stun>0?Math.sin(t*14)*.12:0;}}
+    if(u.kind==='hero'){n.sh.vis=u.shield>0;n.up.vis=u.atkUp>0;n.st.vis=u.stun>0;n.st.r[1]+=dt*5;n.body.r[2]=u.stun>0?Math.sin(t*14)*.12:0;if(n.rig)n.rig.drive(dt,u,n,u===M.me);}}
    if(u.hp<u._hp-.5){n.em=.55;}u._hp=u.hp;if(n.em>0&&u.kind!=='core'){n.em=Math.max(0,n.em-dt*2.5);if(n.body)n.body.em=n.em;}
    const el=ovs.get(u);const h=u.kind==='hero'?2.05:u.kind==='tower'?3.9:u.kind==='core'?3.0:.95;
    if(u.dead||u.hp<=0)el.style.display='none';else if(s.pin(el,[(typeof n!=='undefined'&&n&&n._dx!=null)?n._dx:x,h,(typeof n!=='undefined'&&n&&n._dz!=null)?n._dz:z],-40)){el.querySelector('i').style.width=Math.max(0,u.hp/u.max*100)+'%';el.querySelector('em').style.width=u.shield>0?Math.min(100,u.shield/u.max*100)+'%':'0';}});
@@ -37282,7 +37320,7 @@ const GGD={phys:geo(b=>{b.color('#7d8fa8').box(1.3,1.3,.9,{p:[0,1.5,0]}).box(.8,
   const w=new N({geo:WG(u.wtype,u.wc),p:[.42,.95,.08],r:[.2,0,-.15]});g.add(w);g.w=w;
   g.add(new N({geo:geo(b=>b.color(u.me?'#ffffff':TC[u.side]).cyl(.78,.78,.03,22,{p:[0,.05,0]})),op:u.me?.7:.5,em:.5}));
   g.sh=new N({geo:geo(b=>b.color('#cdf6ff').sphere(1.1,12,8,{p:[0,.9,0]})),op:.22,em:.3,vis:false});g.up=new N({geo:geo(b=>b.color('#ffc600').cyl(1,1,.05,20,{p:[0,.07,0]})),op:.5,em:.8,vis:false});
-  g.st=new N({geo:geo(b=>{b.color('#ffc600');for(let k=0;k<4;k++){const a=k/4*PI*2;b.sphere(.09,4,3,{p:[Math.cos(a)*.4,0,Math.sin(a)*.4]});}}),p:[0,2.15,0],em:.8,vis:false});g.add(g.sh,g.up,g.st);g.body=body;return g;};
+  g.st=new N({geo:geo(b=>{b.color('#ffc600');for(let k=0;k<4;k++){const a=k/4*PI*2;b.sphere(.09,4,3,{p:[Math.cos(a)*.4,0,Math.sin(a)*.4]});}}),p:[0,2.15,0],em:.8,vis:false});g.add(g.sh,g.up,g.st);g.body=body;HEROX.attach(g,u);return g;};
  const make=u=>{let n;
   if(u.kind==='hero')n=mkHero(u);else if(u.kind==='minion'||u.kind==='rminion')n=new N({geo:GM[u.side][u.kind==='rminion'?1:0]});else if(u.kind==='cell')n=new N({geo:geo(b=>{b.color(u.side?'#ff9aab':'#38e08f').sphere(.32,10,8,{p:[0,.34,0]});})});
   else if((u.kind==='tower'||u.kind==='turret')&&u.bld){const sc=u.kind==='turret'?1.3:1.1;n=new N();n.add(new N({geo:geo(b=>{b.color('#6b6f8a').cyl(1.2,1.35,.35,12,{p:[0,.17,0]});b.color(TC[u.side]).cyl(1.25,1.25,.08,12,{p:[0,.37,0]});})}));n.add(new N({geo:geo(b=>bldModel(b,u.bld)),p:[0,.4,0],s:[sc,sc,sc],r:[0,u.side?PI:0,0]}));n.gem=new N({geo:geo(b=>b.color(TC[u.side]).sphere(.42,6,4)),p:[0,3.5*sc,0],em:.6});n.add(n.gem);}
@@ -37306,7 +37344,7 @@ const GGD={phys:geo(b=>{b.color('#7d8fa8').box(1.3,1.3,.9,{p:[0,1.5,0]}).box(.8,
   M.U.forEach(u=>{const x=X(u.x),z=Z(u.y);const far=Math.abs(x-mx)>16||Math.abs(z-mz)>19;let n=nodes.get(u);if(!n){if(far&&!M.warm&&u.kind!=='tower'&&u.kind!=='turret'&&u.kind!=='core')return;n=make(u);}
    const el=ovs.get(u);
    if(u.kind==='tower'||u.kind==='turret'||u.kind==='core'){n.p=[x,0,z];if(u.dead&&!n.ruin){n.ruin=1;n.s=[1.15,.22,1.15];const dk=hex('#55556a');n.col=dk;n.kids.forEach(q=>q.col=dk);n.gem.vis=false;if(n.ring)n.ring.vis=false;}if(!u.dead){n.gem.p[1]+=Math.sin(t*2+u.x)*.003;n.gem.r[1]+=dt;if(n.ring)n.ring.r[1]-=dt*1.5;n.gem.em=u.inv?.15:.55+Math.sin(t*4)*.15;}}
-   else{if(u.kind==='hero'&&u.dead){n.dieT=(n.dieT||0)+dt;n.body.r[0]=Math.min(PI/2,n.dieT*5);n.vis=n.dieT<1.2;}else{if(n.dieT){n.dieT=0;n.body.r[0]=0;}n.vis=!u.dead;}
+   else{if(u.kind==='hero'&&u.dead){n.dieT=(n.dieT||0)+dt;n.body.r[0]=Math.min(PI/2,n.dieT*5);n.vis=n.dieT<(n.rig?2.6:1.2);}else{if(n.dieT){n.dieT=0;n.body.r[0]=0;}n.vis=!u.dead;}if(n.rig)n.rig.drive(dt,u,n,!!u.me);
     const mv=n._x!=null&&Math.hypot(x-n._x,z-n._z)>.002;n._x=x;n._z=z;n._mv=mv?.2:Math.max(0,(n._mv||0)-dt);if(n._dx==null||Math.hypot(x-n._dx,z-n._dz)>3){n._dx=x;n._dz=z;}else{const f=Math.min(1,dt*14);n._dx+=(x-n._dx)*f;n._dz+=(z-n._dz)*f;}const wv=u.kind==='hero'&&!u.dead&&!(u.stun>0)&&n._mv>0?1:0;n._wk=(n._wk||0)+(wv-(n._wk||0))*Math.min(1,dt*8);n._ph=(n._ph||0)+dt*7.5*n._wk;const wk=n._wk;n.p=[n._dx,(s.UL||0)+(u.kind==='hero'?Math.abs(Math.sin(n._ph))*.05*wk:(n._mv>0&&!u.dead?Math.abs(Math.sin(t*9+u.x))*.07:0)),n._dz];if(u.kind==='hero'&&n.body&&!u.dead){n.body.r[2]=Math.sin(n._ph)*.04*wk;n.body.r[0]=.06*wk;if(n.legL){const ph=Math.sin(n._ph)*.42*wk;n.legL.r[0]=ph;n.legR.r[0]=-ph;}}
     if((u.fx||u.fy)&&!u.dead){const a=Math.atan2(u.fx,u.fy);let d=a-n.r[1];while(d>PI)d-=2*PI;while(d<-PI)d+=2*PI;n.r[1]+=d*Math.min(1,dt*12);}
     if(u.kind==='hero'){n.sh.vis=u.shield>0;n.up.vis=u.atkUp>0;n.st.vis=u.stun>0;n.st.r[1]+=dt*5;
@@ -37369,7 +37407,7 @@ const GGD={phys:geo(b=>{b.color('#7d8fa8').box(1.3,1.3,.9,{p:[0,1.5,0]}).box(.8,
   const w=new N({geo:WG(u.wtype,u.wc),p:[.42,.95,.08],r:[.2,0,-.15]});g.add(w);g.w=w;
   g.add(new N({geo:geo(b=>b.color(u.me?'#ffffff':TC[u.side]).cyl(.78,.78,.03,22,{p:[0,.05,0]})),op:u.me?.7:.5,em:.5}));
   g.sh=new N({geo:geo(b=>b.color('#cdf6ff').sphere(1.1,12,8,{p:[0,.9,0]})),op:.22,em:.3,vis:false});g.up=new N({geo:geo(b=>b.color('#ffc600').cyl(1,1,.05,20,{p:[0,.07,0]})),op:.5,em:.8,vis:false});
-  g.st=new N({geo:geo(b=>{b.color('#ffc600');for(let k=0;k<4;k++){const a=k/4*PI*2;b.sphere(.09,4,3,{p:[Math.cos(a)*.4,0,Math.sin(a)*.4]});}}),p:[0,2.15,0],em:.8,vis:false});g.add(g.sh,g.up,g.st);g.body=body;return g;};
+  g.st=new N({geo:geo(b=>{b.color('#ffc600');for(let k=0;k<4;k++){const a=k/4*PI*2;b.sphere(.09,4,3,{p:[Math.cos(a)*.4,0,Math.sin(a)*.4]});}}),p:[0,2.15,0],em:.8,vis:false});g.add(g.sh,g.up,g.st);g.body=body;HEROX.attach(g,u);return g;};
  const SHC={earth:'#ff8a3d',bio:'#38e08f',phys:'#46a6ff',chem:'#c77dff'};const GSH=geo(b=>b.color('#05040f').cyl(1,1,.012,20));
  const mkShop=u=>{const n=new N();const cat=u.cat;const B=f=>new N({geo:geo(f)});let body,spin=null,ax=1,sv=.8;
   if(cat==='earth'){body=B(b=>{b.color('#6e6a62').cyl(1.4,1.55,.3,10,{p:[0,.15,0]});
@@ -37430,7 +37468,7 @@ const GGD={phys:geo(b=>{b.color('#7d8fa8').box(1.3,1.3,.9,{p:[0,1.5,0]}).box(.8,
   M.U.forEach(u=>{if(u.kind==='shop'){const n0=nodes.get(u);if(n0&&n0.spin){if(n0.spin.bob)n0.spin.p[1]=2.8+Math.sin(t*2.2)*.12;else n0.spin.r[n0.spinAx]+=dt*n0.spinV;}}if(u.fogHide){const n0=nodes.get(u);if(n0){n0.vis=false;n0._fh=1;}const e0=ovs.get(u);if(e0)e0.style.display='none';return;}{const n0=nodes.get(u);if(n0&&n0._fh){n0._fh=0;n0.vis=true;}}const x=X(u.x),z=Z(u.y);const far=opt.view?(Math.abs(x-mx)>opt.view.h*1.5||Math.abs(z-mz)>opt.view.h*1.3):(Math.abs(x-mx)>24*(window.camZ48?window.camZ48():1)||Math.abs(z-mz)>21*(window.camZ48?window.camZ48():1));let n=nodes.get(u);if(!n){if(far&&!M.warm&&u.kind!=='tower'&&u.kind!=='turret'&&u.kind!=='core')return;n=make(u);}
    const el=ovs.get(u);
    if(u.kind==='tower'||u.kind==='turret'||u.kind==='core'){n.p=[x,0,z];if(u.dead&&!n.ruin){n.ruin=1;n.s=[1.15,.22,1.15];const dk=hex('#55556a');n.col=dk;n.kids.forEach(q=>q.col=dk);n.gem.vis=false;if(n.ring)n.ring.vis=false;}if(!u.dead){n.gem.p[1]+=Math.sin(t*2+u.x)*.003;n.gem.r[1]+=dt;if(n.ring)n.ring.r[1]-=dt*1.5;n.gem.em=u.inv?.15:.55+Math.sin(t*4)*.15;}}
-   else{if(u.kind==='hero'&&u.dead){n.dieT=(n.dieT||0)+dt;n.body.r[0]=Math.min(PI/2,n.dieT*5);n.vis=n.dieT<1.2;}else{if(n.dieT){n.dieT=0;n.body.r[0]=0;}n.vis=!u.dead;}
+   else{if(u.kind==='hero'&&u.dead){n.dieT=(n.dieT||0)+dt;n.body.r[0]=Math.min(PI/2,n.dieT*5);n.vis=n.dieT<(n.rig?2.6:1.2);}else{if(n.dieT){n.dieT=0;n.body.r[0]=0;}n.vis=!u.dead;}if(n.rig)n.rig.drive(dt,u,n,!!u.me);
     const mv=n._x!=null&&Math.hypot(x-n._x,z-n._z)>.002;n._x=x;n._z=z;n._mv=mv?.2:Math.max(0,(n._mv||0)-dt);if(n._dx==null||Math.hypot(x-n._dx,z-n._dz)>3){n._dx=x;n._dz=z;}else{const f=Math.min(1,dt*14);n._dx+=(x-n._dx)*f;n._dz+=(z-n._dz)*f;}const wv=u.kind==='hero'&&!u.dead&&!(u.stun>0)&&n._mv>0?1:0;n._wk=(n._wk||0)+(wv-(n._wk||0))*Math.min(1,dt*8);n._ph=(n._ph||0)+dt*7.5*n._wk;const wk=n._wk;n.p=[n._dx,(s.UL||0)+(u.kind==='hero'?Math.abs(Math.sin(n._ph))*.05*wk:(n._mv>0&&!u.dead?Math.abs(Math.sin(t*9+u.x))*.07:0)),n._dz];if(u.kind==='hero'&&n.body&&!u.dead){n.body.r[2]=Math.sin(n._ph)*.04*wk;n.body.r[0]=.06*wk;if(n.legL){const ph=Math.sin(n._ph)*.42*wk;n.legL.r[0]=ph;n.legR.r[0]=-ph;}}
     if((u.fx||u.fy)&&!u.dead){const a=Math.atan2(u.fx*MR,u.fy*MR);let d=a-n.r[1];while(d>PI)d-=2*PI;while(d<-PI)d+=2*PI;n.r[1]+=d*Math.min(1,dt*12);}
     if(u.kind==='hero'){if(n.aura){const on=u.auraT>0&&!u.dead;n.aura.vis=on;n.pil.vis=on;if(on){n.aura.r[1]+=dt*3;const sc=1.05+Math.sin(t*9)*.12;n.aura.s=[sc,1,sc];n.pil.op=Math.min(.32,u.auraT*.14);const g=1+(3.2-u.auraT)*.15;n.pil.s=[1,g,1];}}n.sh.vis=u.shield>0;n.up.vis=u.atkUp>0;n.st.vis=u.stun>0;n.st.r[1]+=dt*5;
@@ -37464,7 +37502,103 @@ const GGD={phys:geo(b=>{b.color('#7d8fa8').box(1.3,1.3,.9,{p:[0,1.5,0]}).box(.8,
   if(!opt.view&&M.me){if(!s._sel){s._sel=ring('#ff4f6d');s._dg=ring('#ff4f6d',1);s.add(s._sel,s._dg);}const tg=M.me.tgt;const so=!!(tg&&!tg.dead&&!tg.fogHide&&M.U.includes(tg));s._sel.vis=so;if(so){const r=(tg.r+16)*SC*1.4;s._sel.s=[r,1,r];s._sel.p=[X(tg.x),.13,Z(tg.y)];s._sel.op=.55+Math.sin(t*8)*.25;}const dg=M.dang;s._dg.vis=!!dg;if(dg){const r=dg.rng*SC;s._dg.s=[r,1,r];s._dg.p=[X(dg.x),.09,Z(dg.y)];s._dg.op=.13+Math.sin(t*5)*.05;}}
   cx+=(mx-cx)*Math.min(1,dt*6);cz+=(mz-cz)*Math.min(1,dt*6);const land=host.clientWidth>host.clientHeight;if(opt.view){const H=opt.view.h;s.hfov=land?64:52;s.cam.t=[cx,0,cz-H*.1];s.cam.p=[cx,H,cz+H*.62];}else{s.hfov=land?70:44;s.cam.t=[cx,.4,cz-(land?2:2.6)];{const zm=window.camZ48?window.camZ48():1;s.cam.p=[cx,(land?13.5:12.5)*zm,cz+(land?6.4:7.8)*zm];if(M.shake>0){M.shake=Math.max(0,M.shake-dt*2.6);const q=M.shake*.38;s.cam.p=[s.cam.p[0]+(Math.random()-.5)*q,s.cam.p[1]+(Math.random()-.5)*q,s.cam.p[2]+(Math.random()-.5)*q];}};}};
  return s;}
-return {themeIsland,T3,engine:()=>{const s=Object.values(slots).find(x=>x);return s?(s.t3?'three':'classic'):(T3.use()?'three':'classic');},mount,unmount,get,supported,islandScene,rushScene,leverScene,bossScene,duelScene,baseScene,chestScene,raidScene,warScene,heroScene,medalScene,teacherIsles,capSprite,mobaScene,mobaScene2,mobaScene3,baseScene2,weaponGeo,hex};
+/* ===================== v3.1 · animated scientist heroes (made in Blender) ===================== */
+const HEROX=(function(){
+ const MAP={earth:'geologist',bio:'biologist',phys:'physicist',chem:'chemist',astro:'astronomer',eng:'engineer'};
+ const SC=.9;let D=null,st=0;const waits=[];
+ const fire=()=>{waits.splice(0).forEach(f=>{try{f();}catch(e){console.error(e);}});};
+ const load=()=>{if(st)return;st=1;try{fetch('heroes/heroes.json').then(r=>{if(!r.ok)throw new Error('heroes.json '+r.status);return r.json();}).then(j=>{D=j;st=2;fire();}).catch(e=>{console.warn('Hero models unavailable:',e);st=3;fire();});}catch(e){st=3;fire();}};
+ const ready=f=>{if(st===2||st===3){if(f)f();return st===2;}if(f)waits.push(f);load();return false;};
+ const d64=(t,T)=>{const b=atob(t),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return new T(u.buffer);};
+ /* ---------- colours: skin and hair from the player's look, outfit = hue shift ---------- */
+ const OUT=[0,150,215,300];
+ const rgb2hsl=c=>{const r=c[0],g=c[1],b=c[2],mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2;let h=0,s=0;if(mx!==mn){const d=mx-mn;s=l>.5?d/(2-mx-mn):d/(mx+mn);h=mx===r?(g-b)/d+(g<b?6:0):mx===g?(b-r)/d+2:(r-g)/d+4;h/=6;}return [h,s,l];};
+ const hsl2rgb=(h,s,l)=>{if(!s)return [l,l,l];const f=(p,q,t)=>{t=(t+1)%1;return t<1/6?p+(q-p)*6*t:t<.5?q:t<2/3?p+(q-p)*(2/3-t)*6:p;};const q=l<.5?l*(1+s):l+s-l*s,p=2*l-q;return [f(p,q,h+1/3),f(p,q,h),f(p,q,h-1/3)];};
+ const tintRGB=(c,ho)=>{ho=ho|0;if(!ho)return c;const x=rgb2hsl(c);if(x[1]<.25||x[2]<.1||x[2]>.93)return c;return hsl2rgb((x[0]+OUT[ho%OUT.length]/360)%1,x[1],x[2]);};
+ const toHex=c=>'#'+c.map(v=>('0'+Math.round(Math.max(0,Math.min(1,v))*255).toString(16)).slice(-2)).join('');
+ const tint=(h,ho)=>toHex(tintRGB(hex(h),ho));
+ const colOf=(c,L,ho)=>c==='skin'?hex(L.skin||'#eab894'):c==='hair'?hex(L.hc||'#1b1410'):tintRGB(hex(c),ho);
+ /* ---------- decode one hero once ---------- */
+ const PREP={};
+ function prep(h){if(PREP[h])return PREP[h];const H=D&&D[h];if(!H)return null;
+  const J=H.j.map(j=>{const G={};j.m.forEach(p=>{const q=d64(p.p,Uint16Array),nq=d64(p.n,Int8Array),I=d64(p.i,Uint16Array),b=p.b;
+    const k=(p.e?'e':'')+(p.a<1?'a'+p.a:'');const g=G[k]||(G[k]={e:p.e,a:p.a,parts:[]});const P=new Float32Array(I.length*3),Nn=new Float32Array(I.length*3);
+    for(let t=0;t<I.length;t++){const i=I[t]*3;for(let c=0;c<3;c++){P[t*3+c]=b[c]+q[i+c]/65535*b[3+c];Nn[t*3+c]=nq[i+c]/127;}}g.parts.push({c:p.c,P,N:Nn});});
+   return {n:j.n,u:j.u,p:j.p,r:j.r,s:j.s,G:Object.keys(G).map(k=>Object.assign({k},G[k]))};});
+  const A={},K={};Object.keys(H.a).forEach(ck=>{const a=H.a[ck],T={};Object.keys(a.t).forEach(ji=>{T[ji]=d64(a.t[ji],Int16Array);});A[ck]={n:a.n,f:a.f,T};K[ck.slice(0,2)]=ck;});
+  return PREP[h]={h,J,A,K,root:H.root};}
+ const GC={};
+ function gget(P,ji,G,L,ho){const key=P.h+'|'+ji+'|'+G.k+'|'+(L.skin||'')+'|'+(L.hc||'')+'|'+ho;if(GC[key])return GC[key];let n=0;G.parts.forEach(p=>n+=p.P.length/3);
+  const d=new Float32Array(n*9);let o=0;G.parts.forEach(p=>{const k=colOf(p.c,L,ho),P=p.P,Nn=p.N;for(let i=0;i<P.length;i+=3){d[o]=P[i];d[o+1]=P[i+1];d[o+2]=P[i+2];d[o+3]=Nn[i];d[o+4]=Nn[i+1];d[o+5]=Nn[i+2];d[o+6]=k[0];d[o+7]=k[1];d[o+8]=k[2];o+=9;}});
+  return GC[key]={data:d,count:n};}
+ const cp=(a,b)=>{a[0]=b[0];a[1]=b[1];a[2]=b[2];};
+ const wrap=d=>d>PI?d-2*PI:d<-PI?d+2*PI:d;
+ /* ---------- a rig that plays the Blender clips ---------- */
+ function Rig(P,nodes,root,cls){this.P=P;this.nodes=nodes;this.root=root;this.cls=cls;this.cur=null;this.t=0;this.sp=1;this.loop=true;this.blend=0;this.castN=null;this.sw=0;this.hp=null;this.hitCd=0;this.mvT=0;this.lx=null;this.act=false;this.actT=0;
+  this.snap=nodes.map(()=>[[0,0,0],[0,0,0],[1,1,1]]);this.play('01',{loop:1,blend:0});}
+ Rig.prototype.base=function(){this.nodes.forEach((n,i)=>{const j=this.P.J[i];cp(n.p,j.p);cp(n.r,j.r);cp(n.s,j.s);});};
+ Rig.prototype.has=function(code){return !!this.P.K[code];};
+ Rig.prototype.play=function(code,o){o=o||{};const ck=this.P.K[code];if(!ck)return 0;const bl=o.blend!=null?o.blend:.14;
+  if(this.cur&&bl>0){this.nodes.forEach((n,i)=>{const q=this.snap[i];cp(q[0],n.p);cp(q[1],n.r);cp(q[2],n.s);});this.blend=bl;this.bt=0;}else this.blend=0;
+  this.base();this.cur=code;this.ck=ck;this.t=0;this.sp=o.sp||1;this.loop=!!o.loop;this.act=!!o.act;this.actT=0;this.done=false;const A=this.P.A[ck];return (A.n-1)/A.f/this.sp;};
+ Rig.prototype.sample=function(){const A=this.P.A[this.ck],n=A.n;let f=this.t*this.sp*A.f;
+  if(this.loop)f=f%n;else if(f>=n-1){f=n-1;this.done=true;}
+  const i0=Math.floor(f),k=f-i0,i1=this.loop?(i0+1)%n:Math.min(i0+1,n-1),a=i0*9,b=i1*9;
+  for(const ji in A.T){const T=A.T[ji],nd=this.nodes[ji];if(!nd)continue;
+   for(let c=0;c<3;c++){nd.p[c]=(T[a+c]+(T[b+c]-T[a+c])*k)/1000;const ra=T[a+3+c]/1e4;nd.r[c]=ra+wrap(T[b+3+c]/1e4-ra)*k;nd.s[c]=(T[a+6+c]+(T[b+6+c]-T[a+6+c])*k)/1e4;}}};
+ Rig.prototype.step=function(dt){this.t+=dt;if(this.blend>0)this.base();this.sample();
+  if(this.blend>0){this.bt+=dt;const k=Math.min(1,this.bt/this.blend),e=k*k*(3-2*k);
+   this.nodes.forEach((n,i)=>{const q=this.snap[i];for(let c=0;c<3;c++){n.p[c]=q[0][c]+(n.p[c]-q[0][c])*e;n.r[c]=q[1][c]+wrap(n.r[c]-q[1][c])*e;n.s[c]=q[2][c]+(n.s[c]-q[2][c])*e;}});
+   if(k>=1)this.blend=0;}};
+ /* battle driver: reads the unit each frame and picks the clip */
+ Rig.prototype.drive=function(dt,u,n,isMe){dt=Math.min(dt,.1);
+  const x=n.p[0],z=n.p[2];if(this.lx!=null&&Math.hypot(x-this.lx,z-this.lz)>.004)this.mvT=.22;else this.mvT=Math.max(0,this.mvT-dt);this.lx=x;this.lz=z;const mv=this.mvT>0;
+  if(u.dead){if(this.cur!=='13'){this.play('13',{sp:1.5});}this.step(dt);return;}
+  if(this.cur==='13')this.play('01',{loop:1,blend:0});
+  const cn=u.castN||0;if(this.castN===null)this.castN=cn;
+  if(cn!==this.castN){this.castN=cn;const code=clipOf(this.cls,u.castId);this.play(code,{sp:code==='09'?1.35:1.55,act:1});}
+  const sw=u.swing||0;if(sw>this.sw+.05&&!(this.act&&this.cur!=='02'&&this.cur!=='11'&&!this.done)){this.play('02',{sp:1.9,act:1});}this.sw=sw;
+  this.hitCd=Math.max(0,this.hitCd-dt);if(this.hp!=null&&u.hp<this.hp-.5&&(!this.act||this.done)&&this.hitCd<=0){this.play('11',{sp:1.5,act:1});this.hitCd=2.4;}this.hp=u.hp;
+  if(this.act){this.actT+=dt;if(this.done||(mv&&this.actT>(this.cur==='09'?1.2:.5)))this.act=false;}
+  if(!this.act){const want=mv?'10':'01';if(this.cur!==want)this.play(want,{loop:1,sp:want==='10'?1.3:1});}
+  this.step(dt);};
+ /* skill id -> clip: each hero's 7 skills play clips 03..09 in order */
+ const ORDER={earth:['magma','gale','quake','tsunami','fault','sandstorm','erupt'],bio:['photo','pollen','antibody','venom','phago','bees','mitosis'],phys:['lever','pascal','volt','inertia','magpull','lens','storm'],
+  chem:['acid','foam','exo','ln2','polymer','electro','chain'],astro:['mdash','comet','eclipse','orbit','bhole','meteorS','nova'],eng:['repair','gear','solar','pulley','turret','circuit','mech']};
+ const clipOf=(cls,id)=>{const L=ORDER[cls]||[];const i=L.indexOf(id);if(i>=0)return '0'+(3+i);let h=0;for(const c of String(id||''))h=(h*31+c.charCodeAt(0))>>>0;return '0'+(3+h%6);};
+ /* ---------- voice + sound for each clip ---------- */
+ const AC={};let sfxOn=()=>true,vol=.9;
+ function say(cls,code,v){try{if(!sfxOn())return;const h=MAP[cls],P=D&&prep(h);if(!P||!P.K[code])return;const url='heroes/audio/'+h+'_'+P.K[code]+'.mp3';
+   let a=AC[url];if(!a){a=AC[url]=new Audio(url);a.preload='auto';}a.volume=vol*(v||1);a.currentTime=0;const pr=a.play();if(pr&&pr.catch)pr.catch(()=>{});}catch(e){}}
+ const hsh=s=>{let h=0;for(const c of String(s||''))h=(h*33+c.charCodeAt(0))>>>0;return h;};
+ function build(cls,look,ho){const h=MAP[cls];if(!h||st!==2)return null;const P=prep(h);if(!P)return null;const L=look||{};ho=ho|0;
+  const nodes=P.J.map((j,i)=>{const n=new N({p:j.p.slice(),r:j.r.slice(),s:j.s.slice()});j.G.forEach(G=>{n.add(new N({geo:gget(P,i,G,L,ho),em:G.e?.9:0,op:G.a<1?G.a:1}));});return n;});
+  P.J.forEach((j,i)=>{if(j.u>=0)nodes[j.u].add(nodes[i]);});const root=new N({s:[SC,SC,SC]});root.add(nodes[P.root]);return new Rig(P,nodes,root,cls);}
+ /* swap a battle hero's simple body for the rig (when the models are loaded) */
+ function attach(g,u,look){const cls=u.cls||(u.C&&u.C.id);if(!MAP[cls])return;
+  ready(()=>{if(g.rig||st!==2)return;const R=build(cls,look||u.look,u.ho!=null?u.ho:hsh(u.nm)%4);if(!R)return;g.rig=R;g.add(R.root);if(g.body)g.body.vis=false;if(g.w)g.w.vis=false;});}
+ const clipName=(cls,code)=>{const P=st===2&&prep(MAP[cls]);return P&&P.K[code]||null;};
+ return {MAP,ORDER,ready,load,build,attach,tint,say,clipOf,clipName,has:cls=>st===2&&!!MAP[cls],setSfx:f=>{sfxOn=f;},state:()=>st};
+})();
+/* gallery preview: one hero on a pedestal, drag to turn, play any clip */
+function heroRigScene(host,opt){
+ const s=new Scene(host,{bg:opt.bg||'#0e1530',fog:opt.bg||'#0e1530',fogN:10,fogF:26,low:opt.low});s.light=norm([.5,1,.9]);const ac=opt.c||'#ffc600';
+ s.add(new N({geo:geo(b=>{b.color('#1a2a5a').cyl(1.35,1.5,.32,24,{p:[0,-.16,0]});b.color(ac).cyl(1.36,1.36,.05,24,{p:[0,.02,0]});b.color('#3ee0ff').cyl(1.15,1.15,.02,24,{p:[0,.04,0]});})}));
+ s.add(new N({geo:geo(b=>{b.color(ac);for(let k=0;k<14;k++){const a=k/14*PI*2;b.sphere(.05,4,3,{p:[Math.cos(a)*1.25,.08,Math.sin(a)*1.25]});}}),em:.9}));
+ const m=new N({p:[0,.04,0]});s.add(m);let R=null,q=null;s.ry=opt.ry||.35;let drag=null,idle=9;
+ HEROX.ready(()=>{if(s.gone)return;R=HEROX.build(opt.cls,opt.look,opt.ho);if(R){R.root.s=[1,1,1];m.add(R.root);if(q){s.play(q);q=null;}}else m.add(sciN(opt.look));});
+ s.play=code=>{if(!R){q=code;return 0;}return R.play(code,{act:1,sp:1});};s.rig=()=>R;
+ s.cv.style.touchAction='pan-y';
+ s.cv.addEventListener('pointerdown',e=>{drag={x:e.clientX,r:s.ry};idle=0;try{s.cv.setPointerCapture(e.pointerId);}catch(_){}});
+ s.cv.addEventListener('pointermove',e=>{if(drag){s.ry=drag.r+(e.clientX-drag.x)*.012;idle=0;}});
+ const end=()=>{drag=null;};s.cv.addEventListener('pointerup',end);s.cv.addEventListener('pointercancel',end);
+ s.cam={p:[0,1.7,6.2],t:[0,1.15,0],fov:38};s.hfov=30;
+ s.tick=(dt,t)=>{idle+=dt;if(!drag&&idle>3)s.ry+=dt*.3;m.r[1]=s.ry;if(R){if(R.act&&R.done){R.play('01',{loop:1});}else if(!R.act&&R.cur!=='01')R.play('01',{loop:1});R.step(Math.min(dt,.1));}};
+ const d0=s.dispose;if(d0)s.dispose=function(){s.gone=1;return d0.apply(this,arguments);};
+ return s;
+}
+
+return {HEROX,heroRigScene,themeIsland,T3,engine:()=>{const s=Object.values(slots).find(x=>x);return s?(s.t3?'three':'classic'):(T3.use()?'three':'classic');},mount,unmount,get,supported,islandScene,rushScene,leverScene,bossScene,duelScene,baseScene,chestScene,raidScene,warScene,heroScene,medalScene,teacherIsles,capSprite,mobaScene,mobaScene2,mobaScene3,baseScene2,weaponGeo,hex};
 })();
 
 </script>
@@ -38567,7 +38701,7 @@ const STARTER=[
  {id:'g2',n:'Open a science capsule',d:'Winning stages gives capsules. Tap one in your 4 slots, unlock it, then open it for cards and coins.',go:'home',ok:()=>(S.gs&&S.gs.cap)>0,rw:{c:50}},
  {id:'g3',n:'Build your first lab building',d:'Tap LAB, then + Build. Answer the blueprint question to start building.',go:'base',ok:()=>Object.values(S.base.plots).some(p=>!isDeco(p.b)&&(p.lv>0||p.up)),rw:{c:60,p:2}},
  {id:'g4',n:'Win a 1 v 1 duel',d:'Tap CLASH, then 1 v 1 Duel. Answer faster and better than your rival.',go:'arena',ok:()=>S.arena.w>0,rw:{c:60}},
- {id:'g5',n:'Play a Siklab Clan Battle',d:'Tap CLAN BATTLE. Pick your scientist category, check your skills, then battle.',go:'hb',ok:()=>S.hb&&(S.hb.w+S.hb.l)>0,rw:{c:80,p:2}},
+ {id:'g5',n:'Play a Siklab Clan Battle',d:'Tap CLAN BATTLE. Pick your hero, check your skills, then battle.',go:'hb',ok:()=>S.hb&&(S.hb.w+S.hb.l)>0,rw:{c:80,p:2}},
  {id:'g6',n:'Finish a side quest',d:'Tap QUESTS. Side quests are small extra jobs between stages.',go:'quests',ok:()=>S.side&&S.side.n>0,rw:{c:50,p:2}},
  {id:'g7',n:'Fix a missed question',d:'Tap RECHARGE. Missed questions come back here so you can master them.',go:'review',ok:()=>(S.fixed||0)>0,rw:{c:50}},
  {id:'g8',n:'Upgrade your Lab to Lv 2',d:'In the LAB, tap Upgrade the Lab and pass the safety check.',go:'base',ok:()=>S.base.hq>=2,rw:{c:100,p:3}}
@@ -38578,13 +38712,13 @@ const TIPS={
  base:['Your Science Lab','Build buildings (each one needs a blueprint question), then upgrade them up to Lv 10. Tap ✥ Arrange to move anything anywhere. Lab activities are in Events: submit your work there.'],
  arena:['Clash','1 v 1 Duel: answer questions to hit your rival. Clan Clash: train troops by answering questions, then deploy them on rival labs. Clan Battle: the 3D hero battle.'],
  war:['Clan Clash','Preparation day: train troops (one per correct answer) and set defenders. Battle day: pick a troop, tap a building, answer the question, and watch your troop attack.'],
- hb:['Hero Battle setup','Pick your scientist category: Geologist, Biologist (melee), Physicist or Chemist (ranged). Each category has its own skills and weapons. Your lab buildings become your towers in battle. Skills level up during each match.'],
+ hb:['Hero Battle setup','Pick your hero: Geologist, Biologist or Astronomer (melee), Physicist, Chemist or Engineer (ranged). Each hero has its own skills, voice and weapons. Your lab buildings become your towers in battle. Skills level up during each match.'],
  moba:['How to fight','Left: drag the joystick to move. Right: ⚔ attacks, the colored buttons are skills (tap + to learn or upgrade them as you level up), 🏠 goes back to base. Gold buys items from the 🛒 shop. Your towers are your own lab buildings. Destroy the rival outer tower, then the inner tower, then the base turret, then their Lab HQ core.'],
  quests:['Quests','Main: the Adventure islands. Side quests: small jobs with small rewards. Daily: login gifts and missions. Getting Started shows what to try next.'],
  events:['Events','Your teacher can run limited-time events with special quests and rewards. Paste the event or class code your teacher shares.'],
  collection:['Collection','Cards come from capsules. Scientist sets give special rewards. Badges show what you have achieved; tap one to see it in 3D.'],
  store:['Store','Spend coins on power-ups, frames, lab coats and class perks your teacher allows. Coins never buy grades.'],
- hero:['Head Scientist','Change your look and coat, check your gear, and open Hero Battle to set skills, weapons and attributes.']
+ hero:['My Hero','Change your hero’s look, check your gear, and open Hero Battle to set skills, weapons and attributes.']
 };
 const GUIDE=[
  ['🎯','The goal','Learn General Science 11 by playing. Every game uses questions from your lessons. Coins, cards and power never change your real grades.'],
@@ -38618,7 +38752,7 @@ const BPOW={seesaw:['boulder','Lever Catapult','A giant lever launches boulders 
 MPOOL.forEach(m=>{if(m.id==='raid')m.t='Play a Clan Battle';});
 EVQ.raid='Play Clan Battles';
 TIPS.arena=['1 v 1','Hero Duel: a 3D one-on-one battle on the lab islands. Quiz Duel: answer questions faster and better than your rival to win.'];
-TIPS.hb=['Clan Battle setup','Pick your scientist category, weapon and skills. In Clan Battle your team fights from your own lab island: every building you built stands where you placed it and fires its science power. Upgrade your lab to make it stronger.'];
+TIPS.hb=['Clan Battle setup','Pick your hero, weapon and skills. In Clan Battle your team fights from your own lab island: every building you built stands where you placed it and fires its science power. Upgrade your lab to make it stronger.'];
 TIPS.moba=['How to fight','Drag the left joystick to move. Your hero attacks enemies in range by itself; tap an enemy to target it. Tap skills to cast them (tap + to rank them up as you level). Shop at the Science Stores in your base (🏠 takes you home). Destroy rival towers to clear their fog, then their Lab HQ!'];
 TIPS.base=['Your Science Lab','Your lab is also your Clan Battle island. Build, upgrade and arrange buildings: each one becomes a defense with a real science power, like the Wind Turbine blowing enemies back. Tap ✥ Arrange to place things anywhere.'];
 GUIDE.splice(0,GUIDE.length,
@@ -39295,7 +39429,7 @@ function lookPickers(lk,act){return '<div class="field"><label>Skin tone</label>
  '<div class="field"><label>Hair color</label><div class="swatches">'+HAIRC.map((c,i)=>'<button type="button" class="sw'+((lk.hc|0)===i?' on':'')+'" style="background:'+c+'" data-act="'+act+'" data-k="hc" data-v="'+i+'" aria-label="Hair color '+(i+1)+'" aria-pressed="'+((lk.hc|0)===i)+'"></button>').join('')+'</div></div>';}
 /* ---------- HUD ---------- */
 function hud(){
- return '<div class="hud"><button class="hero-chip" data-act="go" data-v="hero" aria-label="Your Head Scientist"><div class="lvl">'+lvRing()+'<div class="ava">'+portrait()+'</div><b>'+lv()+'</b></div><div class="hname" style="min-width:0">'+esc(S.hero.name)+'<small>'+(S.title||title())+' · 🔥'+S.streak.count+'</small><em class="hrank">'+((S.arena&&typeof ARANKS!=='undefined')?ARANKS[arank(S.arena.tr||0)].n:'')+'</em></div></button>'+
+ return '<div class="hud"><button class="hero-chip" data-act="go" data-v="hero" aria-label="Your hero"><div class="lvl">'+lvRing()+'<div class="ava">'+portrait()+'</div><b>'+lv()+'</b></div><div class="hname" style="min-width:0">'+esc(S.hero.name)+'<small>'+(S.title||title())+' · 🔥'+S.streak.count+'</small><em class="hrank">'+((S.arena&&typeof ARANKS!=='undefined')?ARANKS[arank(S.arena.tr||0)].n:'')+'</em></div></button>'+
  '<span class="res num">'+coinSVG+S.coins+'</span>'+energyChip()+'<button class="iconbtn" data-act="settings" data-gear="1" aria-label="Settings" title="Settings">'+GEARSVG+'</button></div>';
 }
 function topbar8(t,back){return '<div class="hud"><button class="iconbtn" data-act="go" data-v="'+(back||'home')+'" aria-label="Back"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button><div class="d outline ttl">'+t+'</div>'+(V.name==='map'?energyChip():'<span class="res num">'+coinSVG+S.coins+'</span>')+'<button class="iconbtn tutorbtn" data-act="openTutor" aria-label="Ask Siklab, your science sidekick">'+mascotSVG()+'</button></div>';}
@@ -39307,8 +39441,8 @@ function hubIcon8(k){
 function vTitle8(){
  if(!S.hero&&UI.creating){const ob=UI.ob||(UI.ob={name:'',look:{skin:1,hair:0,hc:0}});const lk=ob.look||(ob.look={skin:1,hair:0,hc:0});
   const prev=gfx3()?'<div class="s3d heroprev" id="s3h"></div>':'<div class="heroprev flat">'+portrait(lookOf({look:lk},{}))+'</div>';
-  return '<div class="pad" style="padding-top:18px"><div class="ptitle outline" style="font-size:24px">CREATE YOUR HEAD SCIENTIST</div><form class="panel" id="obform">'+prev+
-  '<div class="field"><label for="nick">Scientist name</label><input id="nick" maxlength="14" autocomplete="off" placeholder="e.g. Kidlat" value="'+esc(ob.name)+'"><span class="small muted">Use a nickname, not your real name. It shows on the leaderboard.</span></div>'+
+  return '<div class="pad" style="padding-top:18px"><div class="ptitle outline" style="font-size:24px">CREATE YOUR HERO</div><form class="panel" id="obform">'+prev+
+  '<div class="field"><label for="nick">Hero name</label><input id="nick" maxlength="14" autocomplete="off" placeholder="e.g. Kidlat" value="'+esc(ob.name)+'"><span class="small muted">Use a nickname, not your real name. It shows on the leaderboard.</span></div>'+
   lookPickers(lk,'obLook')+'<p class="small muted" style="margin:0">Unlock new lab coats, weapons, armor and gadgets as you play.</p><button class="gbtn green block" id="obgo" type="submit" '+(ob.name.trim()?'':'disabled')+'>Open my lab!</button></form></div>';}
  return '<div class="title">'+(gfx3()?'<div class="s3d bg3" id="s3h"></div>':'<div class="sun"></div>')+mascotSVG('bigmascot')+'<div><div class="logo">SIKLAB</div><div class="tagline outline" style="margin-top:14px">A GENERAL SCIENCE ADVENTURE</div></div><button class="tap outline" data-act="start">TAP TO PLAY</button><div class="small muted" style="position:relative">Prototype v8 · 4 islands · G11 General Science (SSHS)</div></div>';
 }
@@ -39332,9 +39466,9 @@ function attach3D8(){
  const host=$('s3h');if(!host||!gfx3()){S3D.unmount('main');return;}
  const low=S.settings.gfx==='low';let key,build;
  switch(V.name){
-  case 'title':if(UI.creating){const lk=lookOf({look:(UI.ob&&UI.ob.look)||{}},{});key='create'+JSON.stringify(lk);build=h=>S3D.heroScene(h,{low,look:lk,ry:(S3D.get('main')&&S3D.get('main').ry)||.35});}else{key='title';build=h=>S3D.islandScene(h,{mode:'orbit',low,r:20,h:8.5,fov:50,a0:2.2});}break;
+  case 'title':if(UI.creating){const lk=lookOf({look:(UI.ob&&UI.ob.look)||{}},{});const oc=(UI.ob&&UI.ob.cls)||'bio';key='create'+oc+JSON.stringify(lk);build=h=>S3D.heroScene(h,{low,look:lk,cls:oc,ry:(S3D.get('main')&&S3D.get('main').ry)||.35});}else{key='title';build=h=>S3D.islandScene(h,{mode:'orbit',low,r:20,h:8.5,fov:50,a0:2.2});}break;
   case 'home':{const I=islById(curIsl());const lk=myLook();key='hub'+I.id+JSON.stringify(lk);build=h=>S3D.islandScene(h,{mode:'orbit',low,r:23,h:11,fov:36,pal:I.pal,isl:I.id,look:lk});break;}
-  case 'hero':{const lk=myLook();key='hero'+JSON.stringify(lk);build=h=>S3D.heroScene(h,{low,look:lk,ry:(S3D.get('main')&&S3D.get('main').ry)||.35,zm:(S3D.get('main')&&S3D.get('main').zm)||1});break;}
+  case 'hero':{const lk=myLook(),hc=hxCur();key='hero'+hc+hxOut(hc)+JSON.stringify(lk);build=h=>S3D.heroScene(h,{low,look:lk,cls:hc,ho:hxOut(hc),ry:(S3D.get('main')&&S3D.get('main').ry)||.35,zm:(S3D.get('main')&&S3D.get('main').zm)||1});break;}
   case 'map':{const I=islById(curIsl());const nd=mapNodes(I.id);key='map:'+I.id+nd.map(n=>n.state+n.stars+(n.current?1:0)).join('|');build=h=>S3D.islandScene(h,{mode:'map',low,nodes:nd,pal:I.pal,isl:I.id,token:'<span class="tokin">'+portrait()+'</span>'});break;}
   case 'rush':key='rush'+R.st.id;build=h=>S3D.rushScene(h,{low,bins:R.bins.map(b=>b.c)});break;
   case 'lever':key='lever'+L.ch+'-'+L.run;build=h=>{const s=S3D.leverScene(h,{low,mass:LEVER[L.ch].mass,f:L.f,ava:'',look:myLook()});bindLever3(s);return s;};break;
@@ -39711,7 +39845,7 @@ function vHero8(){const tab=UI.htab||'look';const lk=S.hero.look;const totalStar
  else if(tab==='coats')body='<div class="coatgrid">'+SKINS.map(coatTile).join('')+'</div>';
  else if(tab==='gear')body=gearSlots()+'<div class="panel plain powpanel"><div class="pp-top"><div><small>WAR POWER</small><b class="num">⚔ '+warPower()+'</b></div><button class="gbtn sm" data-act="armory">Armory</button></div>'+statChips()+'</div>';
  else body='<div class="stats"><div class="stat"><small>Total XP</small><b class="num">'+S.xp+'</b></div><div class="stat"><small>Stars</small><b class="num">'+totalStars+'/'+STAGES.length*3+'</b></div><div class="stat"><small>Cards</small><b class="num">'+CARDS.filter(c=>owned(c.id)).length+'/'+CARDS.length+'</b></div><div class="stat"><small>Arena</small><b class="num">'+S.arena.tr+' 🏆</b></div><div class="stat"><small>Correct answers</small><b class="num">'+right+'</b></div><div class="stat"><small>Played today</small><b class="num">'+playMin()+' min</b></div></div>';
- return topbar('HEAD SCIENTIST')+'<div class="pad"><div class="panel" style="align-items:center;text-align:center;gap:8px">'+prev+'<div class="d outline" style="font-size:28px">'+esc(S.hero.name)+'</div>'+(S.title?'<span class="titlechip">'+S.title.toUpperCase()+'</span>':'')+'<div class="d" style="color:var(--trim)">LEVEL '+lv()+' · '+title().toUpperCase()+'</div><div style="width:100%"><div class="pbar" style="height:14px"><i style="width:'+((S.xp%XP_PER_LV)/XP_PER_LV*100)+'%"></i></div><div class="small muted num" style="margin-top:4px">'+(S.xp%XP_PER_LV)+' / '+XP_PER_LV+' XP to level '+(lv()+1)+'</div></div></div>'+
+ return topbar('MY HERO')+'<div class="pad"><div class="panel" style="align-items:center;text-align:center;gap:8px">'+prev+'<div class="d outline" style="font-size:28px">'+esc(S.hero.name)+'</div>'+(S.title?'<span class="titlechip">'+S.title.toUpperCase()+'</span>':'')+'<div class="d" style="color:var(--trim)">LEVEL '+lv()+' · '+title().toUpperCase()+'</div><div style="width:100%"><div class="pbar" style="height:14px"><i style="width:'+((S.xp%XP_PER_LV)/XP_PER_LV*100)+'%"></i></div><div class="small muted num" style="margin-top:4px">'+(S.xp%XP_PER_LV)+' / '+XP_PER_LV+' XP to level '+(lv()+1)+'</div></div></div>'+
  '<div class="tabs" role="group" aria-label="Head Scientist"><button data-act="htab" data-t="look" aria-pressed="'+(tab==='look')+'">Look</button><button data-act="htab" data-t="coats" aria-pressed="'+(tab==='coats')+'">Coats</button><button data-act="htab" data-t="gear" aria-pressed="'+(tab==='gear')+'">Gear</button><button data-act="htab" data-t="stats" aria-pressed="'+(tab==='stats')+'">Stats</button></div>'+body+
  (S.setClaimed?'<button class="gbtn sm" data-act="cert">View my Siklab Scholar certificate</button>':'')+
  '<button class="toggle" data-act="tog" data-k="music"><span>Music</span><span>'+(S.settings.music?'ON':'OFF')+'</span></button><button class="toggle" data-act="tog" data-k="sfx"><span>Sound effects</span><span>'+(S.settings.sfx?'ON':'OFF')+'</span></button><button class="toggle" data-act="gfx"><span>Graphics</span><span>'+gfxLabel()+'</span></button>'+
@@ -40219,8 +40353,8 @@ Object.assign(ART,{
 });
 /* ===================== v10 · TITLE HEADING ===================== */
 function vTitle19(){let h=vTitle9();
- if(!S.hero&&UI.creating)return h.replace('<div class="ptitle outline" style="font-size:24px">CREATE YOUR HEAD SCIENTIST</div>',schoolHead('sm')+'<div class="ptitle outline" style="font-size:24px">CREATE YOUR HEAD SCIENTIST</div>');
- return h.replace(schoolStrip('tstrip'),'').replace('<div class="logowrap">',schoolHead()+'<div class="logowrap">').replace('Prototype v9','v3.0.0');}
+ if(!S.hero&&UI.creating)return h.replace('<div class="ptitle outline" style="font-size:24px">CREATE YOUR HERO</div>',schoolHead('sm')+'<div class="ptitle outline" style="font-size:24px">CREATE YOUR HERO</div>');
+ return h.replace(schoolStrip('tstrip'),'').replace('<div class="logowrap">',schoolHead()+'<div class="logowrap">').replace('Prototype v9','v3.1.0');}
 function vHome10(){let h=vHome9().replace(schoolStrip('lob'),'');const t=S.hb.tr;
  return h.replace('<div class="ltiles">','<div class="ltiles three">').replace('<button class="ltile base"','<button class="ltile sd" data-act="go" data-v="hb"><span class="li sdi">⚔️</span><span><b>CLAN BATTLE</b><small>Hero battle · '+t+' 🏆</small></span></button><button class="ltile base"');}
 /* ===================== v10 · SCIENCE CAPSULES ===================== */
@@ -40245,7 +40379,7 @@ function rollConcept(rareP){const op=CARDS.filter(c=>(c.isl==='phys'||islOpen(c.
  const x=Math.random();const r=rareP>=.55&&x<.08?'epic':x<rareP?'rare':'common';let pool=op.filter(c=>c.t==='con'&&c.r===r);if(!pool.length)pool=op.filter(c=>c.t==='con'&&c.r==='common');
  const nw=pool.filter(c=>!(S.cards[c.id]&&S.cards[c.id].count));if(nw.length&&Math.random()<.6)pool=nw;return pool[rnd(0,pool.length-1)].id;}
 /* ===================== v10 · HERO SKILLS, ITEMS, ATTRIBUTES ===================== */
-const skById=id=>SKILLS.find(s=>s.id===id),itById=id=>BITEMS.find(s=>s.id===id);
+const skById=id=>SKILLS.find(s=>s.id===id)||(OLDSK||[]).find(s=>s.id===id),itById=id=>BITEMS.find(s=>s.id===id);
 const skLv=id=>Math.min(5,(S.hb.skills[id]||0));
 function researchPts(){return Object.values(S.labx||{}).reduce((a,x)=>a+(x.st||0),0);}
 function attrTotal(){return 3+Math.max(0,lv()-1)*2+researchPts();}
@@ -40361,7 +40495,7 @@ function vTeacher32(){const h=vTeacher9();const i=h.indexOf('<div class="panel p
 function warModal10(m){
  switch(m.t){
  case 'skill':{const sk=skById(m.id);const l=skLv(sk.id);sfx(sk.r==='legendary'||sk.r==='epic'?'r_epic':'r_rare');
-  return '<div class="ptitle outline">'+(m.isNew?'NEW SKILL!':'SKILL LEVEL UP!')+'</div><div class="small muted" style="text-align:center;font-weight:700">'+esc(m.src||'')+'</div><div class="skbig">'+skillArt(sk)+'</div><div class="d" style="text-align:center;font-size:24px">'+sk.n+'</div><div class="small" style="text-align:center;color:'+ELC[sk.el]+';font-weight:700">'+ISL[sk.el].s.toUpperCase()+' · '+RAR[sk.r].n.toUpperCase()+(sk.ult?' · ULTIMATE':'')+' · LV '+l+'</div><p style="margin:0;text-align:center">'+sk.d+'</p><button class="gbtn blue block" data-act="toHB">See my skills</button><button class="gbtn green block" data-act="qok">Nice!</button>';}
+  return '<div class="ptitle outline">'+(m.isNew?'NEW SKILL!':'SKILL LEVEL UP!')+'</div><div class="small muted" style="text-align:center;font-weight:700">'+esc(m.src||'')+'</div><div class="skbig">'+skillArt(sk)+'</div><div class="d" style="text-align:center;font-size:24px">'+sk.n+'</div><div class="small" style="text-align:center;color:'+ELC[sk.el]+';font-weight:700">'+(HXD[sk.el]?HXD[sk.el].n:ISL[sk.el].s).toUpperCase()+' · '+RAR[sk.r].n.toUpperCase()+(sk.ult?' · ULTIMATE':'')+' · LV '+l+'</div><p style="margin:0;text-align:center">'+sk.d+'</p><button class="gbtn blue block" data-act="toHB">See my skills</button><button class="gbtn green block" data-act="qok">Nice!</button>';}
  case 'item':{const it=itById(m.id);sfx('r_rare');return '<div class="ptitle outline">ITEM FOUND!</div><div class="skbig"><span class="ibig big" style="border-color:'+RAR[it.r].c+'">'+it.e+'</span></div><div class="d" style="text-align:center;font-size:24px">'+it.n+' · Lv'+S.hb.items[it.id]+'</div><p style="margin:0;text-align:center">'+itemTxt(it)+'</p><button class="gbtn green block" data-act="qok">Nice!</button>';}
  case 'slot':{const s=S.slots[m.i];let h=warModal9(m);if(s)h=h.replace(chestSVG(s.tier),capArt(s.tier,true));return h;}
  case 'labx':{const L=LABX.filter(x=>x.isl==='phys'||islOpen(x.isl));
@@ -40492,7 +40626,7 @@ const BSTR=[['tower','top',150,560,'outer'],['tower','top',150,980,'inner'],['to
 const SWAPL={top:'bot',bot:'top',mid:'mid',base:'base'};
 const CAMPS=[[420,880,0],[900,1220,0],[1180,720,1],[700,380,1]],GOLEM=[560,560],FOUNT=[[60,1540],[1540,60]],RUNES=[[380,380],[1220,1220]];
 const D2=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
-function mHero(side,o){const C=CLASSES.find(c=>c.id===o.cls),W=wpOf(o.wpn);const sp=FOUNT[side];
+function mHero(side,o){const C=CLASSES.find(c=>c.id===o.cls)||CLASSES[1],W=wpOf(o.wpn);const sp=FOUNT[side];
  const h=mbUnit(Object.assign({side,kind:'hero',r:20,x:sp[0]+(side?-40:40)+rnd(-25,25),y:sp[1]+(side?40:-40)+rnd(-25,25),C,W,wl:o.wl||1,wtype:W.t,wc:W.c1,melee:!!C.melee,lv:1,xp:0,gold:300,items:[],pts:1,kda:[0,0,0],hitBy:{},swing:0,cast:0,max:0,manaMax:0,fx:0,fy:side?1:-1},o));
  h.sk=o.skills.map(id=>id?{id,s:skById(id),cl:1,r:0,cd:0}:null);heroCalc(h);h.hp=h.max;h.mana=h.manaMax;
  if(!o.me)aiLearn(h);return h;}
@@ -40684,7 +40818,7 @@ function loadLo(){const c=S.hb.cls;let L=S.hb.lo[c];if(!L){const own=SKILLS.filt
 const fitW=(w,C)=>!!w&&(C||clsOf()).w.includes(w.t);
 function fixWpn(){const C=clsOf();if(fitW(wpOf(S.hb.wpn),C))return;const f=WEAPONS.filter(w=>S.hb.weapons[w.id]&&fitW(w,C)).sort((a,b)=>TIERO.indexOf(b.r)-TIERO.indexOf(a.r))[0];if(f){S.hb.wpn=f.id;return;}const b=WEAPONS.find(w=>w.r==='common'&&fitW(w,C));S.hb.weapons[b.id]=1;S.hb.wpn=b.id;}
 function recCls(){const P=S.hb.pts;const sc={earth:P.hp+P.def,bio:P.atk+P.hp*.5,phys:P.spd+P.atk*.5,chem:P.sta*1.2};let b='bio',v=-1;Object.keys(sc).forEach(k=>{if(sc[k]>v){v=sc[k];b=k;}});return v>0?b:null;}
-function skillDrop(ch,src){hbInit();if(Math.random()>ch)return null;const r=tierRoll();const cur=S.hb.cls;const fromCur=Math.random()<.6;
+function skillDrop30(ch,src){hbInit();if(Math.random()>ch)return null;const r=tierRoll();const cur=S.hb.cls;const fromCur=Math.random()<.6;
  let pool=SKILLS.filter(s=>s.r===r&&(fromCur?s.el===cur:(s.el==='phys'||islOpen(s.el))));if(!pool.length)pool=SKILLS.filter(s=>s.r===r);
  const nw=pool.filter(s=>!S.hb.skills[s.id]);if(nw.length&&Math.random()<.85)pool=nw;const sk=pool[rnd(0,pool.length-1)];const isNew=!S.hb.skills[sk.id];let conv=null;
  if(isNew){S.hb.skills[sk.id]=1;if(sk.el===cur){if(!sk.ult){const e=S.hb.eq.indexOf(null);if(e>=0)S.hb.eq[e]=sk.id;}else if(!S.hb.ult){S.hb.ult=sk.id;S.hb.lo[cur].ult=sk.id;}}}
@@ -40726,19 +40860,19 @@ function vHB22(){hbInit();const tab=UI.hbt||'class';const C=clsOf(),W=wpOf(S.hb.
   '<div class="chipbar">'+['all'].concat(TIERO).map(t=>'<button data-act="stf" data-t="'+t+'" aria-pressed="'+(tf===t)+'"'+(t!=='all'?' style="color:'+TIERC[t]+'"':'')+'>'+(t==='all'?'All tiers':TIERN[t])+'</button>').join('')+'</div>'+
   (vc!==S.hb.cls?'<div class="small" style="text-align:center;color:#ffe27a;font-weight:700">Viewing '+VC.n+' skills. Switch to the '+VC.n+' category to equip them.</div>':'')+
   '<div class="sklist">'+SKILLS.filter(sk=>sk.el===vc&&(tf==='all'||sk.r===tf)).sort((a,b)=>(b.ult?1:0)-(a.ult?1:0)||TIERO.indexOf(b.r)-TIERO.indexOf(a.r)).map(sk=>{const n=S.hb.skills[sk.id],on=S.hb.eq.includes(sk.id)||S.hb.ult===sk.id;
-   return '<div class="skrow'+(n?'':' lk')+(sk.r==='mythic'?' mythrow':'')+'">'+skillArt(sk,!!n)+'<div class="skt"><b>'+(n?sk.n:'???')+'</b><small style="color:'+TIERC[sk.r]+';font-weight:700">'+TIERN[sk.r]+' · '+CATK[sk.k]+(sk.ult?' · Ultimate':'')+'</small><small>'+(n?sk.d:skLockTxt(sk))+'</small>'+(n?'<small class="muted">Cooldown '+sk.cd+'s · mana '+sk.sp+'</small>':'')+'</div>'+(n?(on?'<span class="small" style="color:var(--good);font-weight:700">On</span>':vc===S.hb.cls?'<button class="gbtn sm" data-act="skOn" data-id="'+sk.id+'">Equip</button>':'<span class="small muted">Owned</span>'):'<span class="small muted">🔒</span>')+'</div>';}).join('')+'</div>';}
+   return '<div class="skrow'+(n?'':' lk')+(sk.r==='mythic'?' mythrow':'')+'">'+skillArt(sk,!!n)+'<div class="skt"><b>'+(n||sk.ulv!=null?sk.n:'???')+'</b><small style="color:'+TIERC[sk.r]+';font-weight:700">'+TIERN[sk.r]+' · '+CATK[sk.k]+(sk.ult?' · Ultimate':'')+'</small><small>'+(n?sk.d:skLockTxt(sk))+'</small>'+(n?'<small class="muted">Cooldown '+sk.cd+'s · mana '+sk.sp+'</small>':'')+'</div>'+(n?(on?'<span class="small" style="color:var(--good);font-weight:700">On</span>':vc===S.hb.cls?'<button class="gbtn sm" data-act="skOn" data-id="'+sk.id+'">Equip</button>':'<span class="small muted">Owned</span>'):'<span class="small muted">🔒</span>')+'</div>';}).join('')+'</div>';}
  else if(tab==='weapon'){const f=UI.wf||'all';
   body=(W?'<div class="panel plain wcur">'+weaponArt(W)+'<div><b>'+W.n+' · Lv'+(S.hb.weapons[W.id]||1)+'</b><small style="color:'+TIERC[W.r]+';font-weight:700">'+TIERN[W.r].toUpperCase()+' '+WTYPE[W.t].n.toUpperCase()+'</small><small>'+wTxt(W)+'</small></div></div>':'')+
   '<div class="small muted" style="text-align:center">'+C.e+' '+C.n+'s use: <b>'+C.w.map(t=>WTYPE[t].n).join(' and ')+'</b></div>'+
   '<div class="chipbar">'+['all'].concat(TIERO).map(t=>'<button data-act="wf" data-t="'+t+'" aria-pressed="'+(f===t)+'"'+(t!=='all'?' style="color:'+TIERC[t]+'"':'')+'>'+(t==='all'?'All':TIERN[t])+'</button>').join('')+'</div>'+
   '<div class="sklist">'+WEAPONS.filter(w=>f==='all'||w.r===f).sort((a,b)=>fitW(b,C)-fitW(a,C)).map(w=>{const l=S.hb.weapons[w.id]||0,fit=fitW(w,C),on=S.hb.wpn===w.id;const who=CLASSES.filter(c=>c.w.includes(w.t)).map(c=>c.n).join(' & ');
    return '<div class="skrow'+(l?'':' lk')+'">'+weaponArt(w)+'<div class="skt"><b>'+w.n+(l?' · Lv'+l:'')+'</b><small style="color:'+TIERC[w.r]+';font-weight:700">'+TIERN[w.r]+' · '+WTYPE[w.t].n+' · for '+who+'</small><small>'+wTxt(w)+'</small></div><div class="ia">'+
-   (l?(on?'<span class="small" style="color:var(--good);font-weight:700">On</span>':fit?'<button class="gbtn green sm" data-act="wEq" data-id="'+w.id+'">Equip</button>':'<span class="small muted">Other category</span>'):w.c?'<button class="gbtn sm" data-act="wBuy" data-id="'+w.id+'" '+(S.coins<w.c||(S.parts||0)<(w.p||0)?'disabled':'')+'>'+coinSVG+w.c+(w.p?' 🔩'+w.p:'')+'</button>':'<span class="small" style="color:'+TIERC[w.r]+';font-weight:700">Drop only</span>')+'</div></div>';}).join('')+'</div><p class="note">Legendary and Mythic weapons only drop from battles, stages and quests. Duplicate weapons level a weapon up (max Lv 5).</p>';}
+   (l?(on?'<span class="small" style="color:var(--good);font-weight:700">On</span>':fit?'<button class="gbtn green sm" data-act="wEq" data-id="'+w.id+'">Equip</button>':'<span class="small muted">Other hero</span>'):w.c?'<button class="gbtn sm" data-act="wBuy" data-id="'+w.id+'" '+(S.coins<w.c||(S.parts||0)<(w.p||0)?'disabled':'')+'>'+coinSVG+w.c+(w.p?' 🔩'+w.p:'')+'</button>':'<span class="small" style="color:'+TIERC[w.r]+';font-weight:700">Drop only</span>')+'</div></div>';}).join('')+'</div><p class="note">Legendary and Mythic weapons only drop from battles, stages and quests. Duplicate weapons level a weapon up (max Lv 5).</p>';}
  else{UI.hbt=tab;let h=vHB10();const i=h.indexOf('<div class="tabs"');const j=h.indexOf('</div>',i)+6;body=h.slice(j,h.lastIndexOf('</div>'));}
  return topbar('HERO BATTLE')+'<div class="pad">'+head+tabs+body+'</div>';}
 function warModal13(m){if(m.t==='skill'){const sk=skById(m.id);sfx(TIERO.indexOf(sk.r)>=3?'r_legendary':TIERO.indexOf(sk.r)>=2?'r_epic':'r_rare');const C=CLASSES.find(c=>c.id===sk.el);
   return '<div class="ptitle outline">'+(m.isNew?'NEW SKILL!':'ALREADY KNOWN')+'</div><div class="small muted" style="text-align:center;font-weight:700">'+esc(m.src||'')+'</div><div class="skbig'+(sk.r==='mythic'?' myth':'')+'">'+skillArt(sk)+'</div><div class="d" style="text-align:center;font-size:24px">'+sk.n+'</div><div class="small" style="text-align:center;color:'+TIERC[sk.r]+';font-weight:700">'+C.e+' '+C.n.toUpperCase()+' · '+TIERN[sk.r].toUpperCase()+' · '+CATK[sk.k].toUpperCase()+(sk.ult?' · ULTIMATE':'')+'</div><p style="margin:0;text-align:center">'+sk.d+'</p>'+
-  (m.conv?'<div class="small" style="text-align:center;color:var(--good);font-weight:700">You already know this skill, so it became +'+m.conv.c+' coins and +'+m.conv.p+' 🔩.</div>':sk.el!==S.hb.cls?'<div class="small muted" style="text-align:center">This is a '+C.n+' skill. Switch to the '+C.n+' category to use it.</div>':'')+'<button class="gbtn blue block" data-act="toHB">See my skills</button><button class="gbtn green block" data-act="qok">Nice!</button>';}
+  (m.conv?'<div class="small" style="text-align:center;color:var(--good);font-weight:700">You already know this skill, so it became +'+m.conv.c+' coins and +'+m.conv.p+' 🔩.</div>':sk.el!==S.hb.cls?'<div class="small muted" style="text-align:center">This is a '+C.n+' skill. Switch to the '+C.n+' hero to use it.</div>':'')+'<button class="gbtn blue block" data-act="toHB">See my skills</button><button class="gbtn green block" data-act="qok">Nice!</button>';}
  return warModal12(m);}
 Object.assign(A,{
  hbCls:d=>{if(!CLASSES.find(c=>c.id===d.id))return;S.hb.lo[S.hb.cls]={eq:S.hb.eq,ult:S.hb.ult};S.hb.cls=d.id;UI.skc=null;loadLo();fixWpn();save();sfx('good');render();},
@@ -40746,7 +40880,7 @@ Object.assign(A,{
  skOn:d=>{const sk=skById(d.id);if(!sk||!S.hb.skills[sk.id]||sk.el!==S.hb.cls)return;if(sk.ult)S.hb.ult=sk.id;else{const i=S.hb.eq.indexOf(null);if(i<0){toast('All 3 skill slots are full. Tap a slot to remove one.');return;}S.hb.eq[i]=sk.id;}S.hb.lo[S.hb.cls]={eq:S.hb.eq,ult:S.hb.ult};save();sfx('good');render();},
  skOff:d=>{if(d.i==='u')S.hb.ult=null;else S.hb.eq[+d.i]=null;S.hb.lo[S.hb.cls]={eq:S.hb.eq,ult:S.hb.ult};save();sfx('tap');render();},
  toHB:()=>{queue.shift();$('layer').innerHTML='';UI.hbt='skills';go('hb');},
- wEq:d=>{const w=wpOf(d.id);if(!w||!S.hb.weapons[w.id])return;if(!fitW(w)){toast('This weapon is for another scientist category');return;}S.hb.wpn=w.id;save();sfx('good');render();},
+ wEq:d=>{const w=wpOf(d.id);if(!w||!S.hb.weapons[w.id])return;if(!fitW(w)){toast('This weapon is for another hero');return;}S.hb.wpn=w.id;save();sfx('good');render();},
  wBuy:d=>{const w=wpOf(d.id);if(!w||!w.c||S.hb.weapons[w.id]||S.coins<w.c||(S.parts||0)<(w.p||0))return;S.coins-=w.c;S.parts=(S.parts||0)-(w.p||0);S.hb.weapons[w.id]=1;if(fitW(w))S.hb.wpn=w.id;save();sfx('build');toast(w.n+' crafted!');render();}
 });
 
@@ -40792,12 +40926,12 @@ function startShowdown22(mode){hbInit();if(!canPlay()||!spend(1))return;mode=mod
  const own=SKILLS.filter(s=>s.el===C.id&&S.hb.skills[s.id]&&!s.ult).map(s=>s.id);const eq=S.hb.eq.slice();own.forEach(id=>{if(!eq.includes(id)){const i=eq.indexOf(null);if(i>=0)eq[i]=id;}});
  const rl=Math.max(1,Math.min(10,S.base.hq+rnd(-1,1)));const rival=genEnemy(rl,'Rival','');
  MB={uid:0,U:[],t:0,mode,spawnT:5,wave:0,runeT:30,pick:[],fx:[],nums:[],state:'play',joy:null,kills:[0,0],run:Date.now(),lanes:pickLanes(mode),runes:0,clan:clanName(),rival:CLANN[rnd(0,CLANN.length-1)]+' Clan',obs:[],decos:[],home:[homeW(0),homeW(1)],rlab:rl};
- const me=mHero(0,{me:true,nm:S.hero.name,cls:C.id,wpn:W.id,wl:S.hb.weapons[W.id]||1,skills:eq.concat(S.hb.ult),look:myLook(),kit:kitBonus(),pow:1,role:'mid'});me.uid=++MB.uid;MB.me=me;MB.U.push(me);
- const rS=c=>shuffle(SKILLS.filter(s=>s.el===c&&!s.ult&&s.r!=='mythic')).slice(0,3).map(s=>s.id).concat([SKILLS.find(s=>s.el===c&&s.ult&&s.r!=='mythic').id]);
+ const me=mHero(0,{me:true,nm:S.hero.name,cls:C.id,wpn:W.id,wl:S.hb.weapons[W.id]||1,skills:eq.concat(S.hb.ult),look:myLook(),ho:hxOut(C.id),kit:kitBonus(),pow:1,role:'mid'});me.uid=++MB.uid;MB.me=me;MB.U.push(me);
+ const rS=c=>shuffle(SKILLS.filter(s=>s.el===c&&!s.ult)).slice(0,3).map(s=>s.id).concat([(SKILLS.find(s=>s.el===c&&s.ult)||{}).id||null]);
  const rW=c=>{const Cc=CLASSES.find(x=>x.id===c);const L=WEAPONS.filter(w=>fitW(w,Cc)&&TIERO.indexOf(w.r)<=Math.min(3,1+Math.floor(S.hb.tr/250)));return L[rnd(0,L.length-1)].id;};
- const rC=()=>CLASSES[rnd(0,3)].id;
- if(five){clanMates().slice(0,tn-1).forEach((m,i)=>{const c=['earth','bio','phys','chem'][i];MB.U.push(mHero(0,{nm:m.n,cls:c,wpn:rW(c),skills:rS(c),look:lookFor(m.n),pow:.9+Math.random()*.1,role:['top','jungle','bot','mid'][i],uid:++MB.uid}));});
-  shuffle(ENAMES).slice(0,tn).forEach((n,i)=>{const c=i<4?['earth','bio','phys','chem'][i]:rC();MB.U.push(mHero(1,{nm:n,cls:c,wpn:rW(c),skills:rS(c),look:lookFor(n),pow:pw+Math.random()*.06,role:['top','jungle','bot','mid','bot'][i],uid:++MB.uid}));});me.role='bot';}
+ const rC=()=>CLASSES[rnd(0,CLASSES.length-1)].id;const HP0=shuffle(CLASSES.map(x=>x.id).filter(x=>x!==C.id)),HP1=shuffle(CLASSES.map(x=>x.id));
+ if(five){clanMates().slice(0,tn-1).forEach((m,i)=>{const c=HP0[i%HP0.length];MB.U.push(mHero(0,{nm:m.n,cls:c,wpn:rW(c),skills:rS(c),look:lookFor(m.n),pow:.9+Math.random()*.1,role:['top','jungle','bot','mid'][i],uid:++MB.uid}));});
+  shuffle(ENAMES).slice(0,tn).forEach((n,i)=>{const c=i<HP1.length?HP1[i]:rC();MB.U.push(mHero(1,{nm:n,cls:c,wpn:rW(c),skills:rS(c),look:lookFor(n),pow:pw+Math.random()*.06,role:['top','jungle','bot','mid','bot'][i],uid:++MB.uid}));});me.role='bot';}
  else{const n=ENAMES[rnd(0,ENAMES.length-1)],c=rC();MB.U.push(mHero(1,{nm:n,cls:c,wpn:rW(c),skills:rS(c),look:lookFor(n),pow:pw+.05,role:'mid',uid:++MB.uid}));}
  MB.U.forEach(u=>{if(!u.uid)u.uid=++MB.uid;if(u.kind==='hero'){const h=MB.home[u.side];u.x=h[0]+rnd(-60,60);u.y=h[1]+rnd(-60,60);}});
  mkIsland(0,S.base.plots,S.base.hq,themeOpt().roof);mkIsland(1,rival.plots,rl,null);
@@ -40912,8 +41046,9 @@ const KSND={stun:'clang',bolt:'zap',dot:'splash',nova:'boom',slow:'wind',push:'w
 function voiceSay(txt){if(S.settings.voice===false)return;try{if(!('speechSynthesis' in window))return;const u=new SpeechSynthesisUtterance(txt+'!');u.rate=1.08;u.pitch=1.15;u.volume=1;const vs=speechSynthesis.getVoices();const en=vs.find(v=>/^en[-_]/i.test(v.lang));if(en)u.voice=en;speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
 function mCast(u,k){if(u.studying)return false;const ok=mCast12(u,k);if(!ok)return ok;const s=k.s;const near=MB.me&&Math.hypot(u.x-MB.me.x,u.y-MB.me.y)<1000;
  MB.fx.push({k:'ring',x:u.x,y:u.y,r:s.ult?110:70,c:ELC[s.el],t:0,d:.45,fill:1});
- if(near){snd(KSND[s.k]||'magic',u.x,u.y);if(s.ult)snd('boom',u.x,u.y,.6);}
- if(u===MB.me){voiceSay(s.n);mNum(u.x,u.y-60,s.e+' '+s.n.toUpperCase()+'!','#ffe27a',true);}else if(near&&s.ult)mNum(u.x,u.y-60,s.e+' '+s.n,u.side?'#ff8fa3':'#7fd0ff',true);
+ u.castId=s.id;u.castN=(u.castN||0)+1;const hxv=u===MB.me&&s.clip&&HXD[u.C.id];if(hxv)hxSay(u.C.id,s.clip);
+ if(near&&!hxv){snd(KSND[s.k]||'magic',u.x,u.y);if(s.ult)snd('boom',u.x,u.y,.6);}
+ if(u===MB.me){if(!hxv)voiceSay(s.n);mNum(u.x,u.y-60,s.e+' '+s.n.toUpperCase()+'!','#ffe27a',true);}else if(near&&s.ult)mNum(u.x,u.y-60,s.e+' '+s.n,u.side?'#ff8fa3':'#7fd0ff',true);
  return ok;}
 function mAttack(u,t,dt){const before=u.atkT;const r=mAttack12(u,t,dt);if(before<=0&&u.atkT>0&&MB.me){
  if(u.kind==='hero')snd(u.melee?'swing':u.wtype==='bow'?'twang':u.wtype==='staff'?'magic':'pew',u.x,u.y,u===MB.me?1:.5);
@@ -41089,7 +41224,7 @@ function tIslesHTML(){const L=ISLANDS.slice(0,4);return '<div class="tisles" ari
  '<div class="s3d tisle3" id="s3ti"></div><div class="tisle2" aria-hidden="true">'+L.map(I=>'<i class="'+(islOpen(I.id)?'on':'')+'" style="--c:'+I.c+'"></i>').join('')+'</div>'+
  '<div class="tislecap">'+L.map(I=>'<span class="'+(islOpen(I.id)?'on':'')+'"><b>Q'+I.q+'</b>'+esc(I.n.replace(/^Isla /,''))+'<small>'+(islOpen(I.id)?'Open':'Closed')+'</small></span>').join('')+'</div>'+
  '<div class="tislenote">Opening a quarter raises its island for your class</div></div>';}
-function attach3D(){if(V.name!=='teacher')return attach3D16();
+function attach3D30(){if(V.name!=='teacher')return attach3D16();
  try{const pan=[...document.querySelectorAll('#view .panel')].find(p=>{const h=p.querySelector('.shead');return h&&/^QUARTERS/i.test(h.textContent.trim());});
   if(!pan){S3D.unmount('main');return;}
   if(!pan.querySelector('.tisles')){const h=pan.querySelector('.shead');h.insertAdjacentHTML('afterend',tIslesHTML());}
@@ -41633,11 +41768,11 @@ function skReqParts(id){const r=SKU[id];if(!r)return null;const w=(S.hb&&S.hb.w)
  if(r.w)out.push([r.w+' Clan Battle win'+(r.w>1?'s':''),w>=r.w,Math.min(w,r.w)+'/'+r.w]);
  if(r.m)out.push(['Clear '+r.m+' Adventure stages',mqDone()>=r.m,Math.min(mqDone(),r.m)+'/'+r.m]);
  if(r.s)out.push(['Finish '+r.s+' side quests',sqDone()>=r.s,Math.min(sqDone(),r.s)+'/'+r.s]);return out;}
-function skLockTxt(sk){const p=skReqParts(sk.id);if(!p)return 'Not found yet. Win battles, stages and quests to find it.';return '🔓 Unlocks with:'+p.map(x=>'<span class="bl">'+(x[1]?'✅ ':'⬜ ')+x[0]+' ('+x[2]+')</span>').join('');}
+function skLockTxt30(sk){const p=skReqParts(sk.id);if(!p)return 'Not found yet. Win battles, stages and quests to find it.';return '🔓 Unlocks with:'+p.map(x=>'<span class="bl">'+(x[1]?'✅ ':'⬜ ')+x[0]+' ('+x[2]+')</span>').join('');}
 function skUnlock(){if(!S.hero||!S.hb)return;const got=[];Object.keys(SKU).forEach(id=>{if(S.hb.skills[id])return;const p=skReqParts(id);if(!p.every(x=>x[1]))return;const sk=skById(id);S.hb.skills[id]=1;got.push(sk);
   if(sk.el===S.hb.cls&&!sk.ult){const e=S.hb.eq.indexOf(null);if(e>=0)S.hb.eq[e]=id;}});
  if(!got.length)return;const mine=got.find(k=>k.el===S.hb.cls)||got[0];queue.push({t:'skill',id:mine.id,src:'Unlocked by your progress!',isNew:true});if(got.length>1)toast('🔓 '+got.length+' new skills unlocked! See the Skills tab.');save();}
-function hbInit(){hbInit19();skUnlock();}
+function hbInit(){hbInit19();hbSync31();}
 
 /* ---------- map scale migration (the battleground is 30% bigger) ---------- */
 function mapMig(){if(!S||!S.base||S.base.mapv>=23)return;const F=1.3;
@@ -42266,7 +42401,7 @@ function boardSnap(win,draw){const M=MB;const H=M.U.filter(u=>u.kind==='hero');
   return {nm:h.nm,me:!!h.me,side:h.side,cls:h.C.id,cn:h.C.n,lv:h.lv,k,d,a,nw,dH:Math.round(h.dH||0),dT:Math.round(h.dT||0),dTk:Math.round(h.dTk||0),items:h.items.slice(),look:h.me?myLook():(h.look||lookFor(h.nm)),r:Math.round(r*10)/10};});
  const ws=draw?-1:win?0:1;[0,1].forEach(s=>{const t=rows.filter(r=>r.side===s).sort((a,b)=>b.r-a.r);if(t[0])t[0].badge=s===ws?'mvp':'best';});
  return {win,draw,rows,kills:M.kills.slice(),dur:Math.max(0,Math.floor(M.t)),clan:M.clan||clanName(),rival:M.rival||'Rival Clan',mode:M.mode};}
-function mEnd2(win,draw){const M=MB;const snap=M&&M.state==='play'?boardSnap(win,draw):null;mEnd2_23(win,draw);if(snap&&RES&&RES.game==='showdown'){RES.board=snap;UI.mlSeen=false;}}
+function mEnd2_30(win,draw){const M=MB;const snap=M&&M.state==='play'?boardSnap(win,draw):null;mEnd2_23(win,draw);if(snap&&RES&&RES.game==='showdown'){RES.board=snap;UI.mlSeen=false;}}
 function vBoard(){const B=RES.board;const st=B.draw?'draw':B.win?'win':'lose';const mm=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
  const row=r=>'<div class="mlr'+(r.me?' me':'')+'"><span class="mlpt">'+portrait(r.look,'pt')+(r.badge?'<em class="'+r.badge+'">'+(r.badge==='mvp'?'MVP':'BEST')+'</em>':'')+'</span>'+
   '<span class="mlnm"><b>'+esc(r.nm)+(r.me?' <small>(you)</small>':'')+'</b><small>'+(ELC_E[r.cls]||'')+' '+r.cn+' · Lv'+r.lv+'</small><span class="mlit">'+r.items.map(id=>{const it=ITM(id);return it?'<i title="'+esc(it.n)+'">'+it.e+'</i>':'';}).join('')+'</span></span>'+
@@ -42465,7 +42600,7 @@ const heroLv=id=>owned(id)?Math.min(3,1+cMast(id)):0;
 function heroSel(){return deckIds().filter(id=>HEROES[id]);}
 const CEFF={phys:['as','attack speed',.03],chem:['sp','skill power',.04],bio:['hpr','HP regen',.9],earth:['def','defense',4]};
 function cardEff(id){const c=cardById(id);const e=CEFF[c.isl];const v=e[2]*RMUL[c.r]*cardPow(id);return {k:e[0],n:e[1],v,txt:e[0]==='as'||e[0]==='sp'?'+'+Math.round(v*100)+'% '+e[1]:'+'+(e[0]==='hpr'?v.toFixed(1):Math.round(v))+' '+e[1]};}
-function deckBonus(){const B={as:0,sp:0,def:0,hpr:0,ls:0,hp:0};const cl=S.hb&&S.hb.cls;deckIds().forEach(id=>{const c=cardById(id),e=cardEff(id);B[e.k]+=e.v*(c.isl===cl?1.5:1);if(c.t==='sci')B.hp+=.02*cardPow(id);});return B;}
+function deckBonus(){const B={as:0,sp:0,def:0,hpr:0,ls:0,hp:0};const cl=S.hb&&S.hb.cls;deckIds().forEach(id=>{const c=cardById(id),e=cardEff(id);B[e.k]+=e.v*(c.isl===HXISL(cl)?1.5:1);if(c.t==='sci')B.hp+=.02*cardPow(id);});return B;}
 function deckCombo(topic){let best=null;deckIds().forEach(id=>{if(CTOP[id]!==topic)return;const c=cardById(id);const b=.12+.18*cardPow(id)*(c.t==='sci'?1.2:1);if(!best||b>best.b)best={n:c.n,b,id};});return best;}
 function cardUses(id){const c=cardById(id),e=cardEff(id),T=topicById(CTOP[id]);return [['⚔️ Quiz Duel',(HEROES[id]?'Ability: '+HEROES[id].ab+'. ':'')+'Combo: +'+Math.round((.12+.18*cardPow(id)*(c.t==='sci'?1.2:1))*100)+'% damage on '+(T?T.n:'its topic')+' questions.'],['🛡️ Clan Battle',e.txt+(c.t==='sci'?' and +'+Math.round(2*cardPow(id))+'% HP':'')+(c.isl===(S.hb&&S.hb.cls)?' (×1.5, matches your class)':'')],['🏝️ Adventure','+15 coins when you clear an '+ISL[c.isl].n+' stage.']];}
 /* card study: name the card from its fact, then 2 topic questions; 3/3 earns a mastery star */
@@ -45676,17 +45811,17 @@ const hbCls37=A.hbCls;
 A.hbCls=d=>{hbInit();if(S.hb.clsLock){if(d.id!==S.hb.cls)toast('Your hero category was chosen when you signed up. It stays the same.');return;}queue.unshift({t:'clsPick',id:d.id});showQueue();};
 A.clsOk=d=>{const L=$('layer');queue.shift();if(L)L.innerHTML='';hbInit();if(d.id!==S.hb.cls)hbCls37({id:d.id});S.hb.clsLock=1;save();sfx('win');toast('You are now a '+CLASSES.find(c=>c.id===d.id).n+'!');render();showQueue();};
 function clsCard(c,on,act){return '<button type="button" class="clsb sm'+(on?' on':'')+'" data-act="'+act+'" data-id="'+c.id+'" aria-pressed="'+!!on+'" style="--cc:'+ELC[c.id]+'"><span class="ce">'+c.e+'</span><b>'+c.n+'</b><small class="tag2 '+(c.melee?'mel':'rng')+'">'+(c.melee?'MELEE':'RANGED')+'</small><small>'+c.role+'</small></button>';}
-function hbLockNote(h){hbInit();const C=clsOf();
+function hbLockNote(h){if(h)return h;hbInit();const C=clsOf();
  if(S.hb.clsLock)h=h.replace(/<div class="small muted">Choose the kind of scientist you fight as\.[\s\S]*?<\/div><div class="clsgrid">/,'<div class="clslock">🔒 Your hero category is <b>'+C.e+' '+C.n+'</b>. You chose it when you signed up, so it stays the same all year.</div><div class="clsgrid locked">');
  else h=h.replace('<div class="small muted">Choose the kind of scientist you fight as.','<div class="clslock warn">⚠️ <b>Choose carefully: you can pick your category only once.</b> After that it stays the same all year.</div><div class="small muted">Choose the kind of scientist you fight as.');
  return h;}
 /* creation form: category + crown */
-function obExtras(){const ob=UI.ob||{};return '<div class="field"><label>Hero category <small class="muted">(choose once; it stays all year)</small></label><div class="clsgrid ob">'+CLASSES.map(c=>clsCard(c,ob.cls===c.id,'obCls')).join('')+'</div></div>'+
+function obExtras(){const ob=UI.ob||{};return '<div class="field"><label>Your hero <small class="muted">(you can switch any time in Hero Battle)</small></label><div class="clsgrid ob">'+CLASSES.map(c=>clsCard(c,ob.cls===c.id,'obCls')).join('')+'</div></div>'+
  '<div class="field"><label for="obcrown">👑 My future profession <small class="muted">(written on your crown hat)</small></label><input id="obcrown" maxlength="16" autocomplete="off" placeholder="e.g. Civil Engineer" value="'+esc(ob.crown||'')+'"></div>';}
 A.obCls=d=>{UI.ob=UI.ob||{name:'',look:{skin:1,hair:0,hc:0}};const n=$('nick');if(n)UI.ob.name=n.value;const c=$('obcrown');if(c)UI.ob.crown=c.value;UI.ob.cls=d.id;sfx('tap');render();};
 document.addEventListener('input',e=>{if(e.target.id==='obcrown'){UI.ob=UI.ob||{};UI.ob.crown=e.target.value;}if(e.target.id==='nick'||e.target.id==='obcrown'){const b=$('obgo');if(b)b.disabled=!(($('nick')||{}).value||'').trim()||!(UI.ob&&UI.ob.cls);}});
 let OBP=null;
-window.addEventListener('submit',e=>{if(e.target.id!=='obform')return;if(!(UI.ob&&UI.ob.cls)){e.preventDefault();e.stopImmediatePropagation();toast('Choose your hero category first.');return;}OBP={cls:UI.ob.cls,crown:String(UI.ob.crown||'').trim().slice(0,16)};
+window.addEventListener('submit',e=>{if(e.target.id!=='obform')return;if(!(UI.ob&&UI.ob.cls)){e.preventDefault();e.stopImmediatePropagation();toast('Choose your hero first.');return;}OBP={cls:UI.ob.cls,crown:String(UI.ob.crown||'').trim().slice(0,16)};
  setTimeout(()=>{if(!S||!S.hero||!OBP)return;const p=OBP;OBP=null;hbInit();if(S.hb.cls!==p.cls){try{hbCls37({id:p.cls});}catch(_){S.hb.cls=p.cls;}}S.hb.clsLock=1;S.hero.look=S.hero.look||{};S.hero.look.hat='crown';if(p.crown)S.hero.look.crown=p.crown;save();render();},0);},true);
 /* ---------- 3. Quiz Duel: questions from the island you are on ---------- */
 const DQN={};function DQ(t,arr){if(!QB[t])QB[t]=[];arr.forEach(q=>QB[t].push(q));const T=topicById(t);DQN[T.isl]=(DQN[T.isl]||0)+arr.length;}
@@ -46575,11 +46710,11 @@ function vArena(){return vArena39().replace('<span class="sde">🤺</span>','<sp
 const CATB={phys:['as','attack speed',.05,v=>'+'+Math.round(v*100)+'%'],chem:['sp','skill power',.06,v=>'+'+Math.round(v*100)+'%'],bio:['hpr','HP regen',1.5,v=>'+'+v.toFixed(1)+'/s'],earth:['def','defense',8,v=>'+'+Math.round(v)]};
 const setDone=isl=>SETS[isl].ids.every(id=>S.cards[id]&&S.cards[id].earned>0);
 const setGot=isl=>SETS[isl].ids.filter(id=>S.cards[id]&&S.cards[id].earned>0).length;
-function setBonus(){const cl=(S.hb&&S.hb.cls)||'phys';const B=CATB[cl];let v=0;Object.keys(SETS).forEach(isl=>{if(setDone(isl))v+=B[2]*(isl===cl?2:1);});return {k:B[0],n:B[1],v,txt:B[3](v),cl};}
+function setBonus(){const cl=(S.hb&&S.hb.cls)||'phys';const B=CATB[cl];let v=0;Object.keys(SETS).forEach(isl=>{if(setDone(isl))v+=B[2]*(isl===HXISL(cl)?2:1);});return {k:B[0],n:B[1],v,txt:B[3](v),cl};}
 function setCardsPanel(){const cl=(S.hb&&S.hb.cls)||'phys';const B=CATB[cl];const C=CLASSES.find(c=>c.id===cl)||{e:'',n:''};const sb=setBonus();
- return '<div class="panel plain setp"><div class="shead">🃏 SET CARDS · CLAN BATTLE BOOSTS</div><div class="small muted">Finish a scientist set (earn every card in it) to unlock its set card.</div><div class="small muted">Each set card boosts your hero category’s stat: <b>'+C.e+' '+C.n+' → '+B[1]+'</b>. The '+ISL[cl].s+' set counts double.</div><div class="setgrid">'+
-  ISLANDS.map(I=>{const st=SETS[I.id],g=setGot(I.id),n=st.ids.length,d=g===n,v=B[2]*(I.id===cl?2:1);
-   return '<div class="setcard'+(d?' done':'')+'" style="--sc:'+I.c+'"><div class="sch"><b>'+st.n.replace('Filipino ','')+'</b><span>'+(d?'✓':g+'/'+n)+'</span></div><div class="scb">'+(d?'⚡':'🔒')+'</div><div class="scv">'+B[3](v)+'</div><small>'+B[1]+(I.id===cl?' · ×2':'')+'</small><div class="pbar"><i style="width:'+(g/n*100)+'%;background:'+I.c+'"></i></div></div>';}).join('')+
+ return '<div class="panel plain setp"><div class="shead">🃏 SET CARDS · CLAN BATTLE BOOSTS</div><div class="small muted">Finish a scientist set (earn every card in it) to unlock its set card.</div><div class="small muted">Each set card boosts your hero’s stat: <b>'+C.e+' '+C.n+' → '+B[1]+'</b>. The '+ISL[HXISL(cl)].s+' set counts double.</div><div class="setgrid">'+
+  ISLANDS.map(I=>{const st=SETS[I.id],g=setGot(I.id),n=st.ids.length,d=g===n,v=B[2]*(I.id===HXISL(cl)?2:1);
+   return '<div class="setcard'+(d?' done':'')+'" style="--sc:'+I.c+'"><div class="sch"><b>'+st.n.replace('Filipino ','')+'</b><span>'+(d?'✓':g+'/'+n)+'</span></div><div class="scb">'+(d?'⚡':'🔒')+'</div><div class="scv">'+B[3](v)+'</div><small>'+B[1]+(I.id===HXISL(cl)?' · ×2':'')+'</small><div class="pbar"><i style="width:'+(g/n*100)+'%;background:'+I.c+'"></i></div></div>';}).join('')+
   '</div><div class="setsum">Total set boost in Clan Battle: <b>'+sb.txt+' '+sb.n+'</b></div></div>';}
 function deckPanel42(){let h=deckPanel33();return h.replace(/Deck slots grow at hero level 4 and 8\.?/,'You have 5 deck slots.');}
 function vCollection(){let h=vCollection41();if((UI.ctab||'cards')==='deck')h=h.replace('<div class="panel plain mastp">',setCardsPanel()+'<div class="panel plain mastp">');return h;}
@@ -47370,7 +47505,7 @@ function hb44Card(){const C=clsOf(),W=wpOf(S.hb.wpn);const w=S.hb.w||0,l=S.hb.l|
  return '<div class="panel hbhead hb44" style="--cc:'+col+'"><div class="hb44top"><div class="hb44ava">'+portrait()+'<span class="hb44lv">Lv '+lv()+'</span></div><div class="hb44id"><b class="hb44nm">'+esc(S.hero.name)+'</b><span class="hb44cls">'+C.e+' '+C.n+'</span><div class="hb44tags">'+tags.map(t=>'<i>'+esc(t.charAt(0).toUpperCase()+t.slice(1))+'</i>').join('')+(mySec()?'<i class="sec">🏫 '+esc(secShort(mySec()))+'</i>':'')+'</div></div></div>'+
   '<div class="hb44stats"><div><small>HERO POWER</small><b>⚔ '+heroPow()+'</b></div><div><small>TROPHIES</small><b>🏆 '+(S.hb.tr||0)+'</b></div><div><small>WINS · LOSSES</small><b>'+w+' · '+l+'</b></div><div><small>WIN RATE</small><b>'+wr+'</b></div></div>'+
   (W?'<button class="hb44wpn" data-act="hbt" data-t="weapon"><span class="hb44wa">'+weaponArt(W)+'</span><span class="hb44wt"><small>WEAPON</small><b>'+esc(W.n)+'</b></span><span class="hb44go">Change ›</span></button>':'')+'</div>';}
-function vHB(){let h=vHB43();const i=h.indexOf('<div class="panel hbhead">');if(i<0)return h;let d=0,j=i;const re=/<div\b|<\/div>/g;re.lastIndex=i;let m;while((m=re.exec(h))){d+=m[0]==='</div>'?-1:1;if(d===0){j=m.index+6;break;}}return h.slice(0,i)+hb44Card()+h.slice(j);}
+function vHB30(){let h=vHB43();const i=h.indexOf('<div class="panel hbhead">');if(i<0)return h;let d=0,j=i;const re=/<div\b|<\/div>/g;re.lastIndex=i;let m;while((m=re.exec(h))){d+=m[0]==='</div>'?-1:1;if(d===0){j=m.index+6;break;}}return h.slice(0,i)+hb44Card()+h.slice(j);}
 
 /* ===================== v44.2 · remove a player from the login screen, teacher profile ===================== */
 /* ---- remove a player (needs that player's password) ---- */
@@ -47706,8 +47841,8 @@ function vLogin(){let h=vLogin44L();const L=UI.lg||{};
  if(L.step==='pick'&&fbOn()){const i=h.indexOf('data-act="lgNew"');if(i>0){const j=h.indexOf('</button>',i)+9;h=h.slice(0,j)+'<button class="gbtn blue block lgcloud" data-act="clLg">☁️ I have an account</button>'+clGetApp()+h.slice(j);}}
  if(L.step==='cloud')h=loginShell('<form class="lgcard" id="clform" novalidate><div class="lgh">LOG IN</div><div class="lgsub">Use the nickname and password you made when you signed up. Your save comes from the school server.</div><input id="clnick" maxlength="14" placeholder="Nickname" autocomplete="username" aria-label="Nickname" value="'+esc(L.nick||'')+'" autocapitalize="off" spellcheck="false">'+clInp('clpw','Password','current-password')+
   '<div class="lgerr" role="alert">'+(L.err||'')+'</div><button class="gbtn green block" type="submit"'+(L.busy?' disabled':'')+'>'+(L.busy?'☁️ Getting your save…':'Log in ▶')+'</button><button class="lglink" type="button" data-act="lgBack">‹ Back</button></form>');
- if(fbOn())h=h.replace('🔐 Saves are encrypted on this device · Project SIKLAB v44','🔐 Encrypted saves · ☁️ synced to the school server · Project SIKLAB v3.0.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));
- return h.replace(/Project SIKLAB v44/g,'Project SIKLAB v3.0.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));}
+ if(fbOn())h=h.replace('🔐 Saves are encrypted on this device · Project SIKLAB v44','🔐 Encrypted saves · ☁️ synced to the school server · Project SIKLAB v3.1.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));
+ return h.replace(/Project SIKLAB v44/g,'Project SIKLAB v3.1.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));}
 function clGetApp(){if(!window.FB||FB.native)return '';const ua=navigator.userAgent;const ios=/iPad|iPhone|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);const sa=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
  if(/Android/i.test(ua)&&FB.cfg&&FB.cfg.apk)return '<a class="lglink lgapp" href="'+esc(FB.cfg.apk)+'" rel="noopener">📱 Get the Android app</a>';
  if(ios&&!sa)return '<div class="lgsub small lgapp">📱 iPhone: tap Share › <b>Add to Home Screen</b> to open SIKLAB like an app.</div>';return '';}
@@ -51719,7 +51854,7 @@ RL.reels.E10=mkReel2({id:'E10',isle:ISLE,title:'Is your family ready for a disas
 
 /* ============ v64 · SIKLAB 2.0.0: version badge · teacher reset codes · delete Monitoring entries ============ */
 /* version: MAJOR.MINOR.PATCH (MAJOR = big change for a new school year, MINOR = new features, PATCH = fixes only) */
-const APP_VER='3.0.0';window.SIKLAB_VER=APP_VER;
+const APP_VER='3.1.0';window.SIKLAB_VER=APP_VER;
 try{document.documentElement.style.setProperty('--appver','"v'+APP_VER+'"');}catch(e){}
 
 /* ---------- 1. learner: keep a copy of the save key on the server so a teacher can make a reset code ---------- */
@@ -54766,10 +54901,87 @@ if(window.__T)Object.assign(window.__T,{ex79List,exLive:id=>exLive(exById(id))})
 
 /* ============ BOOT ============ */
 try{if(window.claude&&window.claude.hot&&window.claude.hot.snapshot)window.claude.hot.snapshot(()=>({S}));}catch(e){}
+
+/* ===================== v3.1 · SCIENTIST HEROES: animated 3D heroes, mastery unlocks, hero gallery ===================== */
+var OLDSK=[];
+const HXD={"earth":{"h":"geologist","n":"Geologist","t":"Magma Titan","role":"TANK · MELEE","c":"#ff8a1f","clips":{"01":"01_idle","02":"02_hammer_smash","03":"03_magma_bolt","04":"04_typhoon_gale","05":"05_seismic_stomp","06":"06_tsunami_surge","07":"07_fault_line","08":"08_sandstorm","09":"09_volcanic_eruption","10":"10_run","11":"11_hit","12":"12_victory","13":"13_defeat"},"basic":{"n":"Hammer Smash","ty":"Melee hit","d":"Two-handed overhead slam. Every third hit cracks the ground and hits enemies beside the target.","f":"Rock breaks along weak lines when struck, like a geologist splitting a sample."}},"bio":{"h":"biologist","n":"Biologist","t":"Vine Blade","role":"FIGHTER · MELEE","c":"#2ecc71","clips":{"01":"01_idle","02":"02_helix_slash","03":"03_photosynthesis","04":"04_pollen_cloud","05":"05_antibody_guard","06":"06_cone_snail_sting","07":"07_phagocyte_grab","08":"08_bee_swarm","09":"09_mitosis_twin","10":"10_run","11":"11_hit","12":"12_victory","13":"13_defeat"},"basic":{"n":"Helix Slash","ty":"Melee hit","d":"A two-hit spinning combo with the glaive. Every third hit is a forward thrust.","f":"DNA is a double helix: two strands twisted around each other."}},"phys":{"h":"physicist","n":"Physicist","t":"Storm Archer","role":"MARKSMAN · RANGED","c":"#3a8bff","clips":{"01":"01_idle","02":"02_light_arrow","03":"03_lever_slam","04":"04_pascal_shield","05":"05_volt_arc","06":"06_inertia_dash","07":"07_magnetic_pull","08":"08_focused_lens","09":"09_thunderstorm_volley","10":"10_run","11":"11_hit","12":"12_victory","13":"13_defeat"},"basic":{"n":"Light Arrow","ty":"Ranged hit","d":"Draws and releases an arrow of light. Every fourth arrow goes through the first enemy.","f":"Light travels in straight lines at about 300,000 km per second."}},"chem":{"h":"chemist","n":"Chemist","t":"Flask Sorcerer","role":"MAGE · RANGED","c":"#8a4dff","clips":{"01":"01_idle","02":"02_reaction_orb","03":"03_acid_splash","04":"04_fire_foam","05":"05_exothermic_burst","06":"06_liquid_nitrogen","07":"07_polymer_net","08":"08_electrolysis","09":"09_chain_reaction","10":"10_run","11":"11_hit","12":"12_victory","13":"13_defeat"},"basic":{"n":"Reaction Orb","ty":"Ranged hit","d":"Flicks a small fire orb from her palm. Every third orb splashes nearby enemies.","f":"Combustion: fuel reacts with oxygen and gives off heat and light."}},"astro":{"h":"astronomer","n":"Astronomer","t":"Nova Shade","role":"ASSASSIN · MELEE","c":"#ff4fa3","clips":{"01":"01_idle","02":"02_crescent_combo","03":"03_moonlight_dash","04":"04_comet_throw","05":"05_eclipse_veil","06":"06_orbit_blades","07":"07_black_hole_dash","08":"08_meteor_strike","09":"09_supernova","10":"10_run","11":"11_hit","12":"12_victory","13":"13_defeat"},"basic":{"n":"Crescent Combo","ty":"Melee hit","d":"Fast slashes with both blades. Every third hit is a backflip slash.","f":"The Moon's shape changes as we see more or less of its sunlit side."}},"eng":{"h":"engineer","n":"Engineer","t":"Drone Keeper","role":"SUPPORT · RANGED","c":"#14b8d4","clips":{"01":"01_idle","02":"02_rivet_shot","03":"03_repair_drone","04":"04_gear_toss","05":"05_solar_shield","06":"06_pulley_lift","07":"07_turret_build","08":"08_circuit_overload","09":"09_mech_suit","10":"10_run","11":"11_hit","12":"12_victory","13":"13_defeat"},"basic":{"n":"Rivet Shot","ty":"Ranged hit","d":"Points with the wrench; the drone fires a rivet. Every third shot also heals a nearby ally a little.","f":"Rivets fasten metal plates together in bridges and ships."}}};
+const HSK=[{"id":"magma","el":"earth","r":"common","n":"Magma Bolt","e":"☄️","k":"bolt","pw":85,"rg":160,"du":3,"dot":10,"cd":9,"sp":22,"d":"Hurls molten rock that hits, then keeps burning.","f":"Magma is melted rock underground; it is called lava once it erupts.","ty":"Projectile","ulv":1,"clip":"03"},{"id":"gale","el":"earth","r":"common","n":"Typhoon Gale","e":"🌪️","k":"push","pw":55,"rd":120,"cd":10,"sp":22,"d":"Spinning winds hit and push nearby enemies away.","f":"Typhoons spin because of air pressure differences and Earth's rotation.","ty":"Knockback","ulv":1,"clip":"04"},{"id":"quake","el":"earth","r":"rare","n":"Seismic Stomp","e":"🪨","k":"nova","pw":80,"rd":100,"st":0.8,"cd":11,"sp":30,"d":"Shakes the ground: damage and stun everything around him.","f":"Seismic waves spread out in all directions from where a quake starts.","ty":"Area stun","ulv":2,"clip":"05"},{"id":"tsunami","el":"earth","r":"rare","n":"Tsunami Surge","e":"🌊","k":"push","pw":95,"rd":140,"cd":12,"sp":30,"d":"An undersea quake moves the water. The wave hits and pushes enemies back.","f":"A sudden shift of the seafloor pushes up the whole water column above it.","ty":"Knockback","ulv":3,"clip":"06"},{"id":"fault","el":"earth","r":"legendary","n":"Fault Line","e":"💢","k":"beam","pw":150,"rg":220,"cd":15,"sp":40,"d":"Rock breaks along a fault. The crack damages everything in a line.","f":"A fault is a crack where blocks of the crust slide past each other.","ty":"Beam","ulv":4,"clip":"07"},{"id":"sandstorm","el":"earth","r":"legendary","n":"Sandstorm","e":"🏜️","k":"slow","pw":70,"rd":150,"du":4,"cd":15,"sp":40,"d":"Wind-blown sand slows and stings a wide area.","f":"Strong winds lift loose sand and carry it as a moving wall.","ty":"Area slow","ulv":6,"clip":"08"},{"id":"erupt","el":"earth","r":"mythic","n":"Volcanic Eruption","e":"🌋","k":"meteor","pw":140,"rd":100,"n5":4,"cd":34,"sp":50,"d":"Plants the hammer: a volcano rises under the enemies and erupts lava bombs. For 5 seconds he turns molten, with heavy armor.","f":"Gas pressure trapped in magma drives an eruption, like shaking a sealed bottle.","ty":"Ultimate","ulv":8,"clip":"09","ult":1},{"id":"photo","el":"bio","r":"common","n":"Photosynthesis","e":"🌿","k":"heal","pw":0.3,"du":4,"cd":12,"sp":22,"d":"Turns light into energy and heals 30% HP over time.","f":"Plants use sunlight, water and carbon dioxide to make sugar and oxygen.","ty":"Heal","ulv":1,"clip":"03"},{"id":"pollen","el":"bio","r":"common","n":"Pollen Cloud","e":"🌼","k":"slow","pw":30,"rd":110,"du":3,"cd":9,"sp":22,"d":"A cloud of pollen slows enemies down.","f":"Pollen grains carry plant sperm cells to other flowers.","ty":"Area slow","ulv":1,"clip":"04"},{"id":"antibody","el":"bio","r":"rare","n":"Antibody Guard","e":"🧫","k":"shield","pw":130,"du":3,"cd":12,"sp":30,"d":"Immune defenses block the next hits.","f":"Antibodies are Y-shaped proteins that lock onto germs.","ty":"Shield","ulv":2,"clip":"05"},{"id":"venom","el":"bio","r":"rare","n":"Cone Snail Sting","e":"🐚","k":"stun","pw":75,"st":1.2,"rg":120,"cd":10,"sp":30,"d":"A paralyzing sting, inspired by conotoxin research.","f":"Cone snails stab prey with a venom harpoon that stops nerve signals.","ty":"Dash stun","ulv":3,"clip":"06"},{"id":"phago","el":"bio","r":"legendary","n":"Phagocyte Grab","e":"🦠","k":"pull","pw":140,"rd":150,"st":0.8,"cd":15,"sp":40,"d":"White blood cells surround and swallow invaders. Pulls nearby enemies in.","f":"Phagocytes are white blood cells that engulf and digest germs.","ty":"Pull","ulv":4,"clip":"07"},{"id":"bees","el":"bio","r":"legendary","n":"Bee Swarm","e":"🐝","k":"dot","pw":35,"du":4,"rg":170,"cd":14,"sp":40,"d":"Pollinator allies swarm out and sting enemies.","f":"Bees pollinate most of the crops people eat.","ty":"Summon","ulv":6,"clip":"08"},{"id":"mitosis","el":"bio","r":"mythic","n":"Mitosis Twin","e":"🧬","k":"summon","pw":3,"du":10,"cd":32,"sp":50,"d":"She divides into two identical copies. Both fight for 8 seconds; when they merge she heals.","f":"In mitosis, one cell copies its DNA and splits into two identical cells.","ty":"Ultimate","ulv":8,"clip":"09","ult":1},{"id":"lever","el":"phys","r":"common","n":"Lever Slam","e":"⚖️","k":"stun","pw":60,"st":0.8,"rg":80,"cd":6,"sp":22,"d":"Strikes and stuns. A lever trades distance for force.","f":"A lever uses a pivot so a small push moves a big load.","ty":"Melee stun","ulv":1,"clip":"03"},{"id":"pascal","el":"phys","r":"common","n":"Pascal Shield","e":"🛡️","k":"shield","pw":90,"du":4,"cd":10,"sp":22,"d":"Pressure spreads evenly into a shield around him.","f":"Pascal's principle: pressure in a fluid spreads equally in all directions.","ty":"Shield","ulv":1,"clip":"04"},{"id":"volt","el":"phys","r":"rare","n":"Volt Arc","e":"⚡","k":"bolt","pw":95,"rg":170,"cd":8,"sp":30,"d":"Current jumps from the target to two more enemies nearby.","f":"Electric current flows along the easiest path, like lightning jumping a gap.","ty":"Chain bolt","ulv":2,"clip":"05"},{"id":"inertia","el":"phys","r":"rare","n":"Inertia Dash","e":"💨","k":"dash","pw":45,"rg":130,"cd":7,"sp":30,"d":"Dashes and keeps moving through enemies.","f":"Inertia: a moving object keeps moving unless a force stops it.","ty":"Dash","ulv":3,"clip":"06"},{"id":"magpull","el":"phys","r":"legendary","n":"Magnetic Pull","e":"🧲","k":"pull","pw":140,"rd":160,"st":0.6,"cd":15,"sp":40,"d":"A magnetic field pulls enemies toward him.","f":"Opposite magnetic poles attract each other.","ty":"Pull","ulv":4,"clip":"07"},{"id":"lens","el":"phys","r":"legendary","n":"Focused Lens","e":"🔍","k":"beam","pw":160,"rg":240,"cd":15,"sp":40,"d":"A lens focuses sunlight into a burning line.","f":"A convex lens bends light rays so they meet at one hot focal point.","ty":"Beam","ulv":6,"clip":"08"},{"id":"storm","el":"phys","r":"mythic","n":"Thunderstorm Volley","e":"⛈️","k":"meteor","pw":120,"rd":90,"n5":5,"cd":34,"sp":50,"d":"Leaps into the air and fires a rain of lightning arrows over a wide area for 4 seconds.","f":"Lightning is a huge spark between charged clouds and the ground.","ty":"Ultimate","ulv":8,"clip":"09","ult":1},{"id":"acid","el":"chem","r":"common","n":"Acid Splash","e":"🧪","k":"dot","pw":18,"du":4,"rg":130,"cd":8,"sp":22,"d":"Burns over time. Acids react with many materials.","f":"Acids have a low pH and can eat away metals and stone.","ty":"Burn over time","ulv":1,"clip":"03"},{"id":"foam","el":"chem","r":"common","n":"Fire Foam","e":"🫧","k":"slow","pw":30,"rd":110,"du":3,"cd":9,"sp":22,"d":"Foam slows enemies around her, like smothering a fire.","f":"Fire foam blocks oxygen from reaching the fuel.","ty":"Area slow","ulv":1,"clip":"04"},{"id":"exo","el":"chem","r":"rare","n":"Exothermic Burst","e":"🔥","k":"nova","pw":110,"rd":105,"cd":10,"sp":30,"d":"A reaction that releases heat blasts nearby enemies.","f":"Exothermic reactions give off heat to the surroundings.","ty":"Area blast","ulv":2,"clip":"05"},{"id":"ln2","el":"chem","r":"rare","n":"Liquid Nitrogen","e":"❄️","k":"nova","pw":80,"rd":105,"st":1.2,"cd":12,"sp":30,"d":"At −196 °C, liquid nitrogen freezes and stuns enemies near her.","f":"Nitrogen turns liquid only when it is extremely cold.","ty":"Area freeze","ulv":3,"clip":"06"},{"id":"polymer","el":"chem","r":"legendary","n":"Polymer Net","e":"🕸️","k":"stun","pw":140,"st":1.5,"rg":160,"cd":15,"sp":40,"d":"Long molecule chains tangle and hold enemies in place.","f":"Polymers are long chains of repeating small molecules.","ty":"Area hold","ulv":4,"clip":"07"},{"id":"electro","el":"chem","r":"legendary","n":"Electrolysis","e":"🔋","k":"beam","pw":160,"rg":230,"cd":15,"sp":40,"d":"Electric current splits compounds apart in a searing line.","f":"Electrolysis uses electricity to split water into hydrogen and oxygen.","ty":"Beam","ulv":6,"clip":"08"},{"id":"chain","el":"chem","r":"mythic","n":"Chain Reaction","e":"💥","k":"nova","pw":260,"rd":140,"cd":32,"sp":50,"d":"Throws three flasks that explode one after another, each blast bigger than the last.","f":"In a chain reaction, the products of one reaction start the next.","ty":"Ultimate","ulv":8,"clip":"09","ult":1},{"id":"mdash","el":"astro","r":"common","n":"Moonlight Dash","e":"🌙","k":"dash","pw":70,"rg":140,"cd":8,"sp":22,"d":"Dashes through an enemy, leaving a silver trail that hits.","f":"Moonlight is sunlight reflected off the Moon.","ty":"Dash","ulv":1,"clip":"03"},{"id":"comet","el":"astro","r":"common","n":"Comet Throw","e":"☄️","k":"bolt","pw":80,"rg":170,"cd":8,"sp":22,"d":"Throws a blade like a spinning comet. It flies out and comes back.","f":"Comets travel long loops around the Sun and return.","ty":"Projectile","ulv":1,"clip":"04"},{"id":"eclipse","el":"astro","r":"rare","n":"Eclipse Veil","e":"🌑","k":"haste","pw":0.5,"du":3,"cd":12,"sp":30,"d":"Turns dark like an eclipse: unseen for 2 seconds; the next hit is critical.","f":"In a solar eclipse, the Moon blocks the Sun's light.","ty":"Stealth","ulv":2,"clip":"05"},{"id":"orbit","el":"astro","r":"rare","n":"Orbit Blades","e":"🪐","k":"nova","pw":95,"rd":110,"cd":10,"sp":30,"d":"Her blades orbit around her like moons, hitting everyone nearby.","f":"Gravity keeps moons in orbit around planets.","ty":"Area hit","ulv":3,"clip":"06"},{"id":"bhole","el":"astro","r":"legendary","n":"Black Hole Dash","e":"🕳️","k":"pull","pw":150,"rd":160,"st":0.5,"cd":15,"sp":40,"d":"Opens a tiny black hole that pulls enemies in, then dashes through them.","f":"A black hole's gravity is so strong that not even light escapes.","ty":"Pull and dash","ulv":4,"clip":"07"},{"id":"meteorS","el":"astro","r":"legendary","n":"Meteor Strike","e":"🌠","k":"meteor","pw":170,"rd":100,"n5":1,"cd":15,"sp":40,"d":"Leaps high and crashes down like a meteor.","f":"Meteors are space rocks that burn up as they enter the atmosphere.","ty":"Leap slam","ulv":6,"clip":"08"},{"id":"nova","el":"astro","r":"mythic","n":"Supernova","e":"🌟","k":"nova","pw":270,"rd":160,"cd":32,"sp":50,"d":"Gathers starlight, then explodes in a blinding burst that hits every enemy nearby and resets her dash.","f":"A supernova is a giant star exploding at the end of its life.","ty":"Ultimate","ulv":8,"clip":"09","ult":1},{"id":"repair","el":"eng","r":"common","n":"Repair Drone","e":"🚁","k":"heal","pw":0.3,"du":4,"cd":12,"sp":22,"d":"Sends the drone to an ally to repair them over time.","f":"Robots and drones are machines that follow programmed steps.","ty":"Heal","ulv":1,"clip":"03"},{"id":"gear","el":"eng","r":"common","n":"Gear Toss","e":"⚙️","k":"bolt","pw":80,"rg":170,"cd":8,"sp":22,"d":"Throws a spinning gear that bounces between enemies.","f":"Gears pass turning force from one shaft to another.","ty":"Projectile","ulv":1,"clip":"04"},{"id":"solar","el":"eng","r":"rare","n":"Solar Shield","e":"☀️","k":"shield","pw":140,"du":4,"cd":12,"sp":30,"d":"Solar wings charge a shield on nearby allies.","f":"Solar panels turn sunlight into electricity.","ty":"Team shield","ulv":2,"clip":"05"},{"id":"pulley","el":"eng","r":"rare","n":"Pulley Lift","e":"🪝","k":"stun","pw":90,"st":1.2,"rg":150,"cd":11,"sp":30,"d":"Hooks an enemy with a pulley cable and lifts them up.","f":"A pulley changes the direction of a force and can lift heavy loads.","ty":"Stun","ulv":3,"clip":"06"},{"id":"turret","el":"eng","r":"legendary","n":"Turret Build","e":"🔩","k":"summon","pw":2,"du":10,"cd":16,"sp":40,"d":"Builds a small turret that shoots enemies for 10 seconds.","f":"Engineers design, build and test machines that solve problems.","ty":"Summon","ulv":4,"clip":"07"},{"id":"circuit","el":"eng","r":"legendary","n":"Circuit Overload","e":"🔌","k":"nova","pw":130,"rd":130,"st":1.5,"cd":15,"sp":40,"d":"Lays a glowing circuit on the ground, then overloads it to stun enemies.","f":"A circuit is a closed path that electric current flows through.","ty":"Area stun","ulv":6,"clip":"08"},{"id":"mech","el":"eng","r":"mythic","n":"Mech Suit","e":"🦾","k":"surge","pw":0.4,"du":8,"cd":34,"sp":50,"d":"Jumps into a giant mech for 8 seconds: huge HP, stomps and a shoulder laser.","f":"Hydraulics use liquid pressure to multiply force, like in excavators.","ty":"Ultimate","ulv":8,"clip":"09","ult":1}];
+const HXX=100;
+CLASSES.push(
+ {id:'astro',n:'Astronomer',role:'Assassin · melee',e:'🔭',melee:1,rng:88,w:['blade','spear'],b:{hp:.92,def:.9,atk:1.28,as:1.1,mana:1},d:'Strikes fast from the shadows with moon blades and star power.'},
+ {id:'eng',n:'Engineer',role:'Support · ranged',e:'🛠️',melee:0,rng:190,w:['blaster','staff'],b:{hp:1,def:1.05,atk:.9,mana:1.3,sp:1.15},d:'Builds drones, shields and turrets that keep the team in the fight.'});
+Object.assign(ELC,{astro:'#ff6fb5',eng:'#14b8d4'});Object.assign(ELC_E,{astro:'🔭',eng:'🛠️'});Object.assign(CLRC,{astro:'#ff6fb5',eng:'#14b8d4'});
+Object.assign(STARTSK,{astro:['mdash','comet'],eng:['repair','gear']});
+Object.assign(BUILDREC,{astro:BUILDREC.bio.slice(),eng:BUILDREC.chem.slice()});Object.assign(AIBUILD,{astro:AIBUILD.phys.slice(),eng:AIBUILD.chem.slice()});
+if(!RAR.mythic)RAR.mythic={n:'Mythic',c:'#ff4f6d',l:'M',sp:[99,100]};
+OLDSK=SKILLS.splice(0,SKILLS.length);SKILLS.push(...HSK);
+function HXISL(c){return {astro:'earth',eng:'phys'}[c]||c;}
+const hxCur=()=>(S&&S.hb&&HXD[S.hb.cls])?S.hb.cls:'bio';
+Object.assign(CATB,{astro:CATB.phys.slice(),eng:CATB.chem.slice()});
+A.hbCls=d=>{if(!CLASSES.find(c=>c.id===d.id))return;hbInit();if(d.id===S.hb.cls)return;hbCls37({id:d.id});hbInit();save();toast(CLASSES.find(c=>c.id===d.id).e+' You are now the '+HXD[d.id].n+'!');render();};
+/* ---------- mastery: play as a hero to unlock its skills ---------- */
+const hxMx=c=>((S.hb&&S.hb.mx)||{})[c]||0;
+const hxLv=c=>Math.min(10,1+Math.floor(hxMx(c)/HXX));
+const hxOut=c=>(((S.hb&&S.hb.ho)||{})[c])|0;
+function hbSync31(){const H=S.hb;if(!H)return;
+ if(!H.v31){H.skOld=Object.assign({},H.skills);HSK.forEach(s=>{delete H.skills[s.id];});H.mx={};
+  const cur=CLASSES.find(c=>c.id===H.cls)?H.cls:'bio';H.mx[cur]=Math.min(5*HXX,(H.w||0)*30+(H.l||0)*15);H.ho={};H.lo={};H.eq=[null,null,null];H.ult=null;H.v31=1;}
+ H.mx=H.mx||{};H.ho=H.ho||{};H.lo=H.lo||{};
+ HSK.forEach(s=>{if(hxLv(s.el)>=s.ulv){if(!H.skills[s.id])H.skills[s.id]=(H.skOld&&H.skOld[s.id])||1;}else delete H.skills[s.id];});
+ const c=H.cls,own=HSK.filter(s=>s.el===c&&H.skills[s.id]);
+ if(!Array.isArray(H.eq)||H.eq.length!==3)H.eq=[null,null,null];
+ H.eq=H.eq.map((id,i)=>id&&H.eq.indexOf(id)===i&&own.some(s=>s.id===id&&!s.ult)?id:null);
+ own.filter(s=>!s.ult&&!H.eq.includes(s.id)).forEach(s=>{const i=H.eq.indexOf(null);if(i>=0)H.eq[i]=s.id;});
+ if(H.ult&&!own.some(s=>s.id===H.ult&&s.ult))H.ult=null;if(!H.ult){const u=own.find(s=>s.ult);if(u)H.ult=u.id;}
+ H.lo[c]={eq:H.eq,ult:H.ult};}
+function hxGain(c,xp,src){if(!HXD[c])return;hbInit();const H=S.hb;const l0=hxLv(c);H.mx[c]=(H.mx[c]||0)+xp;const l1=hxLv(c);const n=HXD[c].n;
+ if(l1>l0){hbSync31();const nw=HSK.filter(s=>s.el===c&&s.ulv>l0&&s.ulv<=l1);nw.forEach(s=>queue.push({t:'skill',id:s.id,src:n+' mastery Lv '+s.ulv+'!',isNew:true}));if(!nw.length)toast('🎓 '+n+' mastery Lv '+l1+'!');}
+ save();return l1>l0;}
+function skillDrop(ch,src){hbInit();if(Math.random()>ch)return null;const c=S.hb.cls,t=Math.max(0,TIERO.indexOf(tierRoll()));const conv={c:[20,30,50,80,140][t]||20,p:1+t},xp=15+10*t;
+ addCoins(conv.c);S.parts=(S.parts||0)+conv.p;hxGain(c,xp,src);toast('🎓 '+esc(src||'')+': +'+xp+' '+HXD[c].n+' mastery · +'+conv.c+' coins');save();return null;}
+function skLockTxt(sk){if(sk&&sk.ulv!=null&&HXD[sk.el])return '🔒 Unlocks at '+HXD[sk.el].n+' mastery Lv '+sk.ulv+' (now Lv '+hxLv(sk.el)+'). Play battles as the '+HXD[sk.el].n+' to raise it.';return skLockTxt30(sk);}
+function mEnd2(win,draw){const live=MB&&MB.state==='play',c=S.hb&&S.hb.cls;mEnd2_30(win,draw);
+ if(live&&HXD[c]){const xp=win?100:draw?60:40;const up=hxGain(c,xp,'battle');try{if(RES&&Array.isArray(RES.lines))RES.lines.push('🎓 +'+xp+' '+HXD[c].n+' mastery'+(up?' · Lv '+hxLv(c)+'!':''));}catch(e){}}}
+/* ---------- the heroes' own recorded voices ---------- */
+const HXA={};
+function hxSay(c,code,ask){const X=HXD[c];if(!X||!X.clips[code])return;if(!S.settings.sfx){if(ask)toast('Sound effects are off. Turn them on in Settings to hear the heroes.');return;}
+ try{const url='heroes/audio/'+X.h+'_'+X.clips[code]+'.mp3';let a=HXA[url];if(!a){a=HXA[url]=new Audio(url);a.preload='auto';}a.volume=.9;a.currentTime=0;const p=a.play();if(p&&p.catch)p.catch(()=>{});}catch(e){}}
+const hxTint=(h,k)=>{try{return S3D.HEROX.tint(h,k);}catch(e){return h;}};
+/* ---------- hero gallery (replaces the Category tab) ---------- */
+const HXON=['Classic','Style 2','Style 3','Style 4'];
+function hxGallery(){const v=UI.hxv&&HXD[UI.hxv]?UI.hxv:S.hb.cls;const X=HXD[v]||HXD.bio,C=CLASSES.find(c=>c.id===v)||CLASSES[1];const lv=hxLv(v),xp=hxMx(v),pc=k=>Math.round((hxLv(k)>=10?1:(hxMx(k)%HXX)/HXX)*100);const g3=gfx3();
+ const cards=CLASSES.filter(c=>HXD[c.id]).map(c=>{const Y=HXD[c.id],sel=c.id===v;return '<button class="hxc'+(sel?' sel':'')+'" data-act="hxView" data-id="'+c.id+'" aria-pressed="'+sel+'" style="--cc:'+Y.c+'"><span class="hxi"><img src="heroes/img/'+Y.h+'.jpg" alt="" loading="lazy">'+(c.id===S.hb.cls?'<i class="hxon">YOU</i>':'')+'</span><b>'+c.n+'</b><small>'+Y.t+'</small><small class="tag2 '+(c.melee?'mel':'rng')+'">'+(c.melee?'MELEE':'RANGED')+'</small><span class="hxbar"><em style="width:'+pc(c.id)+'%"></em></span><small class="muted">Mastery Lv '+hxLv(c.id)+'</small></button>';}).join('');
+ const sw=[0,1,2,3].map(k=>'<button class="hxsw'+(hxOut(v)===k?' on':'')+'" data-act="hxOutfit" data-id="'+v+'" data-i="'+k+'" aria-label="'+HXON[k]+' outfit" aria-pressed="'+(hxOut(v)===k)+'" style="--sw:'+hxTint(X.c,k)+'"></button>').join('');
+ const row=sk=>{const basic=!sk.id,op=basic||lv>=sk.ulv,code=basic?'02':sk.clip;
+  return '<div class="hxsk'+(op?'':' lk')+'"><button class="hxplay" data-act="hxPlay" data-id="'+v+'" data-c="'+code+'" aria-label="Show '+esc(sk.n)+'">▶</button><div class="hxst"><b>'+(basic?'':sk.e+' ')+sk.n+'</b><small style="color:'+(basic?'#cfd3e6':TIERC[sk.r])+';font-weight:700">'+(basic?'Basic attack':TIERN[sk.r])+' · '+sk.ty+(sk.ult?' · Ultimate':'')+'</small><small>'+sk.d+'</small><small class="hxf">🔬 '+sk.f+'</small>'+(basic?'':'<small class="muted">Cooldown '+sk.cd+'s · mana '+sk.sp+'</small>')+'</div><span class="hxlk">'+(basic?'':op?'✓':'🔒 Lv '+sk.ulv)+'</span></div>';};
+ const vid='<video class="hxvid" src="heroes/video/'+X.h+'.mp4" poster="heroes/img/'+X.h+'.jpg" controls playsinline preload="none"></video>';
+ return '<div class="small muted">Every hero is open. Pick one to fight as in Clan Battles. Playing as a hero raises its mastery, and mastery unlocks its stronger skills.</div><div class="hxgrid">'+cards+'</div>'+
+  '<div class="panel plain hxdet" style="--cc:'+X.c+'"><div class="hxhd"><div><b>'+C.e+' '+C.n+' · '+X.t+'</b><small>'+X.role+'</small><small>'+C.d+'</small></div>'+(v===S.hb.cls?'<span class="hxyou">✓ Your hero</span>':'<button class="gbtn green sm" data-act="hbCls" data-id="'+v+'">Fight as '+C.n+'</button>')+'</div>'+
+  (g3?'<div class="s3d hx3" id="h31v"></div><div class="small muted" style="text-align:center">Drag to turn · tap ▶ on a skill to watch it</div>':vid)+
+  '<div class="hxm"><b>Mastery Lv '+lv+'</b><span class="hxbar big"><em style="width:'+pc(v)+'%"></em></span><small class="muted">'+(lv>=10?'Top mastery reached!':(HXX-xp%HXX)+' XP to Lv '+(lv+1))+' · Win +100 · Draw +60 · Loss +40</small></div>'+
+  '<div class="shead">OUTFIT</div><div class="hxsws">'+sw+'</div><div class="small muted">'+HXON[hxOut(v)]+'. Skin tone and hair colour come from your look. <button class="gbtn sm dark" data-act="hxLook">Change my look</button></div>'+
+  '<div class="shead">SKILLS</div><div class="hxsks">'+row(X.basic)+HSK.filter(s=>s.el===v).map(row).join('')+'</div>'+
+  (g3?'<details class="hxreel"><summary>🎬 Watch the full skill reel</summary>'+vid+'</details>':'')+
+  '<div class="small muted hxcred">3D heroes made in Blender · Voices by ElevenLabs</div></div>';}
+function vHB(){try{S3D.HEROX.load();}catch(e){}let h=vHB30();h=h.replace('>Category</button>','>Heroes</button>');
+ if((UI.hbt||'class')==='class')h=h.replace(/<div class="small muted">Choose the kind of scientist[\s\S]*?<\/div><div class="clsgrid">[\s\S]*?<\/div>/,()=>hxGallery());
+ return h.replace('3 skills + 1 ultimate, all from your category.','3 skills + 1 ultimate, all from your hero.')
+  .replace('Your first ultimate unlocks at hero level 3. Skills have no level here: you rank them up during each Clan Battle as your hero levels up. A skill you already know turns into coins and 🔩 parts.','Play battles as this hero to raise its mastery: new skills unlock at mastery Lv 2, 3, 4 and 6, and the Mythic ultimate at Lv 8. You rank skills up during each Clan Battle as your hero levels up.')
+  .replace(/Switch to the ([^<]*?) category to equip them\./,'Switch to the $1 hero to equip them.');}
+function hxMount(){const host=$('h31v');if(!host||!gfx3()||!window.S3D||!S3D.heroRigScene){if(window.S3D)S3D.unmount('hero31');return;}
+ const v=UI.hxv&&HXD[UI.hxv]?UI.hxv:S.hb.cls;const lk=myLook(),ho=hxOut(v);
+ S3D.mount('hero31','hx'+v+ho+lk.skin+lk.hc,host,h=>S3D.heroRigScene(h,{low:S.settings.gfx==='low',cls:v,look:lk,ho,c:HXD[v].c}));}
+function attach3D(){attach3D30();try{hxMount();}catch(e){console.error(e);}}
+Object.assign(A,{
+ hxView:d=>{if(!HXD[d.id])return;UI.hxv=d.id;sfx('tap');render();},
+ hxOutfit:d=>{if(!HXD[d.id])return;hbInit();S.hb.ho[d.id]=Math.max(0,Math.min(3,+d.i|0));save();sfx('tap');render();},
+ hxPlay:d=>{if(!HXD[d.id])return;try{const sc=S3D.get('hero31');if(sc&&sc.play&&(UI.hxv&&HXD[UI.hxv]?UI.hxv:S.hb.cls)===d.id)sc.play(d.c);}catch(e){}hxSay(d.id,d.c,true);},
+ hxLook:()=>{UI.htab='look';sfx('tap');go('hero');}
+});
 if(window.claude&&window.claude.hot&&window.claude.hot.ready)window.claude.hot.ready(start);else start((window.claude&&window.claude.hot&&window.claude.hot.data)||{});
 })();
 </script>
 <!-- school server bridge (built from src/main.jsx by "npm run build") -->
-<script src="siklab-cloud.js?b=1014202"></script>
+<script src="siklab-cloud.js?b=1015167"></script>
 </body>
 </html>
