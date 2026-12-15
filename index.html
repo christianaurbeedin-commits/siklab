@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>Project SIKLAB v3.1.0</title>
+<title>Project SIKLAB v3.3.0</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -3275,7 +3275,7 @@ body,button,input,select,textarea{font-family:var(--body)}
 .reel58ask{font-weight:800;color:#ffe27a;padding:10px}
 .lsntitle .reel58go{margin-top:12px}
 /* v64 · version badge (top right of the main screens and the login screen) */
-:root{--appver:"v3.1.0"}
+:root{--appver:"v3.3.0"}
 .hud::after{content:var(--appver);position:absolute;right:10px;bottom:-5px;z-index:3;pointer-events:none;font:800 9px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.4px;color:#ffc53d;background:#2b1a03;border:1px solid rgba(255,198,0,.6);border-radius:7px;padding:2px 6px;box-shadow:0 2px 6px rgba(0,0,0,.45)}
 .title.login .lgtop::after{content:var(--appver);position:absolute;top:-10px;right:-6px;z-index:3;pointer-events:none;font:800 10px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.4px;color:#ffc53d;background:rgba(43,26,3,.92);border:1px solid rgba(255,198,0,.6);border-radius:8px;padding:3px 7px}
 /* v64 · reset codes */
@@ -4151,9 +4151,38 @@ body{font-family:var(--body)}
 .hxlk{font:700 12px var(--display);white-space:nowrap;color:#ffe27a}
 .hxreel summary{cursor:pointer;font-weight:700;padding:6px 0}
 .hxcred{text-align:center}
-.hxav{position:relative;display:block;width:100%;height:100%;border-radius:inherit;overflow:hidden}
+.hxav{position:relative;display:block;width:100%;height:100%;border-radius:inherit;overflow:hidden;isolation:isolate}
 .hxav>svg{display:block;width:100%;height:100%}
 .hxav>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;z-index:1}
+/* ===== v3.2 hero revision ===== */
+.hxemb{width:44px;height:44px;flex:none;display:inline-block}
+.hxe{display:inline-flex;align-items:center;vertical-align:-.25em}.hxemb.in{width:1.35em;height:1.35em}
+.hxpic{position:relative;display:block;width:56px;height:56px;border-radius:50%;overflow:hidden;flex:none;background:radial-gradient(circle at 50% 35%,var(--cc,#3a2c8a),#141d45);box-shadow:0 0 0 3px var(--cc,#ffc600),0 0 0 5px #0a0f24}
+.hxpic img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
+.hxpic.xs{width:30px;height:30px;box-shadow:0 0 0 2px var(--cc,#ffc600)}
+.clsb.hxcls{display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center}
+.clsb.hxcls .hxpic{width:52px;height:52px;margin:2px 0 4px}.clsb.hxcls .hxt{color:var(--cc);font-weight:800}
+.outgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.outt{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 4px;border-radius:14px;background:#141d45;border:2px solid #2b3a80;color:#fff;min-width:0;cursor:pointer;font:inherit}
+.outt i{width:34px;height:34px;border-radius:50%;background:var(--sw);border:3px solid #0a0f24;box-shadow:0 0 0 2px rgba(255,255,255,.25)}
+.outt b{font-size:12px;line-height:1.1}.outt small{font-size:10.5px;line-height:1.15;opacity:.85;overflow-wrap:anywhere}
+.outt.on{border-color:#ffc600;box-shadow:0 0 0 2px #ffc600 inset}.outt.lk i{filter:grayscale(.75) brightness(.7)}
+.outt small svg{width:12px;height:12px;vertical-align:-2px}
+.hxswitch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.hxswitch button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 4px;border-radius:14px;background:#141d45;border:2px solid #2b3a80;color:#fff;font:inherit;cursor:pointer}
+.hxswitch button.on{border-color:#ffc600}.hxswitch small{font-weight:700;font-size:11.5px}
+.wart[data-sig]{position:relative;display:inline-block;width:48px;height:48px;flex:none}
+.wart[data-sig] .hxemb{width:100%;height:100%;filter:drop-shadow(0 0 0 var(--tc))}
+.wart[data-sig] i{position:absolute;right:-4px;bottom:-4px;min-width:18px;height:18px;border-radius:9px;background:var(--tc);color:#14112e;font:900 11px/18px var(--display,sans-serif);text-align:center;font-style:normal;border:2px solid #0a0f24}
+.wart.xs[data-sig]{width:22px;height:22px;vertical-align:middle}.wart.xs[data-sig] i{display:none}
+.wcur .wart[data-sig],.sigtop .wart[data-sig]{width:72px;height:72px}
+.sigp{gap:10px}.sigtop{display:flex;gap:12px;align-items:center}.sigtop>div{display:flex;flex-direction:column;gap:2px;min-width:0}.sigtop b{font-size:18px}
+.siglv{display:flex;gap:6px;justify-content:center}.siglv span{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:900 14px var(--display,sans-serif);background:#141d45;border:3px solid #2b3a80;color:#8a93b8}
+.siglv span.on{border-color:var(--tc);color:#fff;background:#1d2a6e}
+.signx{display:flex;flex-direction:column;gap:6px}.signx small{font-size:12px}
+.sigall{display:flex;justify-content:space-between;gap:4px}.sigall span{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px}
+.skb{display:inline-grid;place-items:center;width:1.7em;height:1.7em;margin-right:4px;vertical-align:middle;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:var(--cc,#3a8bff);font-size:.9em}
+@media (max-width:360px){.outgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -36775,6 +36804,7 @@ function islandScene(host,opt){
   const R=opt.r||22,H=opt.h||12;
   if(opt.look){const hero=sciN(opt.look,{p:[0,.6,1.2],s:[1.5,1.5,1.5]});s.add(hero);s.heroN=hero;host.addEventListener('click',e=>{if(e.defaultPrevented)return;if(s.hopT==null||s.hopT>=0)s.hopT=-1;});}
   s.tick=(dt,t)=>{s.tickSea(t);const a=t*.12+(opt.a0||.6);s.cam.p=[Math.sin(a)*R,H,Math.cos(a)*R];s.cam.t=[0,opt.look?1.2:0,0];s.cam.fov=opt.fov||42;if(s.heroN){if(s.hopT===-1)s.hopT=t;const hp=s.hopT!=null?Math.min(1,(t-s.hopT)/.8):1;const sq=hp<1?1+Math.sin(hp*PI*2)*.1:1;s.heroN.r[1]=a+(hp<1?(1-Math.pow(1-hp,3))*PI*2:0);s.heroN.p[1]=.6+Math.abs(Math.sin(t*2.4))*.08+(hp<1?Math.sin(hp*PI)*1.2:0);s.heroN.s=[1.5/Math.sqrt(sq),1.5*sq,1.5/Math.sqrt(sq)];if(hp>=1)s.hopT=null;}};
+  if(s.heroN&&opt.look&&opt.look.cls){s.heroF=rigFollow(s,s.heroN,null,{cls:opt.look.cls,look:opt.look,ho:opt.look.ho});host.addEventListener('click',e=>{if(!e.defaultPrevented&&s.heroF)s.heroF.play('12',1.2);});}
  }
  return s;
 }
@@ -36826,6 +36856,7 @@ function leverScene(host,opt){
   s.keepIn(tL,6);s.keepIn(tR,6);const a=tL.getBoundingClientRect(),c=tR.getBoundingClientRect();const ov=a.right+8-c.left;if(ov>0){tL.style.left=(parseFloat(tL.style.left)-ov/2)+'px';tR.style.left=(parseFloat(tR.style.left)+ov/2)+'px';s.keepIn(tL,6);s.keepIn(tR,6);const a2=tL.getBoundingClientRect(),c2=tR.getBoundingClientRect();if(a2.right+4>c2.left)tL.style.top=(parseFloat(tL.style.top)-a2.height-4)+'px';}
   s.keepIn(tM,4);};
  s.toF=clientX=>{const r=s.cv.getBoundingClientRect();const a=s.project([-4,1.25,0]),c=s.project([4,1.25,0]);if(!a||!c)return s.f;return (clientX-r.left-a.x)/(c.x-a.x)*4;};
+ if(opt.look&&opt.look.cls){s.heroF=rigFollow(s,ava,piv,{cls:opt.look.cls,look:opt.look,ho:opt.look.ho,kids:[arrow]});const l0=s.lift;s.lift=function(){if(s.heroF)s.heroF.play('12',1.2);return l0.apply(this,arguments);};}
  return s;
 }
 
@@ -36880,6 +36911,9 @@ function duelScene(host,opt){
   },k=>k*k);};
  s.cam={p:[0,3.2,9.4],t:[0,1.45,0],fov:40};s.hfov=62;
  s.tick=(dt,t)=>{me.p[1]=.35+Math.abs(Math.sin(t*3))*.08;op.p[1]=.35+Math.abs(Math.sin(t*3+1))*.08;me.r[1]=.5;op.r[1]=-.5;};
+ {const mL=opt.meLook||{},oL=opt.opLook||{};const fM=mL.cls?rigFollow(s,me,null,{cls:mL.cls,look:mL,ho:mL.ho}):null,fO=oL.cls?rigFollow(s,op,null,{cls:oL.cls,look:oL,ho:oL.ho}):null;
+  const a0=s.attack;s.attack=function(dir,o){const F=dir==='r'?fM:fO;if(F)F.play(o&&(o.ult||o.big)?'03':'02',1.6);return a0.apply(this,arguments);};
+  const h0=s.hit;s.hit=function(side){const F=side==='me'?fM:fO;if(F)F.play('11',1.5);return h0.apply(this,arguments);};}
  return s;
 }
 
@@ -37395,7 +37429,7 @@ function mobaScene3(host,opt){const M=opt.M,low=opt.low;const SC=1/40,HW=opt.W/2
  HEROX.UNIT.ready(()=>{try{if(!HEROX.UNIT.has('map'))return;const I0=(opt.islands||[])[0]||{};const R=HEROX.UNIT.build('map',{sand0:I0.sand,grass0:I0.grass},1);if(!R)return;R.root.r[1]=MR<0?PI:0;
   const PK={palm:'p_palm',pine:'p_pine',rock:'p_rock',bush:'p_bush',wall:'p_wall'};let k2=7;const rr=()=>{k2=(k2*9301+49297)%233280;return k2/233280;};
   const items=(opt.trees||[]).map(o=>({k:PK[o.k]||'p_rock',x:X(o.x),z:Z(o.y),ry:rr()*6.283,s:o.k==='palm'?(1.7+o.s*1.1)/2.25:o.k==='pine'?(2.4+o.s)/2.9:o.k==='bush'?Math.max(.5,(o.r/40)/1.75):o.k==='wall'?(o.r/40)/1.15:Math.max(.45,(o.r/40)/.6)}));
-  const TN=new N({geo:HEROX.UNIT.bake(items)});const hm=new N({geo:geo(b=>{opt.homes.forEach((h,i)=>{b.color(TC[i]).cyl(7.6,7.6,.04,30,{p:[X(h[0]),.19,Z(h[1])]});});})});
+  const TN=new N({geo:HEROX.UNIT.bake(items)});TN.hd=2;const hm=new N({geo:geo(b=>{opt.homes.forEach((h,i)=>{b.color(TC[i]).cyl(7.6,7.6,.04,30,{p:[X(h[0]),.19,Z(h[1])]});});})});
   s.root.kids=s.root.kids.filter(q=>q!==GND);s.root.kids.unshift(R.root,TN,hm);R.root.parent=s.root;TN.parent=s.root;hm.parent=s.root;s.mapR=R;}catch(e){console.error(e);}});
  opt.homes.forEach((h,i)=>s.add(new N({geo:geo(b=>b.color(TC[i]).cyl(7.4,7.4,.05,30)),p:[X(h[0]),.2,Z(h[1])],op:.25,em:.6})));
  (opt.decos||[]).forEach(d=>s.add(new N({geo:geo(b=>bldModel(b,d.b)),p:[X(d.x),.16,Z(d.y)],r:[0,(d.ry||0)+RY,0]})));
@@ -37472,8 +37506,8 @@ const GGD={phys:geo(b=>{b.color('#7d8fa8').box(1.3,1.3,.9,{p:[0,1.5,0]}).box(.8,
  const arrow=c=>new N({geo:cg('a'+c,b=>{b.color('#8a5a2a').box(.05,.05,.8);b.color(c).cyl(0,.09,.22,5,{p:[0,0,.48],r:[PI/2,0,0]});}),em:.4});
  const bolt=c=>new N({geo:cg('o'+c,b=>{b.color(c).box(.12,.12,.7);b.color('#ffffff').box(.05,.05,.75);}),em:1});
  const slash=c=>new N({geo:cg('s'+c,b=>{b.color(c);for(let k=-4;k<=4;k++){const a=k/4*.9;b.box(.18,.06,.5,{p:[Math.sin(a)*.9,0,Math.cos(a)*.9],r:[0,a,0]});}}),op:.85,em:1});
- s.cam={p:[0,11,28],t:[0,.4,19],fov:48};s.hfov=44;s.UL=s.UL||.1;let cx=X(M.me.x),cz=Z(M.me.y);
- s.tick=(dt,t)=>{const live=new Set(M.U);
+ s.cam={p:[0,11,28],t:[0,.4,19],fov:opt.view?48:36};s.hfov=44;s.UL=s.UL||.1;let cx=X(M.me.x),cz=Z(M.me.y);
+ s.tick=(dt,t)=>{const live=new Set(M.U);if(window.SKFX&&SKFX.length){const L=SKFX.splice(0);if(s.hdFx)for(const e of L){const n=nodes.get(e.u);s.hdFx(e,n?n.p:[X(e.x),0,Z(e.y)]);}}
   for(const r of IDL)r.step(Math.min(dt,.1));for(let i=GH.length-1;i>=0;i--){const g=GH[i];g.udT+=dt;g.urig.udrive(dt,{dead:1},g);if(g.udT>1.2){s.root.kids=s.root.kids.filter(k=>k!==g);GH.splice(i,1);}}
   for(const [u,n] of nodes)if(!live.has(u)){if(n.urig&&n.vis&&!n.dying&&u.kind!=='shop'){n.dying=1;n.udT=0;GH.push(n);}else s.root.kids=s.root.kids.filter(k=>k!==n);nodes.delete(u);const e=ovs.get(u);if(e)e.remove();ovs.delete(u);}
   const me=M.me,mx=X(me.x),mz=Z(me.y);
@@ -37512,7 +37546,7 @@ const GGD={phys:geo(b=>{b.color('#7d8fa8').box(1.3,1.3,.9,{p:[0,1.5,0]}).box(.8,
   M.nums.forEach(o=>{let el=nums.get(o);if(!el){el=s.tag('<b class="m3num'+(o.big?' big':'')+'" style="color:'+o.c+'">'+o.txt+'</b>','m3t');nums.set(o,el);}s.pin(el,[X(o.x),2.3+o.t*1.6,Z(o.y)]);el.style.opacity=String(1-o.t/.9);});
   if(M.fogD&&s._fv!==M.fogV){s._fv=M.fogV;s.setFog(M.fogD,M.fogN,X(0),Z(0),opt.W*SC);}
   if(!opt.view&&M.me){if(!s._sel){s._sel=ring('#ff4f6d');s._dg=ring('#ff4f6d',1);s.add(s._sel,s._dg);}const tg=M.me.tgt;const so=!!(tg&&!tg.dead&&!tg.fogHide&&M.U.includes(tg));s._sel.vis=so;if(so){const r=(tg.r+16)*SC*1.4;s._sel.s=[r,1,r];s._sel.p=[X(tg.x),.13,Z(tg.y)];s._sel.op=.55+Math.sin(t*8)*.25;}const dg=M.dang;s._dg.vis=!!dg;if(dg){const r=dg.rng*SC;s._dg.s=[r,1,r];s._dg.p=[X(dg.x),.09,Z(dg.y)];s._dg.op=.13+Math.sin(t*5)*.05;}}
-  cx+=(mx-cx)*Math.min(1,dt*6);cz+=(mz-cz)*Math.min(1,dt*6);const land=host.clientWidth>host.clientHeight;if(opt.view){const H=opt.view.h;s.hfov=land?64:52;s.cam.t=[cx,0,cz-H*.1];s.cam.p=[cx,H,cz+H*.62];}else{s.hfov=land?70:44;s.cam.t=[cx,.4,cz-(land?2:2.6)];{const zm=window.camZ48?window.camZ48():1;s.cam.p=[cx,(land?13.5:12.5)*zm,cz+(land?6.4:7.8)*zm];if(M.shake>0){M.shake=Math.max(0,M.shake-dt*2.6);const q=M.shake*.38;s.cam.p=[s.cam.p[0]+(Math.random()-.5)*q,s.cam.p[1]+(Math.random()-.5)*q,s.cam.p[2]+(Math.random()-.5)*q];}};}};
+  cx+=(mx-cx)*Math.min(1,dt*6);cz+=(mz-cz)*Math.min(1,dt*6);const land=host.clientWidth>host.clientHeight;if(opt.view){const H=opt.view.h;s.hfov=land?64:52;s.cam.t=[cx,0,cz-H*.1];s.cam.p=[cx,H,cz+H*.62];}else{s.hfov=land?56:40;s.cam.t=[cx,.8,cz-(land?1.4:2.2)];{const zm=window.camZ48?window.camZ48():1;s.cam.p=[cx,(land?10.4:11.5)*zm,cz+(land?6.6:7.4)*zm];if(M.shake>0){M.shake=Math.max(0,M.shake-dt*2.6);const q=M.shake*.38;s.cam.p=[s.cam.p[0]+(Math.random()-.5)*q,s.cam.p[1]+(Math.random()-.5)*q,s.cam.p[2]+(Math.random()-.5)*q];}};}};
  return s;}
 /* ===================== v3.1 · animated scientist heroes (made in Blender) ===================== */
 const HEROX=(function(){
@@ -37523,16 +37557,18 @@ const HEROX=(function(){
  const ready=f=>{if(st===2||st===3){if(f)f();return st===2;}if(f)waits.push(f);load();return false;};
  const d64=(t,T)=>{const b=atob(t),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return new T(u.buffer);};
  /* ---------- colours: skin and hair from the player's look, outfit = hue shift ---------- */
- const OUT=[0,150,215,300];
+ /* v3.2: 8 outfits. Numbers are hue shifts; 1000+ means a fixed hue (1042 = MLQ gold) */
+ const OUT=[0,150,215,300,60,100,250,1042];
  const rgb2hsl=c=>{const r=c[0],g=c[1],b=c[2],mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2;let h=0,s=0;if(mx!==mn){const d=mx-mn;s=l>.5?d/(2-mx-mn):d/(mx+mn);h=mx===r?(g-b)/d+(g<b?6:0):mx===g?(b-r)/d+2:(r-g)/d+4;h/=6;}return [h,s,l];};
  const hsl2rgb=(h,s,l)=>{if(!s)return [l,l,l];const f=(p,q,t)=>{t=(t+1)%1;return t<1/6?p+(q-p)*6*t:t<.5?q:t<2/3?p+(q-p)*(2/3-t)*6:p;};const q=l<.5?l*(1+s):l+s-l*s,p=2*l-q;return [f(p,q,h+1/3),f(p,q,h),f(p,q,h-1/3)];};
- const tintRGB=(c,ho)=>{ho=ho|0;if(ho<=0)return c;const x=rgb2hsl(c);if(x[1]<.25||x[2]<.1||x[2]>.93)return c;return hsl2rgb((x[0]+OUT[ho%OUT.length]/360)%1,x[1],x[2]);};
+ const tintRGB=(c,ho)=>{ho=ho|0;if(ho<=0)return c;const x=rgb2hsl(c);if(x[1]<.25||x[2]<.1||x[2]>.93)return c;const o=OUT[ho%OUT.length];if(o>=1000)return hsl2rgb((o-1000)/360,Math.max(x[1],.78),x[2]);return hsl2rgb((x[0]+o/360)%1,x[1],x[2]);};
  const toHex=c=>'#'+c.map(v=>('0'+Math.round(Math.max(0,Math.min(1,v))*255).toString(16)).slice(-2)).join('');
  const tint=(h,ho)=>toHex(tintRGB(hex(h),ho));
  const SLOTD={skin:'#eab894',hair:'#1b1410',team:'#46a6ff',team2:'#2557a8',teame:'#7fd0ff'};
  const colOf=(c,L,ho)=>c==='skin'?hex(L.skin||SLOTD.skin):c==='hair'?hex(L.hc||SLOTD.hair):c[0]!=='#'?hex(L[c]||SLOTD[c]||'#cccccc'):tintRGB(hex(c),ho);
  /* ---------- decode one hero once ---------- */
  const PREP={};
+ const hdMark=(n,v)=>{n.hd=v;for(const k of n.kids)hdMark(k,v);};
  function gparts(m){const G={};m.forEach(p=>{const q=d64(p.p,Uint16Array),nq=d64(p.n,Int8Array),I=d64(p.i,Uint16Array),b=p.b;
     const k=(p.e?'e':'')+(p.a<1?'a'+p.a:'');const g=G[k]||(G[k]={e:p.e,a:p.a,parts:[]});const P=new Float32Array(I.length*3),Nn=new Float32Array(I.length*3);
     for(let t=0;t<I.length;t++){const i=I[t]*3;for(let c=0;c<3;c++){P[t*3+c]=b[c]+q[i+c]/65535*b[3+c];Nn[t*3+c]=nq[i+c]/127;}}g.parts.push({c:p.c,P,N:Nn});});
@@ -37592,7 +37628,7 @@ const HEROX=(function(){
    if(j.G.length===1&&!(j.G[0].a<1)){const G=j.G[0];n.geo=gget(P,i,G,L,ho);n.em=G.e?.9:0;}else j.G.forEach(G=>{n.add(new N({geo:gget(P,i,G,L,ho),em:G.e?.9:0,op:G.a<1?G.a:1}));});return n;});}
  function build(cls,look,ho){const h=MAP[cls];if(!h||st!==2)return null;const P=prep(h);if(!P)return null;const L=look||{};ho=ho|0;
   const nodes=mkNodes(P,L,ho);
-  P.J.forEach((j,i)=>{if(j.u>=0)nodes[j.u].add(nodes[i]);});const root=new N({s:[SC,SC,SC]});root.add(nodes[P.root]);
+  P.J.forEach((j,i)=>{if(j.u>=0)nodes[j.u].add(nodes[i]);});const root=new N({s:[SC,SC,SC]});root.add(nodes[P.root]);hdMark(nodes[P.root],1);
   const fxRoot=new N();root.add(fxRoot);const fx=P.XN.map((x,i)=>{const G=P.XG[x.g]||[];const n=new N({s:[0,0,0]});G.forEach((g,gi)=>{const c=new N({geo:gget(P,'x'+x.g+'_'+gi,g,L,-1),em:g.e?1:0,op:g.a<1?g.a:1});if(G.length===1){n.geo=c.geo;n.em=c.em;n.op=c.op;}else n.add(c);});return n;});
   return new Rig(P,nodes,root,cls,fx,fxRoot);}
  /* swap a battle hero's simple body for the rig (when the models are loaded) */
@@ -37609,7 +37645,7 @@ const HEROX=(function(){
   Object.keys(H.a).forEach(ck=>{const a=H.a[ck],T={};Object.keys(a.t).forEach(ji=>{T[ji]=d64(a.t[ji],Int16Array);});A[ck]={n:a.n,f:a.f,T,X:{},xs:[]};K[ck.slice(0,2)]=ck;});
   return UPREP[k]={h:'u_'+k,J,A,K,root:H.root,XG:[],XN:[]};}
  function ubuild(k,cols,sc){if(ust!==2)return null;const P=uprep(k);if(!P)return null;const nodes=mkNodes(P,cols||{},0);
-  P.J.forEach((j,i)=>{if(j.u>=0)nodes[j.u].add(nodes[i]);});const s0=sc||1,root=new N({s:[s0,s0,s0]});root.add(nodes[P.root]);const R=new Rig(P,nodes,root,k);R.t=Math.random()*3;return R;}
+  P.J.forEach((j,i)=>{if(j.u>=0)nodes[j.u].add(nodes[i]);});hdMark(nodes[P.root],k==='map'||k.slice(0,2)==='p_'?2:k.slice(0,2)==='b_'||k==='gate'||/^s(phys|chem|bio|earth)$/.test(k)?3:1);const s0=sc||1,root=new N({s:[s0,s0,s0]});root.add(nodes[P.root]);const R=new Rig(P,nodes,root,k);R.t=Math.random()*3;return R;}
  /* unit driver: idle / walk / attack / hit / die from the unit's state */
  Rig.prototype.udrive=function(dt,u,n){dt=Math.min(dt,.1);
   const x=n.p[0],z=n.p[2];if(this.lx!=null&&Math.hypot(x-this.lx,z-this.lz)>.003)this.mvT=.2;else this.mvT=Math.max(0,this.mvT-dt);this.lx=x;this.lz=z;
@@ -37647,6 +37683,16 @@ function heroRigScene(host,opt){
  const d0=s.dispose;if(d0)s.dispose=function(){s.gone=1;return d0.apply(this,arguments);};
  return s;
 }
+/* v3.2: show the player's Blender hero in place of an old simple body.
+   The rig follows the old node every frame (position, turn, squash) and the old body is hidden once the rig is ready.
+   If the hero models are missing, the old body simply stays. */
+function rigFollow(s,m,par,o){o=o||{};if(!m||!o.cls||!HEROX.MAP[o.cls])return null;
+ const hd=new N({p:m.p.slice(),r:m.r.slice(),s:m.s.slice()});(par||s).add(hd);const F={hd,R:null};
+ HEROX.ready(()=>{if(s.gone)return;const R=HEROX.build(o.cls,o.look||{},o.ho|0);if(!R)return;R.root.s=[1,1,1];if(o.ry)R.root.r=[0,o.ry,0];hd.add(R.root);
+  if(o.kids&&m.kids){o.kids.forEach(k=>{m.kids=m.kids.filter(x=>x!==k);hd.add(k);});}m.vis=false;F.R=R;});
+ const tk=s.tick;s.tick=function(dt,t){if(tk)tk.call(this,dt,t);hd.p=m.p.slice();hd.r=m.r.slice();hd.s=m.s.slice();
+  if(F.R){const R=F.R;if(R.act&&R.done)R.play('01',{loop:1});else if(!R.act&&R.cur!=='01')R.play('01',{loop:1});R.step(Math.min(dt||0,.1));}};
+ F.play=(c,sp)=>{if(F.R&&F.R.has(c))F.R.play(c,{act:1,sp:sp||1.3});};return F;}
 /* preview of one battle piece (used for checks and the lab gallery) */
 function unitRigScene(host,opt){
  const s=new Scene(host,{bg:opt.bg||'#1f4f35',fog:opt.bg||'#1f4f35',fogN:30,fogF:60,low:opt.low});s.light=norm([.4,1,.7]);
@@ -38775,7 +38821,7 @@ const TIPS={
  quests:['Quests','Main: the Adventure islands. Side quests: small jobs with small rewards. Daily: login gifts and missions. Getting Started shows what to try next.'],
  events:['Events','Your teacher can run limited-time events with special quests and rewards. Paste the event or class code your teacher shares.'],
  collection:['Collection','Cards come from capsules. Scientist sets give special rewards. Badges show what you have achieved; tap one to see it in 3D.'],
- store:['Store','Spend coins on power-ups, frames, lab coats and class perks your teacher allows. Coins never buy grades.'],
+ store:['Store','Spend coins on power-ups, frames, hero outfits and class perks your teacher allows. Coins never buy grades.'],
  hero:['My Hero','Change your hero’s look, check your gear, and open Hero Battle to set skills, weapons and attributes.']
 };
 const GUIDE=[
@@ -39553,7 +39599,7 @@ function finishRun8(st,o){
   const m=mastery();if(m)ex.push(m);
   let tier=['wood','wood','silver','gold'][o.stars];if(st.boss&&o.flawless)tier='legend';
   Object.assign(res,chestFor(tier,ex));
-  if(st.skin&&fs.first){const k=SKINS.find(x=>x.id===st.skin);res.lines.push('New lab coat unlocked: '+k.n+'!');}
+  if(st.skin&&fs.first){const k=SKINS.find(x=>x.id===st.skin);S.coins+=150;res.lines.push('🪙 First-clear bonus: +150 coins'+(k?' (was the '+k.n+' coat)':''));}
   const I=islById(st.isl);if(st.id===I.final){badge('fin_'+I.id);const N2=ISLANDS[ISLANDS.indexOf(I)+1];if(N2&&fs.first)res.lines.push(N2.n+' (Quarter '+N2.q+': '+N2.s+') is now open!');}
   const nx=nextStage(st.id);res.next=nx?{label:nx.isl!==st.isl?'Next island ▶':nx.name,v:nx.id}:null;}
  save();return res;}
@@ -39890,7 +39936,7 @@ function useAb(id){const ctx=V.name==='match'?M:V.name==='raid'?RD:null;if(!ctx|
 function coatTile(k){const own=skinOwned(k.id),on=(S.hero.look.coat||'classic')===k.id;const Lk=lookOf({look:Object.assign({},S.hero.look,{coat:k.id})});
  return '<div class="ct'+(on?' on':'')+(own?'':' lk')+'">'+portrait(Lk)+'<b>'+k.n+'</b>'+(on?'<small style="color:var(--trim);font-weight:700">Wearing</small>':own?'<button class="gbtn green sm" data-act="coat" data-id="'+k.id+'">Wear</button>':k.price?'<button class="gbtn sm" data-act="buySkin" data-id="'+k.id+'" '+(S.coins<k.price?'disabled':'')+'>'+coinSVG+k.price+'</button>':'<small>🔒 '+k.how+'</small>')+'</div>';}
 function vStore37(){const tab=UI.stab||'power';
- if(tab==='skins')return topbar('STORE')+'<div class="pad"><div class="tabs" role="group" aria-label="Store"><button data-act="stab" data-t="power" aria-pressed="false">Power-ups</button><button data-act="stab" data-t="looks" aria-pressed="false">Frames</button><button data-act="stab" data-t="skins" aria-pressed="true">Coats</button><button data-act="stab" data-t="perks" aria-pressed="false">Perks</button></div><div class="small muted" style="text-align:center">Lab coats change how your Head Scientist looks. Most are earned by playing; one can be bought.</div><div class="coatgrid">'+SKINS.map(coatTile).join('')+'</div></div>';
+ if(tab==='skins')return topbar('STORE')+'<div class="pad"><div class="tabs" role="group" aria-label="Store"><button data-act="stab" data-t="power" aria-pressed="false">Power-ups</button><button data-act="stab" data-t="looks" aria-pressed="false">Frames</button><button data-act="stab" data-t="skins" aria-pressed="true">Coats</button><button data-act="stab" data-t="perks" aria-pressed="false">Perks</button></div><div class="small muted" style="text-align:center">Outfits recolour your 3D hero. Most are earned by playing; one can be bought.</div><div class="coatgrid">'+SKINS.map(coatTile).join('')+'</div></div>';
  let out=vStore0().replace('>Looks</button>','>Frames</button><button data-act="stab" data-t="skins" aria-pressed="false">Coats</button>').replace('>Class perks</button>','>Perks</button>');
  if(tab==='power')out=out.replace('you earn them by playing.</div>','you earn them by playing.</div><div class="sitem"><div class="sic"><span style="font-size:28px">⚡</span></div><div class="sit"><b>Spark Pack</b><small>+4 sparks right now. Limit 2 a day.</small><small class="own">'+(2-S.spark.n)+' left today</small></div><button class="gbtn sm" data-act="buySpark" '+(S.coins<60||S.spark.n>=2?'disabled':'')+'>'+coinSVG+'60</button></div>');
  return out;}
@@ -39929,7 +39975,7 @@ function warModal8(m){const I0=m.id&&islById(m.id);
  case 'stage':{const n=stageById(m.id),best=S.best[n.id],I=islById(n.isl);const t=n.topics.map(topicById);const cid=n.card||n.card3;
   return '<div class="small muted" style="text-align:center;font-weight:700">Q'+I.q+' · '+I.n.toUpperCase()+' · STAGE '+n.n+(n.boss?' · BOSS':'')+'</div><div class="ptitle outline" style="font-size:28px">'+n.name.toUpperCase()+'</div><div style="display:flex;justify-content:center;gap:4px">'+[0,1,2].map(i=>'<span style="width:36px;height:36px;display:inline-block">'+starSVG(best&&i<best.stars)+'</span>').join('')+'</div>'+(best&&best.score?'<div class="d num" style="text-align:center">Best: '+best.score+'</div>':'')+'<p style="margin:0">'+n.blurb+'</p>'+
   '<div class="comp"><b>'+(t.length>2?I.term.toUpperCase()+' · QUARTER REVIEW':t.map(x=>x.w.toUpperCase()).filter((v,i,a)=>a.indexOf(v)===i).join(' & '))+'</b>'+(t.length>2?'Mixes every '+I.s+' topic of the quarter.':t.length>1?'<ul class="blist">'+t.map(x=>'<li>'+x.c+'</li>').join('')+'</ul>':t.map(x=>x.c).join(' '))+'</div>'+
-  '<div class="rwlist"><b>Rewards</b><span>• 1★ Sample</span><span>• 2★ Specimen</span><span>• 3★ Reactor capsule</span>'+(n.boss?'<span>• Flawless: Quantum capsule</span>':'')+(cid?'<span>• Card: '+cardById(cid).n+(n.card3?' (3★)':'')+'</span>':'')+(n.skin?'<span>• New lab coat</span>':'')+'</div>'+
+  '<div class="rwlist"><b>Rewards</b><span>• 1★ Sample</span><span>• 2★ Specimen</span><span>• 3★ Reactor capsule</span>'+(n.boss?'<span>• Flawless: Quantum capsule</span>':'')+(cid?'<span>• Card: '+cardById(cid).n+(n.card3?' (3★)':'')+'</span>':'')+(n.skin?'<span>• First clear: +150 coins</span>':'')+'</div>'+
   ((n.type==='rush'||n.type==='boss')&&S.inv.heart>0?'<button class="toggle" data-act="toggleHeart"><span>Use an Extra Heart (you have '+S.inv.heart+')</span><span>'+(UI.useHeart?'ON':'OFF')+'</span></button>':'')+
   '<button class="gbtn green block" data-act="play" data-v="'+n.id+'">'+(n.type==='boss'?'Fight!':'Play')+' · ⚡1</button><p class="note" style="margin:0">For teachers: '+n.teach+'</p>';}
  case 'locked':{const n=stageById(m.id),I=islById(n.isl),prev=ISLANDS[ISLANDS.indexOf(I)-1];
@@ -40412,7 +40458,7 @@ Object.assign(ART,{
 /* ===================== v10 · TITLE HEADING ===================== */
 function vTitle19(){let h=vTitle9();
  if(!S.hero&&UI.creating)return h.replace('<div class="ptitle outline" style="font-size:24px">CREATE YOUR HERO</div>',schoolHead('sm')+'<div class="ptitle outline" style="font-size:24px">CREATE YOUR HERO</div>');
- return h.replace(schoolStrip('tstrip'),'').replace('<div class="logowrap">',schoolHead()+'<div class="logowrap">').replace('Prototype v9','v3.1.0');}
+ return h.replace(schoolStrip('tstrip'),'').replace('<div class="logowrap">',schoolHead()+'<div class="logowrap">').replace('Prototype v9','v3.3.0');}
 function vHome10(){let h=vHome9().replace(schoolStrip('lob'),'');const t=S.hb.tr;
  return h.replace('<div class="ltiles">','<div class="ltiles three">').replace('<button class="ltile base"','<button class="ltile sd" data-act="go" data-v="hb"><span class="li sdi">⚔️</span><span><b>CLAN BATTLE</b><small>Hero battle · '+t+' 🏆</small></span></button><button class="ltile base"');}
 /* ===================== v10 · SCIENCE CAPSULES ===================== */
@@ -41111,7 +41157,7 @@ const KSND={stun:'clang',bolt:'zap',dot:'splash',nova:'boom',slow:'wind',push:'w
 function voiceSay(txt){if(S.settings.voice===false)return;try{if(!('speechSynthesis' in window))return;const u=new SpeechSynthesisUtterance(txt+'!');u.rate=1.08;u.pitch=1.15;u.volume=1;const vs=speechSynthesis.getVoices();const en=vs.find(v=>/^en[-_]/i.test(v.lang));if(en)u.voice=en;speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
 function mCast(u,k){if(u.studying)return false;const ok=mCast12(u,k);if(!ok)return ok;const s=k.s;const near=MB.me&&Math.hypot(u.x-MB.me.x,u.y-MB.me.y)<1000;
  MB.fx.push({k:'ring',x:u.x,y:u.y,r:s.ult?110:70,c:ELC[s.el],t:0,d:.45,fill:1});
- u.castId=s.id;u.castN=(u.castN||0)+1;const hxv=u===MB.me&&s.clip&&HXD[u.C.id];if(hxv)hxSay(u.C.id,s.clip);
+ u.castId=s.id;u.castN=(u.castN||0)+1;hd80Cast(u,s);const hxv=u===MB.me&&s.clip&&HXD[u.C.id];if(hxv)hxSay(u.C.id,s.clip);
  if(near&&!hxv){snd(KSND[s.k]||'magic',u.x,u.y);if(s.ult)snd('boom',u.x,u.y,.6);}
  if(u===MB.me){if(!hxv)voiceSay(s.n);mNum(u.x,u.y-60,s.e+' '+s.n.toUpperCase()+'!','#ffe27a',true);}else if(near&&s.ult)mNum(u.x,u.y-60,s.e+' '+s.n,u.side?'#ff8fa3':'#7fd0ff',true);
  return ok;}
@@ -45262,7 +45308,7 @@ function setHTML45(){const t=UI.setab||'game';const st=S.settings||{};let b='';
   '<div class="sgrp"><b>HELP</b>'+tgl('mgo','','📖 How to play','›',' data-v="guide"')+tgl('toEvents','','🔑 Enter a teacher code','›')+'</div>'+
   '<div class="sgrp"><b>PLAY TIME</b><div class="small">'+'Played today: <b>'+playMin()+(lim?' of '+lim:'')+' min</b>'+(S.teacher&&S.teacher.quiet?' · Quiet hours 10 PM–5 AM':'')+'. Rest your eyes every 20–30 minutes.</div></div>';}
  else if(t==='sound')b='<div class="sgrp"><b>MUSIC</b>'+tgl('tog','music','🎵 Music',!!st.music)+slider('mvol','Music volume',st.mvol)+'</div><div class="sgrp"><b>EFFECTS</b>'+tgl('tog','sfx','🔔 Sound effects',!!st.sfx)+tgl('togVoice','','🗣️ Skill voice (says the skill name)',st.voice!==false)+slider('vol','Overall volume',st.vol)+'</div>';
- else if(t==='gfx')b='<div class="sgrp"><b>GRAPHICS</b>'+tgl('gfx','','✨ 3D engine',gfxLabel())+(S.settings.gfx==='babylon'?tgl('fx55','','💥 Glow and particles',!S.settings.fxOff):'')+tgl('landscape','','⤢ Landscape full screen','›')+'</div><div class="small muted" style="text-align:center">'+bj54Note()+'<b>Babylon.js</b> is the new 3D engine. If 3D looks wrong or slow, tap above for <b>Three.js</b>, <b>3D low</b> or <b>2D</b>. Use <b>2D</b> on older phones for longer battery life.</div>';
+ else if(t==='gfx')b='<div class="sgrp"><b>GRAPHICS</b>'+tgl('gfx','','✨ 3D engine',gfxLabel())+(S.settings.gfx==='babylon'?tgl('fx55','','💥 Glow and particles',!S.settings.fxOff)+tgl('hd80','','🌅 HD effects (bloom, shine, water)',!S.settings.hdOff):'')+tgl('landscape','','⤢ Landscape full screen','›')+'</div><div class="small muted" style="text-align:center">'+bj54Note()+'<b>Babylon.js</b> is the new 3D engine. If 3D looks wrong or slow, tap above for <b>Three.js</b>, <b>3D low</b> or <b>2D</b>. Use <b>2D</b> on older phones for longer battery life.</div>';
  else{const sec=typeof SEC!=='undefined'&&SEC.k;b='<div class="sgrp"><b>PLAYER</b><div class="small">Playing as <b>'+esc(S.hero?S.hero.name:'—')+'</b>'+(sec?' · password protected':'')+' · progress is saved on this device</div>'+
   (sec?tgl('chPw','','🔑 Change password','›')+tgl('lgLock','','🔒 Lock the game','›'):'')+'</div>'+
   '<button class="gbtn red block" data-act="askLogout">⎋ Log out</button>'+
@@ -45882,7 +45928,7 @@ function hbLockNote(h){if(h)return h;hbInit();const C=clsOf();
  return h;}
 /* creation form: category + crown */
 function obExtras(){const ob=UI.ob||{};return '<div class="field"><label>Your hero <small class="muted">(you can switch any time in Hero Battle)</small></label><div class="clsgrid ob">'+CLASSES.map(c=>clsCard(c,ob.cls===c.id,'obCls')).join('')+'</div></div>'+
- '<div class="field"><label for="obcrown">👑 My future profession <small class="muted">(written on your crown hat)</small></label><input id="obcrown" maxlength="16" autocomplete="off" placeholder="e.g. Civil Engineer" value="'+esc(ob.crown||'')+'"></div>';}
+ '<div class="field"><label for="obcrown">🎓 My future profession <small class="muted">(shown on your hero card)</small></label><input id="obcrown" maxlength="16" autocomplete="off" placeholder="e.g. Civil Engineer" value="'+esc(ob.crown||'')+'"></div>';}
 A.obCls=d=>{UI.ob=UI.ob||{name:'',look:{skin:1,hair:0,hc:0}};const n=$('nick');if(n)UI.ob.name=n.value;const c=$('obcrown');if(c)UI.ob.crown=c.value;UI.ob.cls=d.id;sfx('tap');render();};
 document.addEventListener('input',e=>{if(e.target.id==='obcrown'){UI.ob=UI.ob||{};UI.ob.crown=e.target.value;}if(e.target.id==='nick'||e.target.id==='obcrown'){const b=$('obgo');if(b)b.disabled=!(($('nick')||{}).value||'').trim()||!(UI.ob&&UI.ob.cls);}});
 let OBP=null;
@@ -47569,7 +47615,7 @@ function hb44Card(){const C=clsOf(),W=wpOf(S.hb.wpn);const w=S.hb.w||0,l=S.hb.l|
  const col={earth:'#ff8a3d',bio:'#38e08f',phys:'#46a6ff',chem:'#c77dff'}[C.id]||'#ffc600';
  return '<div class="panel hbhead hb44" style="--cc:'+col+'"><div class="hb44top"><div class="hb44ava">'+portrait()+'<span class="hb44lv">Lv '+lv()+'</span></div><div class="hb44id"><b class="hb44nm">'+esc(S.hero.name)+'</b><span class="hb44cls">'+C.e+' '+C.n+'</span><div class="hb44tags">'+tags.map(t=>'<i>'+esc(t.charAt(0).toUpperCase()+t.slice(1))+'</i>').join('')+(mySec()?'<i class="sec">🏫 '+esc(secShort(mySec()))+'</i>':'')+'</div></div></div>'+
   '<div class="hb44stats"><div><small>HERO POWER</small><b>⚔ '+heroPow()+'</b></div><div><small>TROPHIES</small><b>🏆 '+(S.hb.tr||0)+'</b></div><div><small>WINS · LOSSES</small><b>'+w+' · '+l+'</b></div><div><small>WIN RATE</small><b>'+wr+'</b></div></div>'+
-  (W?'<button class="hb44wpn" data-act="hbt" data-t="weapon"><span class="hb44wa">'+weaponArt(W)+'</span><span class="hb44wt"><small>WEAPON</small><b>'+esc(W.n)+'</b></span><span class="hb44go">Change ›</span></button>':'')+'</div>';}
+  (W?'<button class="hb44wpn" data-act="hbt" data-t="weapon"><span class="hb44wa">'+weaponArt(W)+'</span><span class="hb44wt"><small>'+(W.sig?'WEAPON · LV '+W.lv:'WEAPON')+'</small><b>'+esc(W.n)+'</b></span><span class="hb44go">'+(W.sig?'Forge ›':'Change ›')+'</span></button>':'')+'</div>';}
 function vHB30(){let h=vHB43();const i=h.indexOf('<div class="panel hbhead">');if(i<0)return h;let d=0,j=i;const re=/<div\b|<\/div>/g;re.lastIndex=i;let m;while((m=re.exec(h))){d+=m[0]==='</div>'?-1:1;if(d===0){j=m.index+6;break;}}return h.slice(0,i)+hb44Card()+h.slice(j);}
 
 /* ===================== v44.2 · remove a player from the login screen, teacher profile ===================== */
@@ -47906,8 +47952,8 @@ function vLogin(){let h=vLogin44L();const L=UI.lg||{};
  if(L.step==='pick'&&fbOn()){const i=h.indexOf('data-act="lgNew"');if(i>0){const j=h.indexOf('</button>',i)+9;h=h.slice(0,j)+'<button class="gbtn blue block lgcloud" data-act="clLg">☁️ I have an account</button>'+clGetApp()+h.slice(j);}}
  if(L.step==='cloud')h=loginShell('<form class="lgcard" id="clform" novalidate><div class="lgh">LOG IN</div><div class="lgsub">Use the nickname and password you made when you signed up. Your save comes from the school server.</div><input id="clnick" maxlength="14" placeholder="Nickname" autocomplete="username" aria-label="Nickname" value="'+esc(L.nick||'')+'" autocapitalize="off" spellcheck="false">'+clInp('clpw','Password','current-password')+
   '<div class="lgerr" role="alert">'+(L.err||'')+'</div><button class="gbtn green block" type="submit"'+(L.busy?' disabled':'')+'>'+(L.busy?'☁️ Getting your save…':'Log in ▶')+'</button><button class="lglink" type="button" data-act="lgBack">‹ Back</button></form>');
- if(fbOn())h=h.replace('🔐 Saves are encrypted on this device · Project SIKLAB v44','🔐 Encrypted saves · ☁️ synced to the school server · Project SIKLAB v3.1.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));
- return h.replace(/Project SIKLAB v44/g,'Project SIKLAB v3.1.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));}
+ if(fbOn())h=h.replace('🔐 Saves are encrypted on this device · Project SIKLAB v44','🔐 Encrypted saves · ☁️ synced to the school server · Project SIKLAB v3.3.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));
+ return h.replace(/Project SIKLAB v44/g,'Project SIKLAB v3.3.0'+(window.FB&&FB.cfg&&FB.cfg.build?' · build '+FB.cfg.build:''));}
 function clGetApp(){if(!window.FB||FB.native)return '';const ua=navigator.userAgent;const ios=/iPad|iPhone|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);const sa=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
  if(/Android/i.test(ua)&&FB.cfg&&FB.cfg.apk)return '<a class="lglink lgapp" href="'+esc(FB.cfg.apk)+'" rel="noopener">📱 Get the Android app</a>';
  if(ios&&!sa)return '<div class="lgsub small lgapp">📱 iPhone: tap Share › <b>Add to Home Screen</b> to open SIKLAB like an app.</div>';return '';}
@@ -48536,7 +48582,7 @@ function hbBuildHost(H,rid,L){const md=H.mode;const bd=S.settings.bdiff;S.settin
  L.forEach((p,i)=>{B.net.nm[p.uid]=p.n;if(p.uid===CL.uid){B.net.pl[p.uid]={uid:p.uid,hu:B.me,side:0,self:1};return;}
   const side=p.team===0||p.team===1?p.team:i%2?1:0;const old=B.U.find(h=>h.kind==='hero'&&h.side===side&&!h.me&&!h.rem);if(!old)return;
   let lo;try{lo=hbClean(JSON.parse(p.l||'{}'));}catch(e){lo=hbClean({});}lo.n=lo.n||p.n;
-  const nh=mHero(side,{nm:lo.n,cls:lo.cls,wpn:lo.wpn,wl:lo.wl,skills:lo.skills,look:lo.look,kit:lo.kit,pow:1,role:old.role,uid:old.uid});
+  const nh=mHero(side,{nm:lo.n,cls:lo.cls,wpn:lo.wpn,wl:lo.wl,skills:lo.skills,look:lo.look,ho:lo.ho,kit:lo.kit,pow:1,role:old.role,uid:old.uid});
   nh.x=old.x;nh.y=old.y;nh.sk.forEach(k=>{if(k)k.r=0;});nh.pts=1;hbMana(nh);nh.rem=p.uid;nh.gold=old.gold;
   B.U[B.U.indexOf(old)]=nh;if(B.foe===old)B.foe=nh;
   B.net.pl[p.uid]={uid:p.uid,hu:nh,side,seen:Date.now(),ci:0,ev:[],j:null};});
@@ -51919,7 +51965,7 @@ RL.reels.E10=mkReel2({id:'E10',isle:ISLE,title:'Is your family ready for a disas
 
 /* ============ v64 · SIKLAB 2.0.0: version badge · teacher reset codes · delete Monitoring entries ============ */
 /* version: MAJOR.MINOR.PATCH (MAJOR = big change for a new school year, MINOR = new features, PATCH = fixes only) */
-const APP_VER='3.1.0';window.SIKLAB_VER=APP_VER;
+const APP_VER='3.3.0';window.SIKLAB_VER=APP_VER;
 try{document.documentElement.style.setProperty('--appver','"v'+APP_VER+'"');}catch(e){}
 
 /* ---------- 1. learner: keep a copy of the save key on the server so a teacher can make a reset code ---------- */
@@ -55049,10 +55095,582 @@ Object.assign(A,{
  hxPlay:d=>{if(!HXD[d.id])return;try{const sc=S3D.get('hero31');if(sc&&sc.play&&(UI.hxv&&HXD[UI.hxv]?UI.hxv:S.hb.cls)===d.id)sc.play(d.c);}catch(e){}hxSay(d.id,d.c,true);},
  hxLook:()=>{UI.htab='look';sfx('tap');go('hero');}
 });
+/* ===================== v3.2 · HERO REVISION =====================
+   The 6 Blender heroes are now the only heroes, so everything around them follows the models:
+   1. Signature weapons: each hero carries the one weapon you see in 3D, forged from Lv 1 to 5 (replaces the 26 swappable weapons).
+   2. Hero outfits: 8 outfits that recolour the 3D hero (replaces lab coats, costume sets, hats, masks, accessories, auras,
+      props and hair styles, which the new heroes cannot wear). Coins spent on old items are given back once.
+   3. Hero icons: portrait photos for heroes and drawn emblem badges instead of emojis.
+   4. The player's Blender hero also stands on the home island, in 1v1 duels and on the lever stage.
+   5. Fixes: mana named the same everywhere, "Ultimate" shown once, skill tier "Starter" instead of "Basic",
+      own AI item builds for the Astronomer and Engineer, outfits sent to classmates in online battles. */
+const HXK=['earth','bio','phys','chem','astro','eng'];
+const hxName=c=>(HXD[c]&&HXD[c].n)||'';
+const hxImg=c=>'heroes/img/'+(HXD[c]||HXD.bio).h+'.jpg';
+let HEU=0;
+const shd32=(c,k)=>{const n=parseInt(String(c).slice(1),16);let r=n>>16,g=n>>8&255,b=n&255;const t=k<0?0:255,a=Math.abs(k);r=Math.round(r+(t-r)*a);g=Math.round(g+(t-g)*a);b=Math.round(b+(t-b)*a);return '#'+((1<<24)+(r<<16)+(g<<8)+b).toString(16).slice(1);};
+/* ---------- 3. hero emblems (original drawings, white symbol on a hexagon in the hero's colour) ---------- */
+const HXG={
+ earth:'<path d="M21 47 39 29" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M31 15l18 18-7 7-18-18z" fill="#fff"/><path d="M16 51c-3 4 0 7 3 5 2-2 0-4-3-5z" fill="#ffd27a"/>',
+ bio:'<path d="M24 13c17 9 17 29 0 38M40 13c-17 9-17 29 0 38" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M27 21h10M25 32h14M27 43h10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>',
+ phys:'<path d="M20 13q24 19 0 38" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/><path d="M20 13v38" stroke="#fff" stroke-width="1.6"/><path d="M38 14l-7 16h8l-6 18 14-22h-8l6-12z" fill="#fff"/>',
+ chem:'<path d="M26 13h12M28.5 13v13L18 46a4 4 0 0 0 3.6 6h20.8a4 4 0 0 0 3.6-6L35.5 26V13" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M22 41h20l3.4 6a2.6 2.6 0 0 1-2.3 3.8H20.9a2.6 2.6 0 0 1-2.3-3.8z" fill="#fff"/><circle cx="30" cy="35" r="2" fill="#fff"/>',
+ astro:'<path d="M29 15a17 17 0 1 0 16 22a14 14 0 1 1-16-22z" fill="#fff"/><path d="M45 13l1.8 4 4.3.4-3.3 2.9 1 4.2-3.8-2.3-3.8 2.3 1-4.2-3.3-2.9 4.3-.4z" fill="#fff"/>',
+ eng:(()=>{let p='';for(let i=0;i<8;i++)p+='<rect x="28.5" y="11" width="7" height="9" rx="1.5" fill="#fff" transform="rotate('+(i*45)+' 32 32)"/>';return p+'<circle cx="32" cy="32" r="11.5" fill="none" stroke="#fff" stroke-width="6"/>';})()};
+function hxEmb(c,cl){const X=HXD[c];if(!X)return '';const u='hxe'+(++HEU);const col=X.c;
+ return '<svg class="'+(cl||'hxemb')+'" viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="'+u+'" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="'+shd32(col,.4)+'"/><stop offset=".55" stop-color="'+col+'"/><stop offset="1" stop-color="'+shd32(col,-.55)+'"/></radialGradient></defs>'+
+  '<path d="M32 2 59 17v30L32 62 5 47V17z" fill="#ffc600" stroke="#14112e" stroke-width="3"/><path d="M32 8 54 20.5v23L32 56 10 43.5v-23z" fill="url(#'+u+')"/>'+HXG[c]+'</svg>';}
+const hxPic=(c,cl)=>'<span class="hxpic '+(cl||'')+'" style="--cc:'+(HXD[c]||HXD.bio).c+'"><img src="'+hxImg(c)+'" alt="" loading="lazy" onerror="this.style.display=\'none\'"></span>';
+/* "🌋 Geologist" in any screen becomes [emblem] Geologist */
+const HXRE=/(?:\u{1F30B}|\u{1F9EC}|⚛|⚗|\u{1F52D}|\u{1F6E0})️?\s(Geologist|Biologist|Physicist|Chemist|Astronomer|Engineer)/gu;
+const HXBYN={Geologist:'earth',Biologist:'bio',Physicist:'phys',Chemist:'chem',Astronomer:'astro',Engineer:'eng'};
+function hxDeco(root){if(!root)return;const XH='http://www.w3.org/1999/xhtml';
+ const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>{const p=n.parentNode;if(!p||p.namespaceURI!==XH||/^(SCRIPT|STYLE|TEXTAREA|OPTION|TITLE|BUTTON)$/.test(p.nodeName)&&p.nodeName!=='BUTTON')return NodeFilter.FILTER_REJECT;HXRE.lastIndex=0;return HXRE.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_SKIP;}});
+ const L=[];let n;while((n=w.nextNode()))L.push(n);
+ L.forEach(t=>{const s=t.nodeValue,f=document.createDocumentFragment();let last=0,m;HXRE.lastIndex=0;
+  while((m=HXRE.exec(s))){if(m.index>last)f.appendChild(document.createTextNode(s.slice(last,m.index)));const sp=document.createElement('span');sp.className='hxe';sp.innerHTML=hxEmb(HXBYN[m[1]],'hxemb in');f.appendChild(sp);f.appendChild(document.createTextNode(' '+m[1]));last=m.index+m[0].length;}
+  if(last<s.length)f.appendChild(document.createTextNode(s.slice(last)));t.parentNode.replaceChild(f,t);});}
+/* ---------- 1. signature weapons ---------- */
+const SIGW={
+ earth:{t:'hammer',n:['Basalt Hammer','Granite Hammer','Obsidian Hammer','Magma-Core Hammer','Tectonic Titan Hammer'],st:[{atk:10,hp:60},{atk:18,hp:150},{atk:30,hp:280},{atk:44,hp:400},{atk:62,hp:540}],f:'Obsidian forms when lava cools so fast that no crystals can grow.'},
+ bio:{t:'spear',n:['Bamboo Glaive','Chitin Glaive','Coral Glaive','Helix Glaive','Living Vine Glaive'],st:[{atk:9,ls:.03},{atk:17,ls:.05,as:.04},{atk:30,ls:.07,as:.06},{atk:44,ls:.09,as:.08},{atk:62,ls:.12,as:.12}],f:'Chitin, the tough material in insect shells, is made by living cells.'},
+ phys:{t:'bow',n:['Spring Bow','Carbon-Fiber Bow','Magnet Bow','Photon Bow','Storm Bow'],st:[{atk:7,as:.05},{atk:16,as:.08,crit:.04},{atk:28,as:.15,crit:.06},{atk:42,as:.2,crit:.12},{atk:62,as:.3,crit:.2}],f:'A drawn bow stores elastic potential energy and turns it into the arrow’s kinetic energy.'},
+ chem:{t:'staff',n:['Glass Rod Staff','Copper Staff','Catalyst Staff','Plasma Staff','Reaction Scepter'],st:[{atk:6,sp:.1},{atk:12,sp:.2},{atk:20,sp:.35},{atk:30,sp:.5,hp:220},{atk:46,sp:.8,hp:320}],f:'A catalyst speeds up a reaction without being used up.'},
+ astro:{t:'blade',n:['Meteorite Blades','Lunar Blades','Comet Blades','Nebula Blades','Supernova Blades'],st:[{atk:8,crit:.04},{atk:16,crit:.08,as:.05},{atk:28,crit:.12,ls:.05},{atk:44,crit:.15,ls:.08},{atk:66,crit:.2,ls:.1,as:.1}],f:'Most meteorites are pieces of rock or iron left over from the early Solar System.'},
+ eng:{t:'blaster',n:['Steel Wrench','Gear Wrench','Servo Wrench','Turbine Wrench','Mech-Core Wrench'],st:[{atk:8,hp:40},{atk:15,hp:110,sp:.08},{atk:26,hp:200,sp:.15},{atk:38,hp:300,sp:.25},{atk:54,hp:420,sp:.35}],f:'A wrench is a lever: a longer handle gives more torque for the same push.'}};
+const SIGC=[null,{c:0,p:0},{c:420,p:4},{c:900,p:12},{c:1600,p:24},{c:2600,p:40}];
+const sigId=(c,l)=>'sig_'+c+'_'+l;
+const OLDW=WEAPONS.slice(),OLDCW={};CLASSES.forEach(c=>{OLDCW[c.id]=(c.w||[]).slice();});
+WEAPONS.splice(0,WEAPONS.length);
+HXK.forEach(c=>{const G=SIGW[c];G.st.forEach((st,i)=>WEAPONS.push({id:sigId(c,i+1),t:G.t,r:TIERO[i],n:G.n[i],c1:HXD[c].c,st,sig:c,lv:i+1}));});
+CLASSES.forEach(c=>{if(SIGW[c.id])c.w=[SIGW[c.id].t];});
+function sig32(){if(!S||!S.hb)return;const H=S.hb;H.sig=H.sig||{};H.weapons=H.weapons||{};
+ if(!H.v32w){const own=H.weapons;HXK.forEach(c=>{let best=1;Object.keys(own).forEach(id=>{const w=OLDW.find(x=>x.id===id);if(w&&(OLDCW[c]||[]).includes(w.t))best=Math.max(best,Math.min(5,TIERO.indexOf(w.r)+1));});H.sig[c]=Math.max(H.sig[c]||1,best);});H.v32w=1;}
+ HXK.forEach(c=>{const l=Math.max(1,Math.min(5,H.sig[c]|0||1));H.sig[c]=l;for(let i=1;i<=5;i++){if(i<=l)H.weapons[sigId(c,i)]=1;else delete H.weapons[sigId(c,i)];}});
+ const c=clsOf().id;H.wpn=sigId(c,H.sig[c]||1);}
+fixWpn=function(){try{sig32();}catch(e){console.error(e);}};
+weaponArt=(f=>function(w){if(!w||!w.sig)return f.apply(this,arguments);return '<span class="wart" data-sig="1" style="--tc:'+TIERC[w.r]+'">'+hxEmb(w.sig)+'<i>'+w.lv+'</i></span>';})(weaponArt);
+/* weapon drops became lab parts for forging */
+weaponDrop=function(ch,src){hbInit();if(Math.random()>ch)return null;const t=Math.max(0,TIERO.indexOf(tierRoll()));const p=[1,2,3,5,8][t]||1;S.parts=(S.parts||0)+p;save();toast('🔩 '+(src||'Reward')+': +'+p+' lab parts for weapon forging');return null;};
+function sigPanel(c){c=c||clsOf().id;hbInit();const G=SIGW[c],l=S.hb.sig[c]||1,W=wpOf(sigId(c,l)),nx=l<5?wpOf(sigId(c,l+1)):null,k=SIGC[l+1];
+ return '<div class="panel plain sigp" style="--cc:'+HXD[c].c+'"><div class="sigtop">'+weaponArt(W)+'<div><small class="muted">'+hxName(c).toUpperCase()+' · SIGNATURE WEAPON</small><b>'+W.n+'</b><small style="color:'+TIERC[W.r]+';font-weight:800">Lv '+l+' / 5 · '+TIERN[W.r]+'</small><small>'+wTxt(W)+'</small></div></div>'+
+  '<div class="siglv" role="img" aria-label="Weapon level '+l+' of 5">'+[1,2,3,4,5].map(i=>'<span class="'+(i<=l?'on':'')+'" style="--tc:'+TIERC[TIERO[i-1]]+'" title="'+G.n[i-1]+'">'+i+'</span>').join('')+'</div>'+
+  (nx?'<div class="signx"><b>Next: '+nx.n+'</b><small>'+wTxt(nx)+'</small><button class="gbtn green block" data-act="sigUp" data-id="'+c+'" '+(S.coins<k.c||(S.parts||0)<k.p?'disabled':'')+'>Forge Lv '+(l+1)+' · '+coinSVG+k.c+' · 🔩'+k.p+'</button><small class="muted">You have '+S.coins+' coins and '+(S.parts||0)+' 🔩 lab parts. Lab parts drop from Clan Battles, duels, stages and side quests. Forging asks one science question.</small></div>'
+     :'<div class="signx"><b>Fully forged!</b><small>This is the strongest '+hxName(c)+' weapon.</small></div>')+
+  '<div class="small hxf">🔬 '+G.f+'</div><div class="small muted">Each hero carries one signature weapon, the same one you see in 3D, and keeps its own weapon level.</div>'+
+  '<div class="sigall">'+HXK.map(x=>'<span>'+hxPic(x,'xs')+'<small>Lv '+(S.hb.sig[x]||1)+'</small></span>').join('')+'</div></div>';}
+A.sigUp=d=>{hbInit();const c=SIGW[d.id]?d.id:clsOf().id;const l=S.hb.sig[c]||1;if(l>=5)return;const k=SIGC[l+1];
+ if(S.coins<k.c||(S.parts||0)<k.p){toast('You need '+k.c+' coins and '+k.p+' lab parts');return;}
+ const tp=reachedTopics(HXISL(c));const q=getQ(tp.length?tp:reachedTopics(),1)[0];
+ queue.unshift({t:'qq',title:SIGW[c].n[l].toUpperCase(),sub:'Forge Lv '+(l+1)+' for '+k.c+' coins and '+k.p+' lab parts. Answer correctly to forge it.',tag:'FORGE CHECK',q,okMsg:'Forged!',
+  ok:()=>{if(S.coins<k.c||(S.parts||0)<k.p||(S.hb.sig[c]||1)!==l)return;S.coins-=k.c;S.parts=(S.parts||0)-k.p;S.hb.sig[c]=l+1;sig32();save();sfx('build');toast('⚒️ '+SIGW[c].n[l]+' forged! Lv '+(l+1));render();}});showQueue();};
+A.goWpn=()=>{UI.hbt='weapon';sfx('tap');go('hb');};
+/* ---------- 2. hero outfits ---------- */
+const OUTF=[{n:'Classic'},{n:'Field'},{n:'Night'},{n:'Neon'},
+ {n:'Champion',how:'Win 5 Clan Battles',ok:()=>((S.hb&&S.hb.w)||0)>=5},
+ {n:'Scholar',how:'Finish 10 lessons',ok:()=>myLsnDone()>=10},
+ {n:'Cosmic',how:'Reach Level 10',ok:()=>lv()>=10},
+ {n:'MLQ Gold',how:'Buy in the Store',price:600}];
+HXON.splice(0,HXON.length,...OUTF.map(o=>o.n));
+const outOwn=i=>{const o=OUTF[i];if(!o)return false;if(!o.how)return true;S.hxo=S.hxo||{};return !!S.hxo[i]||!!(o.ok&&o.ok());};
+function outTiles(c){const X=HXD[c],cur=hxOut(c);return '<div class="outgrid">'+OUTF.map((o,i)=>{const own=outOwn(i),on=cur===i;
+ return '<button type="button" class="outt'+(on?' on':'')+(own?'':' lk')+'" data-act="'+(!own&&o.price?'outBuy':'hxOutfit')+'" data-id="'+c+'" data-i="'+i+'" aria-pressed="'+on+'" aria-label="'+o.n+' outfit'+(own?'':', locked')+'"><i style="--sw:'+hxTint(X.c,i)+'"></i><b>'+o.n+'</b><small>'+(on?'Wearing':own?'Wear':o.price?coinSVG+o.price:'🔒 '+o.how)+'</small></button>';}).join('')+'</div>';}
+A.hxOutfit=d=>{if(!HXD[d.id])return;const i=Math.max(0,Math.min(7,+d.i|0));if(!outOwn(i)){toast('🔒 '+OUTF[i].n+': '+OUTF[i].how);return;}hbInit();S.hb.ho[d.id]=i;save();sfx('tap');render();};
+A.outBuy=d=>{const i=+d.i|0,o=OUTF[i];if(!o||!o.price||outOwn(i))return;if(S.coins<o.price){toast('Not enough coins');return;}S.coins-=o.price;S.hxo=S.hxo||{};S.hxo[i]=1;hbInit();S.hb.ho[HXD[d.id]?d.id:hxCur()]=i;save();sfx('win');toast('✨ '+o.n+' outfit unlocked for every hero!');render();};
+/* one-time refund for old coats and style items */
+function ref32(){if(!S||!S.hero||S.v32ref)return;S.v32ref=1;let c=0;S.cos=S.cos||{};const sk=S.skins||[];
+ SKINS.forEach(k=>{if(k.price&&sk.includes(k.id))c+=k.price;});COS.forEach(k=>{if(k.price&&S.cos[k.id])c+=k.price;});STY44.forEach(k=>{if(k.price&&S.cos[k.id])c+=k.price;});
+ if(c>0){S.coins+=c;setTimeout(()=>toast('🪙 +'+c+' coins back for old coats and style items. Your 3D hero now wears outfits instead.'),600);}save();}
+/* the player's look: only skin tone and hair colour reach the Blender heroes */
+lookPickers=function(lk,act){return '<div class="field"><label>Skin tone</label><div class="swatches">'+SKINT.map((c,i)=>'<button type="button" class="sw'+(lk.skin===i?' on':'')+'" style="background:'+c+'" data-act="'+act+'" data-k="skin" data-v="'+i+'" aria-label="Skin tone '+(i+1)+'" aria-pressed="'+(lk.skin===i)+'"></button>').join('')+'</div></div>'+
+ '<div class="field"><label>Hair colour</label><div class="swatches">'+HAIRC.map((c,i)=>'<button type="button" class="sw'+((lk.hc|0)===i?' on':'')+'" style="background:'+c+'" data-act="'+act+'" data-k="hc" data-v="'+i+'" aria-label="Hair colour '+(i+1)+'" aria-pressed="'+((lk.hc|0)===i)+'"></button>').join('')+'</div></div>';};
+lookOf=(f=>function(h,eq){const L=f.apply(this,arguments);try{const lk=(h&&h.look)||{};if(S&&S.hero&&h===S.hero){const c=hxCur();L.cls=c;L.ho=hxOut(c);}else if(lk.cls&&HXD[lk.cls]){L.cls=lk.cls;L.ho=Math.max(0,Math.min(7,lk.ho|0));}}catch(e){}return L;})(lookOf);
+lookFor=(f=>function(n){const L=f.apply(this,arguments);let h=0;for(const ch of String(n||''))h=(h*31+ch.charCodeAt(0))>>>0;L.cls=HXK[h%6];L.ho=(h>>4)%4;return L;})(lookFor);
+portrait=(f=>function(L,cls){if(L&&L.cls&&HXD[L.cls])return '<span class="hxav">'+portrait30(L,cls)+'<img src="'+hxImg(L.cls)+'" alt="" onerror="this.remove()"></span>';return f.apply(this,arguments);})(portrait);
+portraitAt=function(x,y,s,L){const c=L?(L.cls&&HXD[L.cls]?L.cls:null):hxCur();
+ if(c&&HXD[c]){const u='pa'+(++HEU),cx=+x+s/2,cy=+y+s/2;return '<g><clipPath id="'+u+'"><circle cx="'+cx+'" cy="'+cy+'" r="'+(s/2)+'"/></clipPath><circle cx="'+cx+'" cy="'+cy+'" r="'+(s/2+2.5)+'" fill="#ffc600"/><image href="'+hxImg(c)+'" x="'+x+'" y="'+y+'" width="'+s+'" height="'+s+'" preserveAspectRatio="xMidYMin slice" clip-path="url(#'+u+')"/></g>';}
+ return portrait30(L).replace('<svg class="pt" viewBox="0 0 64 64" aria-hidden="true">','<svg x="'+x+'" y="'+y+'" width="'+s+'" height="'+s+'" viewBox="0 0 64 64">');};
+clsCard=function(c,on,act){const X=HXD[c.id];return '<button type="button" class="clsb sm hxcls'+(on?' on':'')+'" data-act="'+act+'" data-id="'+c.id+'" aria-pressed="'+!!on+'" style="--cc:'+(X?X.c:ELC[c.id])+'">'+(X?hxPic(c.id):'<span class="ce">'+c.e+'</span>')+'<b>'+c.n+'</b>'+(X?'<small class="hxt">'+X.t+'</small>':'')+'<small class="tag2 '+(c.melee?'mel':'rng')+'">'+(c.melee?'MELEE':'RANGED')+'</small><small>'+c.role+'</small></button>';};
+vTitle=(f=>function(){let h=f.apply(this,arguments);return h.replace('Unlock new lab coats, weapons, armor and gadgets as you play.','Earn new outfits and forge your hero’s signature weapon as you play.').replace('(written on your crown hat)','(shown on your hero card)').replace('👑 My future profession','🎓 My future profession');})(vTitle);
+/* My Hero: Look · Outfits · Armory · Stats */
+function heroLook32(){const lk=S.hero.look;return '<div class="panel plain">'+lookPickers(lk,'heroLook')+'<div class="small muted">Skin tone and hair colour show on all 6 heroes. Changing your look is always free. Drag the model to turn it.</div></div>'+
+ '<div class="panel plain"><div class="shead">🎓 MY FUTURE PROFESSION</div><form id="profform" class="evform"><label>Shown on your hero card<input id="proftxt" maxlength="16" autocomplete="off" value="'+esc(lk.crown||'')+'" placeholder="e.g. Civil Engineer"></label><button class="gbtn green block" type="submit">Save</button></form></div>';}
+function heroOut32(){const c=hxCur();return '<div class="panel plain"><div class="shead">🎽 '+hxName(c).toUpperCase()+' OUTFITS</div>'+outTiles(c)+'<div class="small muted">Each hero keeps its own outfit. Outfits you earn or buy work on every hero.</div></div>'+
+ '<div class="panel plain"><div class="shead">SWITCH HERO</div><div class="hxswitch">'+HXK.map(x=>'<button type="button" class="'+(x===c?'on':'')+'" data-act="hbCls" data-id="'+x+'" aria-pressed="'+(x===c)+'">'+hxPic(x)+'<small>'+hxName(x)+'</small></button>').join('')+'</div></div>';}
+document.addEventListener('submit',e=>{if(!e.target||e.target.id!=='profform')return;e.preventDefault();const v=($('proftxt').value||'').trim().slice(0,16);S.hero.look.crown=v;save();sfx('good');toast(v?'Future profession: '+v:'Profession cleared');render();});
+vHero=(f=>function(){let t=UI.htab||'look';if(t==='coats'||t==='style')t=UI.htab='outfit';const sv=UI.htab;UI.htab=(t==='gear'||t==='stats')?t:'stats';let h;try{h=f.apply(this,arguments);}finally{UI.htab=sv;}
+ const i=h.indexOf('<div class="tabs" role="group" aria-label="Head Scientist">');if(i<0)return h;const j=h.indexOf('</div>',i)+6;
+ let k=h.indexOf('<button class="gbtn dark sm setbtn"',j);if(k<0)k=h.indexOf('<button class="gbtn red sm" data-act="go" data-v="hb"',j);if(k<0)return h;
+ const tabs='<div class="tabs" role="group" aria-label="My hero">'+[['look','Look'],['outfit','Outfits'],['gear','Armory'],['stats','Stats']].map(([x,n])=>'<button data-act="htab" data-t="'+x+'" aria-pressed="'+(t===x)+'">'+n+'</button>').join('')+'</div>';
+ const body=t==='look'?heroLook32():t==='outfit'?heroOut32():h.slice(j,k);
+ return h.slice(0,i)+tabs+body+h.slice(k);})(vHero);
+/* Store: one Outfits tab instead of Coats and Style */
+function storeOut32(){const c=hxCur();return '<div class="small muted" style="text-align:center">Outfits recolour your 3D hero. Every outfit works on all 6 heroes. Coins never buy grades.</div><div class="panel plain"><div class="shead">🎽 HERO OUTFITS · '+hxName(c).toUpperCase()+'</div>'+outTiles(c)+'</div>'+
+ '<div class="panel plain"><div class="shead">⚒️ SIGNATURE WEAPON</div><div class="small muted">Forge your hero’s weapon with coins and lab parts.</div><button class="gbtn sm" data-act="goWpn">Open my weapon</button></div>';}
+vStore=(f=>function(){let t=UI.stab||'power';if(t==='style')t=UI.stab='skins';let h;
+ if(t==='skins'){UI.stab='power';try{h=f.apply(this,arguments);}finally{UI.stab='skins';}}else h=f.apply(this,arguments);
+ h=h.replace(/<button data-act="stab" data-t="style"[^>]*>Style<\/button>/,'').replace(/<button data-act="stab" data-t="skins"[^>]*>Coats<\/button>/,'<button data-act="stab" data-t="skins" aria-pressed="'+(t==='skins')+'">Outfits</button>');
+ if(t!=='skins')return h;
+ const i=h.indexOf('<div class="tabs" role="group" aria-label="Store">');if(i<0)return h;const j=h.indexOf('</div>',i)+6;
+ const tabs=h.slice(i,j).replace(/data-t="power" aria-pressed="true"/,'data-t="power" aria-pressed="false"');
+ return topbar('STORE')+'<div class="pad">'+tabs+storeOut32()+'</div>';})(vStore);
+/* Hero gallery in Hero Battle */
+hxGallery=function(){hbInit();const v=UI.hxv&&HXD[UI.hxv]?UI.hxv:S.hb.cls;const X=HXD[v]||HXD.bio,C=CLASSES.find(c=>c.id===v)||CLASSES[1];const lv=hxLv(v),xp=hxMx(v),pc=k=>Math.round((hxLv(k)>=10?1:(hxMx(k)%HXX)/HXX)*100);const g3=gfx3();
+ const cards=CLASSES.filter(c=>HXD[c.id]).map(c=>{const Y=HXD[c.id],sel=c.id===v;return '<button class="hxc'+(sel?' sel':'')+'" data-act="hxView" data-id="'+c.id+'" aria-pressed="'+sel+'" style="--cc:'+Y.c+'"><span class="hxi"><img src="'+hxImg(c.id)+'" alt="" loading="lazy">'+(c.id===S.hb.cls?'<i class="hxon">YOU</i>':'')+'</span><b>'+c.n+'</b><small>'+Y.t+'</small><small class="tag2 '+(c.melee?'mel':'rng')+'">'+(c.melee?'MELEE':'RANGED')+'</small><span class="hxbar"><em style="width:'+pc(c.id)+'%"></em></span><small class="muted">Mastery Lv '+hxLv(c.id)+'</small></button>';}).join('');
+ const row=sk=>{const basic=!sk.id,op=basic||lv>=sk.ulv,code=basic?'02':sk.clip;
+  return '<div class="hxsk'+(op?'':' lk')+'"><button class="hxplay" data-act="hxPlay" data-id="'+v+'" data-c="'+code+'" aria-label="Show '+esc(sk.n)+'">▶</button><div class="hxst"><b>'+(basic?'':'<span class="skb" style="--cc:'+X.c+'">'+sk.e+'</span>')+sk.n+'</b><small style="color:'+(basic?'#cfd3e6':TIERC[sk.r])+';font-weight:700">'+(basic?'Basic attack':TIERN[sk.r])+' · '+sk.ty+(sk.ult&&sk.ty!=='Ultimate'?' · Ultimate':'')+'</small><small>'+sk.d+'</small><small class="hxf">🔬 '+sk.f+'</small>'+(basic?'':'<small class="muted">Cooldown '+sk.cd+'s · mana '+sk.sp+'</small>')+'</div><span class="hxlk">'+(basic?'':op?'✓':'🔒 Lv '+sk.ulv)+'</span></div>';};
+ const vid='<video class="hxvid" src="heroes/video/'+X.h+'.mp4" poster="'+hxImg(v)+'" controls playsinline preload="none"></video>';
+ const sl=(S.hb.sig&&S.hb.sig[v])||1,SW=wpOf(sigId(v,sl));
+ return '<div class="small muted">Every hero is open. Pick one to fight as in Clan Battles. Playing as a hero raises its mastery, and mastery unlocks its stronger skills.</div><div class="hxgrid">'+cards+'</div>'+
+  '<div class="panel plain hxdet" style="--cc:'+X.c+'"><div class="hxhd"><div style="display:flex;gap:10px;align-items:center">'+hxEmb(v)+'<div><b>'+C.n+' · '+X.t+'</b><small>'+X.role+'</small><small>'+C.d+'</small></div></div>'+(v===S.hb.cls?'<span class="hxyou">✓ Your hero</span>':'<button class="gbtn green sm" data-act="hbCls" data-id="'+v+'">Fight as '+C.n+'</button>')+'</div>'+
+  (g3?'<div class="s3d hx3" id="h31v"></div><div class="small muted" style="text-align:center">Drag to turn · tap ▶ on a skill to watch it</div>':vid)+
+  '<div class="hxm"><b>Mastery Lv '+lv+'</b><span class="hxbar big"><em style="width:'+pc(v)+'%"></em></span><small class="muted">'+(lv>=10?'Top mastery reached!':(HXX-xp%HXX)+' XP to Lv '+(lv+1))+' · Win +100 · Draw +60 · Loss +40</small></div>'+
+  '<div class="shead">SIGNATURE WEAPON</div><div class="sigtop">'+weaponArt(SW)+'<div><b>'+SW.n+'</b><small style="color:'+TIERC[SW.r]+';font-weight:800">Lv '+sl+' / 5 · '+TIERN[SW.r]+'</small><small>'+wTxt(SW)+'</small></div></div>'+(v===S.hb.cls?'<button class="gbtn sm" data-act="hbt" data-t="weapon">Forge weapon ›</button>':'')+
+  '<div class="shead">OUTFIT</div>'+outTiles(v)+'<div class="small muted">Skin tone and hair colour come from your look. <button class="gbtn sm dark" data-act="hxLook">Change my look</button></div>'+
+  '<div class="shead">SKILLS</div><div class="hxsks">'+row(X.basic)+HSK.filter(s=>s.el===v).map(row).join('')+'</div>'+
+  (g3?'<details class="hxreel"><summary>🎬 Watch the full skill reel</summary>'+vid+'</details>':'')+
+  '<div class="small muted hxcred">3D heroes made in Blender · Voices by ElevenLabs</div></div>';};
+vHB=(f=>function(){hbInit();let h=f.apply(this,arguments);
+ if((UI.hbt||'class')==='weapon')h=h.replace(/<div class="panel plain wcur">[\s\S]*?max Lv 5\)\.<\/p>/,()=>sigPanel());
+ return h.replace(/Stamina/g,'Mana').replace(/(\d) stamina/g,'$1 mana').replace(/ · Ultimate · Ultimate/g,' · Ultimate').replace(/ ?Duplicate weapons level a weapon up \(max Lv 5\)\./g,'');})(vHB);
+/* online battles: send and read the outfit */
+hbLoad=(f=>function(){const r=f.apply(this,arguments);try{r.ho=hxOut(r.cls);}catch(e){}return r;})(hbLoad);
+hbClean=(f=>function(L){const r=f.apply(this,arguments);r.ho=Math.max(0,Math.min(7,(L&&L.ho)|0));return r;})(hbClean);
+/* ---------- 5. smaller fixes ---------- */
+TIERN.common='Starter';
+SN.weapon='Tool';
+AIBUILD.astro=['r_scope','r_glass','r_crank','r_sonar'];AIBUILD.eng=['r_circuit','r_wire','r_solarkit','r_robot'];
+Object.keys(AIBUILD).forEach(k=>{AIBUILD[k]=AIBUILD[k].filter(id=>ITM(id));});
+BUILDREC.astro=['boots','blade','lens','gaunt','reactor','cloak'];BUILDREC.eng=['boots','cell','vest','focus','titan','storm'];
+hbInit=(f=>function(){const r=f.apply(this,arguments);try{sig32();}catch(e){console.error(e);}return r;})(hbInit);
+render=(f=>function(){try{if(S&&S.hero&&!UI.creating)ref32();}catch(e){console.error(e);}const r=f.apply(this,arguments);try{hxDeco($('view'));}catch(e){console.error(e);}return r;})(render);
+showQueue=(f=>function(){const r=f.apply(this,arguments);try{hxDeco($('layer'));}catch(e){console.error(e);}return r;})(showQueue);
+/* ===================== v3.3 · HALL OF DISCOVERY (scroll summoning) =====================
+   Scrolls are earned only by learning and playing, never bought. Odds are always shown, and every
+   10th summon is Epic or better. Scrolls give hero shards (star up a hero, or unlock a new hero),
+   scientist cards, coins and lab parts.
+   To add a NEW hero that must be summoned: give its HXD entry lock:1. Its shards then join the scroll
+   pool, and 60 shards unlock it. */
+const SMRN={common:'Common',rare:'Rare',epic:'Epic',legendary:'Legendary',mythic:'Mythic'};
+const SCR={s:{n:'Science Scroll',c1:'#3a8bff',c2:'#ffc600',odds:[['common',.62],['rare',.28],['epic',.085],['legendary',.015]]},
+ g:{n:'Golden Scroll',c1:'#ffc600',c2:'#ff4f6d',odds:[['rare',.5],['epic',.37],['legendary',.11],['mythic',.02]]}};
+const STARC=[0,0,10,20,40,80,120],HUNL=60,SMHB=[20,40,60,80,100];
+const SMCH={20:{c:60,t:'60 coins'},40:{s:1,t:'1 Science Scroll'},60:{s:1,p:2,t:'1 Science Scroll + 2 🔩'},80:{s:2,t:'2 Science Scrolls'},100:{g:1,t:'1 Golden Scroll'}};
+const SMT=[{id:'login',n:'Open SIKLAB today',e:'👋',p:10,goal:1,get:()=>1},
+ {id:'q',n:'Answer 10 questions correctly',e:'🧪',p:20,goal:10,get:()=>S.missions.prog.q10||0,go:'map'},
+ {id:'lsn',n:'Finish 1 lesson',e:'📖',p:20,goal:1,get:()=>Math.max(0,myLsnDone()-(S.sm.l0||0)),go:'lessons'},
+ {id:'clear',n:'Clear 1 adventure stage',e:'🗺️',p:15,goal:1,get:()=>S.missions.prog.clear||0,go:'map'},
+ {id:'hb',n:'Play 1 Clan Battle or hero duel',e:'⚔️',p:15,goal:1,get:()=>S.sm.hb||0,go:'hb'},
+ {id:'side',n:'Finish 1 side quest',e:'📋',p:10,goal:1,get:()=>S.missions.prog.side||0},
+ {id:'review',n:'Fix 2 missed questions in Recharge',e:'🔧',p:10,goal:2,get:()=>S.missions.prog.review||0},
+ {id:'sum',n:'Summon once in the Hall of Discovery',e:'📜',p:10,goal:1,get:()=>S.sm.ds||0,go:'summon'}];
+function smDay(){const M=S.sm;if(M.day!==today()){M.day=today();M.pts=0;M.cl={};M.tc={};M.ds=0;M.hb=0;M.free=0;M.l0=myLsnDone();}}
+function smInit(){if(!S||!S.hero)return null;const M=S.sm=S.sm||{};['s','g','pity','gp','n'].forEach(k=>M[k]=M[k]|0);M.st=M.st||{};M.sh=M.sh||{};M.own=M.own||{};M.hist=M.hist||[];
+ Object.keys(HXD).forEach(c=>{if(!HXD[c].lock&&!M.st[c])M.st[c]=1;});
+ if(M.ld==null)M.ld=myLsnDone();if(M.lvl==null)M.lvl=lv();
+ if(!M.gift){M.gift=1;M.s+=5;M.g+=1;setTimeout(()=>toast('📜 Welcome gift: 5 Science Scrolls + 1 Golden Scroll! Tap SUMMON on the home screen.'),900);}
+ smDay();return M;}
+const heroOpen=c=>!!HXD[c]&&(!HXD[c].lock||!!(S.sm&&S.sm.own[c]));
+const starOf=c=>(S.sm&&S.sm.st[c])||(HXD[c]&&!HXD[c].lock?1:0);
+const starTxt=(n,m)=>'<span class="smstars" aria-label="'+n+' stars">'+'★'.repeat(n)+'<i>'+'★'.repeat(Math.max(0,(m||6)-n))+'</i></span>';
+/* learning rewards, checked on every screen */
+function smLearn(){const M=smInit();if(!M)return;let s=0,g=0;const ld=myLsnDone(),L=lv();
+ if(ld>M.ld){s+=ld-M.ld;M.ld=ld;}if(L>M.lvl){g+=L-M.lvl;M.lvl=L;}
+ if(s||g){M.s+=s;M.g+=g;save();setTimeout(()=>toast('📜 '+(s?'+'+s+' Science Scroll'+(s>1?'s':'')+' for finishing a lesson':'')+(s&&g?' · ':'')+(g?'+'+g+' Golden Scroll'+(g>1?'s':'')+' for levelling up':'')),400);}}
+prog=(f=>function(id,val,mode){const r=f.apply(this,arguments);try{if(id==='stars3'&&mode!=='max'&&S&&S.sm){S.sm.s++;toast('📜 +1 Science Scroll for 3 stars!');}}catch(e){}return r;})(prog);
+hxGain=(f=>function(c,xp,src){try{if(src==='battle'&&smInit())S.sm.hb=(S.sm.hb||0)+1;}catch(e){}return f.apply(this,arguments);})(hxGain);
+/* clan battle power from stars: +4% HP and ATK for each star above 1 */
+heroCalc=(f=>function(h){f.apply(this,arguments);try{if(h&&h.me&&h.C&&S&&S.sm){const k=1+.04*(starOf(h.C.id)-1);if(k>1){const full=h.hp>=h.max-.5;h.max=Math.round(h.max*k);h.atk=Math.round(h.atk*k);if(full)h.hp=h.max;}}}catch(e){}})(heroCalc);
+/* ---------- the roll ---------- */
+function smTier(k){const M=S.sm;const T=SCR[k];let t;
+ if(k==='g'&&M.gp>=29)t=Math.random()<.15?'mythic':'legendary';
+ else if(M.pity>=9){const o=T.odds.filter(x=>['epic','legendary','mythic'].includes(x[0]));const sum=o.reduce((a,x)=>a+x[1],0);let r=Math.random()*sum;t=o.find(x=>(r-=x[1])<0)||o[0];t=t[0]||t;}
+ else{let r=Math.random();const x=T.odds.find(o=>(r-=o[1])<0)||T.odds[0];t=x[0];}
+ if(typeof t!=='string')t=t[0];
+ M.pity=['epic','legendary','mythic'].includes(t)?0:M.pity+1;if(k==='g')M.gp=['legendary','mythic'].includes(t)?0:M.gp+1;return t;}
+function smHero(){const all=Object.keys(HXD);const w=[];all.forEach(c=>{const lk=!heroOpen(c);if(!lk&&starOf(c)>=6)return;for(let i=0;i<(lk?3:1);i++)w.push(c);});return w.length?w[rnd(0,w.length-1)]:null;}
+function smCard(t){const r=t==='mythic'?'legendary':t;const p=CARDS.filter(c=>c.r===r);if(!p.length)return null;const nw=p.filter(c=>!owned(c.id));const L=nw.length&&Math.random()<.6?nw:p;return L[rnd(0,L.length-1)];}
+function smShards(c,n){const M=S.sm;if(!heroOpen(c)){M.sh[c]=(M.sh[c]||0)+n;if(M.sh[c]>=HUNL){M.sh[c]-=HUNL;M.own[c]=1;M.st[c]=1;return 'unlock';}return '';}
+ if(starOf(c)>=6){addCoins(n*15);return 'coins';}M.sh[c]=(M.sh[c]||0)+n;return '';}
+function smGive(t){const x=Math.random();let o;
+ if(t==='common'){if(x<.5){const c=rnd(40,80);addCoins(c);o={k:'coin',n:c+' coins',i:coinSVG};}else if(x<.75){const p=rnd(1,2);S.parts=(S.parts||0)+p;o={k:'parts',n:p+' lab part'+(p>1?'s':''),i:'🔩'};}else{const cd=smCard('common');if(cd){const g=grantCard(cd.id);o={k:'card',id:cd.id,n:cd.n,nw:g.isNew};}else{addCoins(50);o={k:'coin',n:'50 coins',i:coinSVG};}}}
+ else if(t==='rare'){if(x<.45){const c=smHero();if(c){const r=smShards(c,5);o={k:'shard',c,v:5,n:'5 '+hxName(c)+' shards',x:r};}}if(!o&&x<.8){const cd=smCard('rare');if(cd){const g=grantCard(cd.id);o={k:'card',id:cd.id,n:cd.n,nw:g.isNew};}}if(!o){S.parts=(S.parts||0)+3;addCoins(60);o={k:'parts',n:'3 lab parts + 60 coins',i:'🔩'};}}
+ else if(t==='epic'){if(x<.55){const c=smHero();if(c){const r=smShards(c,12);o={k:'shard',c,v:12,n:'12 '+hxName(c)+' shards',x:r};}}if(!o){const cd=smCard('epic');if(cd){const g=grantCard(cd.id);o={k:'card',id:cd.id,n:cd.n,nw:g.isNew};}}}
+ else if(t==='legendary'){if(x<.55){const c=smHero();if(c){const r=smShards(c,30);o={k:'shard',c,v:30,n:'30 '+hxName(c)+' shards',x:r};}}if(!o){const cd=smCard('legendary');if(cd){const g=grantCard(cd.id);o={k:'card',id:cd.id,n:cd.n,nw:g.isNew};}}}
+ else{const lk=Object.keys(HXD).filter(c=>!heroOpen(c));if(lk.length){const c=lk[rnd(0,lk.length-1)];S.sm.own[c]=1;S.sm.st[c]=1;o={k:'hero',c,n:hxName(c)+' joins you!',x:'unlock'};}else{const c=smHero();if(c){const r=smShards(c,60);o={k:'shard',c,v:60,n:'60 '+hxName(c)+' shards',x:r};}}}
+ if(!o){addCoins(150);o={k:'coin',n:'150 coins',i:coinSVG};}
+ o.t=t;return o;}
+function smRoll(k,n,free){const M=smInit();if(!M)return;if(!free&&M[k]<n){toast('Not enough scrolls. Earn more from daily tasks and lessons.');return;}
+ if(!free)M[k]-=n;else M.free=1;const res=[];for(let i=0;i<n;i++){res.push(smGive(smTier(k)));M.n++;}
+ M.ds=(M.ds||0)+n;M.hist=res.map(o=>({t:o.t,n:o.n})).concat(M.hist).slice(0,12);
+ save();smShow(k,res);}
+/* ---------- scroll art ---------- */
+function scrollSVG(k,cl){const T=SCR[k];return '<svg class="'+(cl||'smsv')+'" viewBox="0 0 64 64" aria-hidden="true"><rect x="15" y="12" width="34" height="40" rx="3" fill="#f6e7c1" stroke="#c9a96b" stroke-width="1.5"/><path d="M21 22h22M21 28h22M21 34h16" stroke="#b08a4e" stroke-width="2.2" stroke-linecap="round"/><rect x="10" y="7" width="44" height="9" rx="4.5" fill="'+T.c1+'" stroke="#14112e" stroke-width="2"/><rect x="10" y="48" width="44" height="9" rx="4.5" fill="'+T.c1+'" stroke="#14112e" stroke-width="2"/><circle cx="42" cy="42" r="6.5" fill="'+T.c2+'" stroke="#14112e" stroke-width="1.8"/><path d="M39.5 42l1.8 1.8 3.4-3.6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';}
+hubIcon=(f=>function(k){if(k==='summon')return hexIco(nest(scrollSVG('g',''),13,12,38),'#c46a00');return f.apply(this,arguments);})(hubIcon);
+/* ---------- summon animation ---------- */
+function smTile(o,i){const tc=TIERC[o.t];let ic,sub='';
+ if(o.k==='shard'||o.k==='hero'){ic=hxPic(o.c);sub=o.k==='hero'||o.x==='unlock'?'NEW HERO UNLOCKED!':o.x==='coins'?'Max stars · became coins':heroOpen(o.c)?'Star up: '+(S.sm.sh[o.c]||0)+'/'+(STARC[starOf(o.c)+1]||'—'):'Unlock: '+(S.sm.sh[o.c]||0)+'/'+HUNL;}
+ else if(o.k==='card'){const cd=cardById(o.id);ic='<span class="smcd" style="--ic:'+(ISL[cd.isl]?ISL[cd.isl].c:'#3a8bff')+'">'+(cd.t==='sci'?'🧑‍🔬':'💡')+'</span>';sub=(o.nw?'NEW CARD · ':'Card · ')+(ISL[cd.isl]?ISL[cd.isl].n:'');}
+ else{ic='<span class="smcd">'+o.i+'</span>';}
+ return '<div class="smc r-'+o.t+'" style="--tc:'+tc+';--d:'+(i*110)+'ms"><i class="smrt">'+SMRN[o.t]+'</i><div class="smci">'+ic+'</div><b>'+esc(o.n)+'</b>'+(sub?'<small>'+sub+'</small>':'')+'</div>';}
+function smShow(k,res){const best=['mythic','legendary','epic','rare','common'].find(t=>res.some(o=>o.t===t));const old=$('smov');if(old)old.remove();
+ const d=document.createElement('div');d.id='smov';d.className='smov b-'+best;d.setAttribute('role','dialog');d.setAttribute('aria-label','Summon results');d.style.setProperty('--tc',TIERC[best]);
+ d.innerHTML='<div class="smstage"><div class="smrays"></div><div class="smbig">'+scrollSVG(k,'smsv big')+'</div><div class="smflash"></div></div>'+
+  '<div class="smres'+(res.length===1?' one':'')+'">'+res.map(smTile).join('')+'</div>'+
+  '<div class="smbar"><button class="gbtn dark" data-x="close">Continue</button>'+(S.sm[k]>=res.length?'<button class="gbtn green" data-x="again">Again ×'+res.length+'</button>':'')+'</div><button class="smskip" data-x="skip">Tap to skip</button>';
+ document.body.appendChild(d);let ph=0;const T=[];
+ const to=p=>{if(ph>=p)return;ph=p;d.classList.add('p'+p);if(p===3){try{sfx(best==='common'?'coin':'r_'+(best==='mythic'?'legendary':best));}catch(e){}if(best==='legendary'||best==='mythic'){try{burst(null,null,160,[TIERC[best],'#fff']);}catch(e){}}}};
+ T.push(setTimeout(()=>to(1),60),setTimeout(()=>to(2),1000),setTimeout(()=>to(3),best==='common'||best==='rare'?1500:2100));
+ try{sfx('tap');}catch(e){}
+ d.addEventListener('click',e=>{const b=e.target.closest('[data-x]');const x=b&&b.dataset.x;
+  if(ph<3&&x!=='close'){T.forEach(clearTimeout);to(1);to(2);to(3);return;}
+  if(x==='close'){d.remove();render();}else if(x==='again'){d.remove();smRoll(k,res.length);}});
+ setTimeout(()=>{const b=d.querySelector('[data-x="close"]');if(b)b.focus({preventScroll:true});},2200);}
+/* ---------- Hall of Discovery screen ---------- */
+function smHeroRow(c){const M=S.sm,op=heroOpen(c),st=starOf(c),sh=M.sh[c]||0,need=op?STARC[st+1]:HUNL,pc=need?Math.min(100,sh/need*100):100;
+ return '<div class="smh'+(op?'':' lk')+'" style="--cc:'+HXD[c].c+'">'+hxPic(c)+'<div class="smhi"><b>'+hxName(c)+'</b>'+(op?starTxt(st):'<small class="muted">🔒 Summon to unlock</small>')+
+  '<span class="hxbar"><em style="width:'+pc+'%"></em></span><small class="muted">'+(op?(st>=6?'Max stars! Extra shards become coins.':sh+'/'+need+' shards to '+(st+1)+'★'):sh+'/'+HUNL+' shards to unlock')+'</small></div>'+
+  (op&&st<6?'<button class="gbtn sm'+(sh>=need?' green':'')+'" data-act="smStar" data-id="'+c+'" '+(sh>=need?'':'disabled')+'>'+(st+1)+'★</button>':'')+'</div>';}
+function vSummon(){const M=smInit();if(!M)return vHome();const fr=!M.free;const lk=Object.keys(HXD).filter(c=>!heroOpen(c));
+ const card=k=>{const T=SCR[k],n=M[k];return '<div class="smscr s-'+k+'">'+scrollSVG(k)+'<div class="smst"><b>'+T.n+'</b><small>You have <b class="num">'+n+'</b></small><small class="muted">'+T.odds.map(o=>SMRN[o[0]]+' '+(+(o[1]*100).toFixed(1))+'%').join(' · ')+'</small></div><div class="smbtns">'+
+  (k==='s'&&fr?'<button class="gbtn green sm pulse" data-act="smGo" data-k="s" data-n="1" data-free="1">FREE ×1</button>':'<button class="gbtn sm" data-act="smGo" data-k="'+k+'" data-n="1" '+(n<1?'disabled':'')+'>×1</button>')+
+  '<button class="gbtn sm '+(n>=10?'gold':'dark')+'" data-act="smGo" data-k="'+k+'" data-n="10" '+(n<10?'disabled':'')+'>×10</button></div></div>';};
+ const feat=lk.length?'<div class="smfeat">'+hxPic(lk[0])+'<div><small>NEW HERO</small><b>'+hxName(lk[0])+'</b><small>Collect '+HUNL+' shards or pull a Mythic to unlock.</small></div></div>'
+  :'<div class="smfeat"><div class="smfh">'+HXK.map(c=>hxPic(c,'xs')).join('')+'</div><div><small>FEATURED</small><b>Star up your heroes</b><small>New heroes will join this hall soon. Shards you collect now raise your heroes’ stars.</small></div></div>';
+ return topbar('SUMMON','home')+'<div class="pad smpad">'+
+  '<div class="smhall"><div class="smglow"></div><div class="smtitle"><small>HALL OF DISCOVERY</small><b>Summon with scrolls</b></div>'+feat+
+  '<div class="smpity">✨ Epic or better in <b class="num">'+(10-M.pity)+'</b> summon'+(10-M.pity===1?'':'s')+' · Golden: Legendary or better within <b class="num">'+(30-M.gp)+'</b></div></div>'+
+  card('s')+card('g')+
+  '<div class="panel plain"><div class="shead">HOW TO GET SCROLLS</div><div class="smhow"><span>📜 Daily tasks and reward chests</span><span>📖 +1 Science Scroll for each lesson finished</span><span>⭐ +1 Science Scroll for each new 3-star stage</span><span>🎓 +1 Golden Scroll each time you level up</span><span>🆓 1 free summon every day</span></div><button class="gbtn sm" data-act="smTasks">Open daily tasks ›</button><div class="small muted">Scrolls are earned only by learning and playing. They can never be bought with money.</div></div>'+
+  '<div class="panel plain"><div class="shead">HERO STARS</div><div class="small muted">Each star adds +4% HP and ATK to that hero in Clan Battles (6★ = +20%).</div>'+Object.keys(HXD).map(smHeroRow).join('')+'</div>'+
+  '<details class="panel plain smodds"><summary>What can I get? (odds)</summary><div class="small">'+
+   '<p><b>Common:</b> coins, lab parts or a common card.</p><p><b>Rare:</b> 5 hero shards, a rare card, or lab parts.</p><p><b>Epic:</b> 12 hero shards or an epic card.</p><p><b>Legendary:</b> 30 hero shards or a legendary card.</p><p><b>Mythic</b> (Golden Scroll only): unlocks a new hero, or 60 hero shards.</p>'+
+   '<p class="muted">Every 10th summon is Epic or better. Within 30 Golden Scrolls you always get a Legendary or better. Summons so far: '+M.n+'.</p></div></details>'+
+  (M.hist.length?'<div class="panel plain"><div class="shead">RECENT SUMMONS</div><div class="smhist">'+M.hist.map(o=>'<span style="--tc:'+TIERC[o.t]+'">'+esc(o.n)+'</span>').join('')+'</div></div>':'')+
+  '</div>';}
+XVIEW.summon=()=>vSummon();
+A.smGo=d=>{const k=d.k==='g'?'g':'s',n=d.n==='10'?10:1;if(d.free==='1'){if(S.sm&&!S.sm.free)smRoll('s',1,true);return;}smRoll(k,n);};
+A.smStar=d=>{const M=smInit(),c=d.id;if(!heroOpen(c))return;const st=starOf(c),need=STARC[st+1];if(!need||(M.sh[c]||0)<need)return;M.sh[c]-=need;M.st[c]=st+1;save();sfx('win');try{burst(null,null,120,[HXD[c].c,'#ffc600']);}catch(e){}toast('⭐ '+hxName(c)+' is now '+(st+1)+'★! +4% HP and ATK in Clan Battles');render();};
+A.smTasks=()=>{UI.qtab='daily';sfx('tap');go('quests');};
+A.smTask=d=>{const M=smInit();const t=SMT.find(x=>x.id===d.id);if(!t||M.tc[t.id]||t.get()<t.goal)return;M.tc[t.id]=1;M.pts+=t.p;save();sfx('coin');toast('+'+t.p+' activity points');render();};
+A.smChest=d=>{const M=smInit();const p=+d.p,R=SMCH[p];if(!R||M.cl[p]||M.pts<p)return;M.cl[p]=1;if(R.c)addCoins(R.c);if(R.s)M.s+=R.s;if(R.g)M.g+=R.g;if(R.p)S.parts=(S.parts||0)+R.p;save();sfx('r_rare');try{burst();}catch(e){}toast('🎁 Chest opened: '+R.t);render();};
+A.smGoto=d=>{sfx('tap');if(d.v==='lessons'&&XVIEW.lessons)go('lessons');else go(d.v);};
+/* ---------- daily task board (Quests › Daily) ---------- */
+function smBoard(){const M=smInit();const mx=SMHB[SMHB.length-1];
+ const chests='<div class="smchest"><div class="smtrack"><em style="width:'+Math.min(100,M.pts/mx*100)+'%"></em></div>'+SMHB.map(p=>{const ok=M.pts>=p,cl=M.cl[p];return '<button class="smbox'+(cl?' cl':ok?' ok':'')+'" style="left:'+(p/mx*100)+'%" data-act="smChest" data-p="'+p+'" '+(ok&&!cl?'':'disabled')+' aria-label="'+p+' point chest: '+SMCH[p].t+(cl?', opened':ok?', ready':'')+'"><span>'+(cl?'✓':p===100?'🌟':'🎁')+'</span><small>'+p+'</small></button>';}).join('')+'</div>';
+ const rows=SMT.map(t=>{const v=Math.min(t.goal,t.get()),done=v>=t.goal,cl=M.tc[t.id];
+  return '<div class="smtask'+(cl?' cl':done?' done':'')+'"><span class="qi">'+t.e+'</span><div class="qt"><b>'+t.n+'</b>'+(t.goal>1?'<div class="pbar"><i style="width:'+(v/t.goal*100)+'%"></i></div>':'')+'<span class="qr">+'+t.p+' activity · '+v+'/'+t.goal+'</span></div>'+
+   (cl?'<span class="small" style="color:var(--good);font-weight:800">✓</span>':done?'<button class="gbtn green sm" data-act="smTask" data-id="'+t.id+'">Claim</button>':t.go?'<button class="gbtn dark sm" data-act="smGoto" data-v="'+t.go+'">Go</button>':'<span class="small muted num">'+v+'/'+t.goal+'</span>')+'</div>';}).join('');
+ return '<div class="panel plain smboard"><div class="shead">📅 DAILY TASKS</div><div class="smpts"><b class="num">'+M.pts+'</b><small>activity today · chests give scrolls</small></div>'+chests+rows+
+  '<div class="small muted">New tasks every day. Missing a day never costs you anything. Scrolls: 📜'+M.s+' · ✨'+M.g+' <button class="gbtn sm gold" data-act="go" data-v="summon">Summon ›</button></div></div>';}
+vQuests=(f=>function(){const h=f.apply(this,arguments);try{smInit();}catch(e){return h;}
+ let out=h.replace(/(<div class="tabs" role="group" aria-label="Quests">[\s\S]*?)(<\/div>)/,'$1<button data-act="go" data-v="summon" class="smtab">✨ Summon</button>$2');
+ if((UI.qtab||'side')!=='daily')return out;
+ const i=out.indexOf('<div class="panel plain" style="gap:8px"><div class="shead">DAILY MISSIONS');if(i<0)return out;const k=out.indexOf('Missing a day never costs you anything.',i);const j=k<0?-1:out.indexOf('</div></div>',k);if(j<0)return out;
+ return out.slice(0,i)+smBoard()+out.slice(j+12);})(vQuests);
+/* home: a Summon button on the right rail */
+vHome=(f=>function(){let h=f.apply(this,arguments);try{const M=smInit();if(!M)return h;const b=!M.free?'FREE':(M.s+M.g)?String(M.s+M.g):'';
+ h=h.replace('<div class="rail r">','<div class="rail r">'+rb('summon','go','summon','Summon',b).replace('class="rb"','class="rb smrb"'));}catch(e){}return h;})(vHome);
+TIPS.summon=TIPS.summon||['Summon','Use scrolls to summon hero shards, scientist cards, coins and lab parts. Every 10th summon is Epic or better. Earn scrolls from daily tasks, lessons, 3-star stages and level-ups. They can never be bought.'];
+render=(f=>function(){try{if(S&&S.hero&&!UI.creating)smLearn();}catch(e){console.error(e);}return f.apply(this,arguments);})(render);
+/* ---------- profile picture (any hero photo or emblem) and no more crown ---------- */
+const picOK=p=>{const m=/^(h|e):([a-z]+)$/.exec(String(p||''));return m&&HXD[m[2]]&&(m[1]==='e'||heroOpen(m[2]))?p:'';};
+lookOf=(f=>function(h,eq){const L=f.apply(this,arguments);try{const lk=(h&&h.look)||{};const p=picOK(lk.pic);if(p)L.pic=p;}catch(e){}return L;})(lookOf);
+portrait=(f=>function(L){const P=L?L.pic:(S&&S.hero&&S.hero.look&&picOK(S.hero.look.pic));if(P){const m=/^(h|e):([a-z]+)$/.exec(P);if(m&&HXD[m[2]])return m[1]==='e'?'<span class="hxav emb" style="--cc:'+HXD[m[2]].c+'">'+hxEmb(m[2])+'</span>':'<span class="hxav"><img src="'+hxImg(m[2])+'" alt="" onerror="this.remove()"></span>';}return f.apply(this,arguments);})(portrait);
+portraitAt=(f=>function(x,y,s,L){const P=L?L.pic:(S&&S.hero&&S.hero.look&&picOK(S.hero.look.pic));const m=/^(h|e):([a-z]+)$/.exec(P||'');
+ if(m&&HXD[m[2]]){if(m[1]==='e')return hxEmb(m[2]).replace('<svg ','<svg x="'+x+'" y="'+y+'" width="'+s+'" height="'+s+'" ');return f(x,y,s,Object.assign({},L||{},{cls:m[2]}));}return f.apply(this,arguments);})(portraitAt);
+hbLoad=(f=>function(){const r=f.apply(this,arguments);try{const p=picOK(S.hero.look&&S.hero.look.pic);if(p)r.pic=p;}catch(e){}return r;})(hbLoad);
+hbClean=(f=>function(L){const r=f.apply(this,arguments);const p=L&&/^(h|e):[a-z]+$/.test(String(L.pic||''))&&HXD[String(L.pic).slice(2)]?String(L.pic):'';if(p)r.pic=p;return r;})(hbClean);
+A.setPic=d=>{const p=d.v==='auto'?'':picOK(d.v);S.hero.look.pic=p;save();sfx('tap');toast('Profile picture updated');render();};
+heroLook32=function(){const lk=S.hero.look,cur=picOK(lk.pic);const opt=(v,html,lab)=>'<button type="button" class="picopt'+((cur||'auto')===v?' on':'')+'" data-act="setPic" data-v="'+v+'" aria-pressed="'+((cur||'auto')===v)+'" aria-label="'+lab+'">'+html+'</button>';
+ const hs=Object.keys(HXD).filter(heroOpen);
+ return '<div class="panel plain"><div class="shead">🖼️ PROFILE PICTURE</div><div class="small muted">Shown on your home screen, ranks and battles.</div><div class="picgrid">'+
+  opt('auto','<span class="picauto">'+hxPic(hxCur())+'<i>AUTO</i></span>','My current hero')+hs.map(c=>opt('h:'+c,hxPic(c),hxName(c)+' portrait')).join('')+hs.map(c=>opt('e:'+c,hxEmb(c),hxName(c)+' emblem')).join('')+'</div></div>'+
+  '<div class="panel plain">'+lookPickers(lk,'heroLook')+'<div class="small muted">Skin tone and hair colour show on all your heroes. Changing your look is always free. Drag the model to turn it.</div></div>';};
+vHero=(f=>function(){return f.apply(this,arguments).replace(/<span class="crowntag">[\s\S]*?<\/span>/,'');})(vHero);
+vTitle=(f=>function(){return f.apply(this,arguments).replace(/<div class="field"><label for="obcrown">[\s\S]*?<\/div>/,'');})(vTitle);
+(()=>{const st=document.createElement('style');st.textContent=`
+.smpad{gap:12px}
+.smhall{position:relative;overflow:hidden;border-radius:22px;padding:16px 14px 12px;background:radial-gradient(120% 90% at 50% 0%,#5b2bd6 0%,#2a1670 45%,#120b33 100%);border:2px solid #ffc600;box-shadow:0 8px 0 #0008,inset 0 0 40px #ffc60033;display:flex;flex-direction:column;gap:10px}
+.smglow{position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent 0 20deg,#ffc60026 30deg,transparent 40deg 110deg,#c77dff2b 120deg,transparent 130deg 200deg,#46a6ff26 210deg,transparent 220deg 290deg,#ffc60026 300deg,transparent 310deg);animation:smspin 18s linear infinite;pointer-events:none}
+@keyframes smspin{to{transform:rotate(360deg)}}
+.smtitle{position:relative;text-align:center}.smtitle small{display:block;letter-spacing:.18em;color:#ffc600;font-weight:900;font-size:11px}.smtitle b{font-family:var(--fd,inherit);font-size:24px;color:#fff;text-shadow:0 3px 0 #000a}
+.smfeat{position:relative;display:flex;gap:12px;align-items:center;background:#0007;border-radius:16px;padding:10px;border:1px solid #fff2}.smfeat>div:last-child{display:flex;flex-direction:column;gap:2px}.smfeat small{color:#d9d3ff;font-size:12px}.smfeat b{color:#fff;font-size:17px}.smfeat .hxpic{width:62px;height:62px;flex:none}
+.smfh{display:grid;grid-template-columns:repeat(3,26px);gap:3px;flex:none}.smfh .hxpic{width:26px;height:26px}
+.smpity{position:relative;text-align:center;font-size:12px;color:#f3edff;background:#ffffff14;border-radius:999px;padding:6px 10px}
+.smscr{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:18px;background:linear-gradient(135deg,#1d2a5c,#141a3d);border:2px solid #3a8bff66}.smscr.s-g{background:linear-gradient(135deg,#4a3206,#1d1505);border-color:#ffc60088}
+.smscr .smsv{width:54px;height:54px;flex:none;filter:drop-shadow(0 3px 0 #0008);animation:smbob 2.6s ease-in-out infinite}.smscr.s-g .smsv{animation-delay:-1.3s}
+@keyframes smbob{50%{transform:translateY(-4px) rotate(-3deg)}}
+.smst{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}.smst b{color:#fff}.smst small{font-size:11.5px}
+.smbtns{display:flex;flex-direction:column;gap:6px}.smbtns .gbtn{min-width:76px}
+.gbtn.gold{background:linear-gradient(#ffd84a,#e0a100);color:#3a2200}
+.gbtn.pulse{animation:smpulse 1.4s ease-in-out infinite}@keyframes smpulse{50%{transform:scale(1.07);box-shadow:0 0 18px #2ecc71}}
+.smhow{display:flex;flex-direction:column;gap:5px;font-size:13px}
+.smh{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #ffffff12}.smh .hxpic{width:46px;height:46px;flex:none}.smh.lk .hxpic{filter:grayscale(1) brightness(.6)}
+.smhi{flex:1;display:flex;flex-direction:column;gap:3px;min-width:0}.smhi .hxbar{height:7px}
+.smstars{color:#ffc600;letter-spacing:1px;font-size:14px;line-height:1}.smstars i{font-style:normal;color:#ffffff26}
+.smodds summary{cursor:pointer;font-weight:800}.smodds p{margin:6px 0}
+.smhist{display:flex;flex-wrap:wrap;gap:6px}.smhist span{font-size:11.5px;padding:4px 8px;border-radius:999px;border:1.5px solid var(--tc);color:#fff;background:#0004}
+.smtab{color:#ffc600!important}
+.rb.smrb .hexico{animation:smbob 2.2s ease-in-out infinite;filter:drop-shadow(0 0 8px #ffc600aa)}
+.smov{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px 12px calc(20px + env(safe-area-inset-bottom));background:radial-gradient(circle at 50% 40%,#2b1a66,#07051a 70%);overflow:auto}
+.smstage{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.smrays{position:absolute;width:160vmax;height:160vmax;background:repeating-conic-gradient(from 0deg,color-mix(in srgb,var(--tc) 35%,transparent) 0 6deg,transparent 6deg 18deg);opacity:0;animation:smspin 9s linear infinite;transition:opacity .6s}
+.smbig{transform:scale(.4) rotate(-20deg);opacity:0;transition:transform .8s cubic-bezier(.2,1.6,.4,1),opacity .4s}.smbig .smsv{width:150px;height:150px;filter:drop-shadow(0 0 24px var(--tc))}
+.smflash{position:absolute;inset:0;background:radial-gradient(circle,#fff,var(--tc) 40%,transparent 70%);opacity:0}
+.smov.p1 .smbig{transform:scale(1) rotate(0);opacity:1}.smov.p1 .smrays{opacity:.55}
+.smov.p2 .smbig{animation:smshake .5s linear infinite}.smov.p2 .smflash{animation:smflash 1.1s ease-out forwards}
+@keyframes smshake{25%{transform:rotate(-4deg) scale(1.05)}75%{transform:rotate(4deg) scale(1.05)}}
+@keyframes smflash{0%{opacity:0;transform:scale(.2)}40%{opacity:1;transform:scale(1.4)}100%{opacity:0;transform:scale(2)}}
+.smov.p3 .smbig{opacity:0;transform:scale(2);transition:.35s}.smov.p3 .smrays{opacity:.25}
+.smres{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;width:100%;max-width:560px;visibility:hidden}.smres.one{grid-template-columns:minmax(0,190px);justify-content:center}
+.smov.p3 .smres{visibility:visible}
+.smc{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;padding:16px 4px 7px;border-radius:12px;background:linear-gradient(180deg,color-mix(in srgb,var(--tc) 30%,#151233),#0d0b22);border:2px solid var(--tc);box-shadow:0 0 14px color-mix(in srgb,var(--tc) 50%,transparent);opacity:0;transform:rotateY(90deg) scale(.7)}
+.smov.p3 .smc{animation:smflip .45s cubic-bezier(.2,1.4,.4,1) var(--d) forwards}
+@keyframes smflip{to{opacity:1;transform:none}}
+.smc.r-legendary,.smc.r-mythic{box-shadow:0 0 22px var(--tc),inset 0 0 18px color-mix(in srgb,var(--tc) 40%,transparent)}
+.smrt{position:absolute;top:3px;left:0;right:0;font-style:normal;font-size:8.5px;font-weight:900;letter-spacing:.06em;color:var(--tc);text-transform:uppercase}
+.smci{width:40px;height:40px;display:flex;align-items:center;justify-content:center}.smci .hxpic{width:40px;height:40px}
+.smcd{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:9px;background:var(--ic,#2a2f5a);font-size:21px}.smcd svg{width:24px;height:24px}
+.smc b{font-size:10.5px;line-height:1.15;color:#fff;word-break:break-word}.smc small{font-size:8.5px;line-height:1.15;color:#d9d3ff}
+.smres.one .smc{padding:24px 12px 14px;gap:6px}.smres.one .smci,.smres.one .smci .hxpic{width:84px;height:84px}.smres.one .smcd{width:76px;height:76px;font-size:44px}.smres.one .smcd svg{width:48px;height:48px}.smres.one .smc b{font-size:16px}.smres.one .smc small{font-size:12px}.smres.one .smrt{font-size:12px;top:6px}
+.smbar{position:relative;display:flex;gap:10px;opacity:0;pointer-events:none;transition:opacity .3s .6s}.smov.p3 .smbar{opacity:1;pointer-events:auto}
+.smskip{position:absolute;bottom:calc(14px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:none;border:0;color:#ffffff99;font-weight:700}.smov.p3 .smskip{display:none}
+@media (max-width:400px){.smres{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.smc{padding:14px 2px 6px}.smc b{font-size:9.5px}.smc small{display:none}.smres.one .smc small{display:block}}
+@media (orientation:landscape) and (max-height:500px){.smres{max-width:720px}}
+.smboard{gap:8px}.smpts{display:flex;align-items:baseline;gap:8px}.smpts b{font-size:28px;color:#ffc600}.smpts small{color:#cfd3e6}
+.smchest{position:relative;height:58px;margin:4px 14px 6px}.smtrack{position:absolute;left:0;right:0;top:14px;height:10px;border-radius:99px;background:#ffffff1a;overflow:hidden}.smtrack em{display:block;height:100%;background:linear-gradient(90deg,#2ecc71,#ffc600)}
+.smbox{position:absolute;top:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:1px;background:none;border:0;padding:0;color:#fff;cursor:pointer}
+.smbox span{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:#2a2f5a;border:2px solid #ffffff33;font-size:19px;filter:grayscale(.7)}.smbox small{font-size:10.5px;font-weight:800;color:#cfd3e6}
+.smbox.ok span{filter:none;border-color:#ffc600;background:#5b3a00;animation:smpulse 1.2s ease-in-out infinite}.smbox.cl span{filter:none;background:#1f6b3d;border-color:#2ecc71;font-size:16px}
+.smbox:disabled{cursor:default}.smbox:last-child{transform:translateX(-85%)}
+.smtask{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:14px;background:#ffffff0d}.smtask.done{background:#2ecc7122;outline:1.5px solid #2ecc7188}.smtask.cl{opacity:.6}
+.smtask .qt{flex:1;display:flex;flex-direction:column;gap:3px;min-width:0}.smtask .qt b{font-size:13.5px}.smtask .qr{font-size:11.5px;color:#cfd3e6}.smtask .qi{font-size:22px}
+.hxav.emb{display:flex;align-items:center;justify-content:center;background:radial-gradient(circle,#2a2260,#120d33)}.hxav.emb svg{width:92%;height:92%}
+.picgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:8px}
+.picopt{aspect-ratio:1;padding:3px;border-radius:14px;background:#ffffff10;border:2px solid transparent;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.picopt.on{border-color:#ffc600;background:#ffc60022}.picopt .hxpic{width:100%;height:100%}.picopt svg{width:100%;height:100%}
+.picauto{position:relative;width:100%;height:100%;display:block}.picauto i{position:absolute;bottom:-2px;left:50%;transform:translateX(-50%);font-style:normal;font-size:8.5px;font-weight:900;background:#ffc600;color:#3a2200;border-radius:6px;padding:0 4px}
+@media (prefers-reduced-motion:reduce){.smglow,.smrays,.smscr .smsv,.rb.smrb .hexico,.gbtn.pulse,.smbox.ok span{animation:none!important}.smc{transition:none}}
+`;document.head.appendChild(st);})();
+/* ===================== v3.3 · CARDS: hero decks, card levels, classmate trading =====================
+   1. Each hero keeps its own Battle Deck (cards from the hero's subject count ×1.5, as before).
+   2. Duplicates level a card up to Lv 5 (+15% card power per level).
+   3. Real trades with classmates in the same section through Firestore /trades (rules in firebase/firestore.rules).
+      Only spare duplicates of the SAME rarity can be traded, so nobody can lose their last copy. 3 open offers, 5 trades a day. */
+const CLVD=[0,0,1,2,3,4],CLVC=[0,0,50,120,250,400];
+const cLv=id=>Math.max(1,Math.min(5,(S.cards[id]&&S.cards[id].lv)||1));
+const lvF=id=>1+.15*(cLv(id)-1);
+const spare=id=>Math.max(0,((S.cards[id]&&S.cards[id].count)||0)-1);
+/* per-hero decks */
+deckIds=function(){S.decks=S.decks||{};const c=hxCur();if(!Array.isArray(S.decks[c]))S.decks[c]=(Array.isArray(S.deck)?S.deck:[]).filter(id=>owned(id)).slice(0,deckSlots());S.deck=S.decks[c];return S.decks[c].filter(id=>owned(id)&&cardById(id)).slice(0,deckSlots());};
+const setDeck=L=>{S.decks=S.decks||{};S.decks[hxCur()]=L;S.deck=L;S.heroSel=L.filter(id=>HEROES[id]);};
+A.cDeck=d=>{const ids=deckIds();let L=ids.slice();if(L.includes(d.id))L=L.filter(x=>x!==d.id);else if(L.length<deckSlots())L.push(d.id);else{toast('This hero’s deck is full. Remove a card first.');return;}setDeck(L);save();sfx('tap');queue.shift();queue.unshift({t:'card',id:d.id});showQueue();render();};
+A.heroPick=d=>{const ids=deckIds();let L=ids.slice();if(L.includes(d.id))L=L.filter(x=>x!==d.id);else if(L.length<deckSlots())L.push(d.id);else{toast('This hero’s deck is full. Remove a card first.');return;}setDeck(L);save();sfx('tap');render();};
+deckBonus=function(){const B={as:0,sp:0,def:0,hpr:0,ls:0,hp:0};const cl=S.hb&&S.hb.cls;deckIds().forEach(id=>{const c=cardById(id),e=cardEff(id),f=lvF(id);B[e.k]+=e.v*f*(c.isl===HXISL(cl)?1.5:1);if(c.t==='sci')B.hp+=.02*cardPow(id)*f;});return B;};
+deckCombo=function(topic){let best=null;deckIds().forEach(id=>{if(CTOP[id]!==topic)return;const c=cardById(id);const b=Math.min(.6,(.12+.18*cardPow(id)*(c.t==='sci'?1.2:1))*lvF(id));if(!best||b>best.b)best={n:c.n,b,id};});return best;};
+cardUses=(f=>function(id){const L=f.apply(this,arguments);const k=lvF(id);if(k>1)L.push(['⬆️ Card level','Lv '+cLv(id)+': every bonus above is ×'+k.toFixed(2)+'.']);const c=cardById(id);if(c&&c.isl===HXISL(hxCur()))L.push(['🦸 Hero match','Counts ×1.5 in '+hxName(hxCur())+'’s Clan Battle deck.']);return L;})(cardUses);
+A.cUp=d=>{const id=d.id,c=S.cards[id];if(!c||!owned(id))return;const l=cLv(id);if(l>=5)return;const nd=CLVD[l+1],nc=CLVC[l+1];
+ if(spare(id)<nd||S.coins<nc){toast('Needs '+nd+' spare cop'+(nd>1?'ies':'y')+' and '+nc+' coins');return;}
+ c.count-=nd;S.coins-=nc;c.lv=l+1;save();sfx('r_rare');try{burst();}catch(e){}toast('⬆️ '+cardById(id).n+' is now Lv '+(l+1)+'!');queue.shift();queue.unshift({t:'card',id});showQueue();render();};
+showQueue=(f=>function(){const r=f.apply(this,arguments);try{const m=queue[0];const L=$('layer');if(m&&m.t==='card'&&owned(m.id)&&L&&!L.querySelector('.clvrow')){const id=m.id,l=cLv(id);const b=L.querySelector('.cuses');
+  const row='<div class="clvrow"><div><b>Card Lv '+l+'/5</b><small class="muted">'+(l<5?'Next: '+CLVD[l+1]+' spare cop'+(CLVD[l+1]>1?'ies':'y')+' + '+CLVC[l+1]+' coins · you have '+spare(id)+' spare':'Max level!')+'</small></div>'+(l<5?'<button class="gbtn sm '+(spare(id)>=CLVD[l+1]&&S.coins>=CLVC[l+1]?'green':'dark')+'" data-act="cUp" data-id="'+id+'" '+(spare(id)>=CLVD[l+1]&&S.coins>=CLVC[l+1]?'':'disabled')+'>⬆️ Level up</button>':'')+'</div>';
+  if(b)b.insertAdjacentHTML('beforebegin',row);const t=L.querySelector('[data-act="trade"]');if(t)t.textContent='🔁 Trade a spare with a classmate';}}catch(e){console.error(e);}return r;})(showQueue);
+/* ---------- trading ---------- */
+const TRB={list:[],mine:[],t:0,busy:false,err:''};
+const trOn=()=>{try{return clOk()&&!!CL.me&&!!CL.me.sec;}catch(e){return false;}};
+const trDay=()=>{S.trd=S.trd||{};if(S.trd.day!==today()){S.trd={day:today(),n:0};}return S.trd;};
+function trEsc(){S.tresc=S.tresc||{};return S.tresc;}
+async function trSync(force){if(!trOn()||TRB.busy)return;if(!force&&now()-TRB.t<45000)return;TRB.busy=true;TRB.err='';
+ try{const sec=CL.me.sec;const [all,mine]=await Promise.all([FB.query('trades',{where:[['sec','==',sec],['st','==','open']],limit:60}),FB.query('trades',{where:[['sec','==',sec],['from','==',CL.uid]],limit:20})]);
+  TRB.list=all.filter(o=>o.from!==CL.uid).sort((a,b)=>(b.t||0)-(a.t||0));TRB.mine=mine.sort((a,b)=>(b.t||0)-(a.t||0));TRB.t=now();
+  const E=trEsc();let ch=false;
+  for(const o of TRB.mine){if(o.st==='acc'&&E[o.id]){try{await FB.update('trades/'+o.id,{st:'done'});}catch(e){continue;}grantCard(o.w,false,true);delete E[o.id];ch=true;toast('🔁 '+(o.bn||'A classmate')+' took your trade! You got '+((cardById(o.w)||{}).n||'a card')+'.');badge('trader');}
+   else if(o.st==='x'&&E[o.id]){if(S.cards[E[o.id]])S.cards[E[o.id]].count++;delete E[o.id];ch=true;}}
+  Object.keys(E).forEach(id=>{if(!TRB.mine.some(o=>o.id===id)){if(S.cards[E[id]])S.cards[E[id]].count++;delete E[id];ch=true;}});
+  if(ch)save();}catch(e){TRB.err='Could not reach the trade board. Check your internet.';console.error(e);}
+ TRB.busy=false;if(V.name==='collection'&&(UI.ctab==='trade'))render();}
+A.trRefresh=()=>{sfx('tap');trSync(true);};
+A.trade=d=>{sfx('tap');queue.shift();showQueue();UI.ctab='trade';UI.trG=d.id;UI.trW=null;go('collection');};
+A.trPick=d=>{UI.trG=d.id;UI.trW=null;sfx('tap');render();};
+A.trWant=d=>{UI.trW=d.id;sfx('tap');render();};
+A.trPost=async()=>{const g=UI.trG,w=UI.trW;const G=cardById(g),W=cardById(w);if(!trOn()||!G||!W||G.r!==W.r||g===w)return;if(spare(g)<1){toast('You need a spare copy to trade.');return;}
+ const open=TRB.mine.filter(o=>o.st==='open').length;if(open>=3){toast('You already have 3 open offers. Cancel one first.');return;}
+ const doc={from:CL.uid,fn:String(CL.me.nick||S.hero.name).slice(0,14),sec:CL.me.sec,g,w,r:G.r,st:'open',t:Date.now()};
+ try{TRB.busy=true;const id=await FB.add('trades',doc);S.cards[g].count--;trEsc()[id]=g;save();TRB.mine.unshift(Object.assign({id},doc));UI.trG=null;UI.trW=null;sfx('r_rare');toast('📮 Offer posted to your section’s trade board!');}
+ catch(e){console.error(e);toast('Could not post the offer. Try again.');}TRB.busy=false;render();};
+A.trCancel=async d=>{const o=TRB.mine.find(x=>x.id===d.id);if(!o||o.st!=='open')return;try{await FB.update('trades/'+o.id,{st:'x'});o.st='x';const E=trEsc();if(E[o.id]){if(S.cards[E[o.id]])S.cards[E[o.id]].count++;delete E[o.id];}save();toast('Offer cancelled. Your card is back.');}catch(e){toast('Could not cancel. It may already be taken.');trSync(true);}render();};
+A.trTake=async d=>{const o=TRB.list.find(x=>x.id===d.id);if(!o||!trOn())return;const D=trDay();if(D.n>=5){toast('That’s 5 trades today. Come back tomorrow!');return;}
+ if(spare(o.w)<1){toast('You need a spare '+((cardById(o.w)||{}).n||'card')+' to make this trade.');return;}
+ try{await FB.update('trades/'+o.id,{st:'acc',by:CL.uid,bn:String(CL.me.nick||S.hero.name).slice(0,14),at:Date.now()});}catch(e){toast('Someone else took this trade first.');trSync(true);return;}
+ S.cards[o.w].count--;grantCard(o.g,false,true);D.n++;badge('trader');save();TRB.list=TRB.list.filter(x=>x.id!==o.id);sfx('win');try{burst();}catch(e){}
+ queue.unshift({t:'card',id:o.g});showQueue();toast('🔁 Traded with '+o.fn+'!');render();};
+function trCard(id,cl){const c=cardById(id);if(!c)return '';return '<span class="trc r-'+c.r+' '+(cl||'')+'" style="--rc:'+RAR[c.r].c+';--ic:'+ISL[c.isl].c+'"><i>'+(c.t==='sci'?'🧑‍🔬':'💡')+'</i><b>'+esc(c.n)+'</b><small>'+RAR[c.r].n+(owned(id)?' · have '+S.cards[id].count:' · NEW')+'</small></span>';}
+function trBody(){if(!trOn())return '<div class="panel plain trp"><div class="shead">🔁 CLASSMATE TRADING</div><p class="small">Trade spare cards with classmates in your section. It opens when you are signed in to the school server and your teacher has approved your account.</p><p class="small muted">Duplicates still level your cards up: open a card and tap ⬆️ Level up.</p></div>';
+ if(!TRB.t&&!TRB.busy)setTimeout(()=>trSync(true),0);
+ const D=trDay(),sp=CARDS.filter(c=>spare(c.id)>0);const G=UI.trG&&spare(UI.trG)>0?cardById(UI.trG):null;
+ let make='<div class="panel plain trp"><div class="shead">📮 MAKE AN OFFER</div>';
+ if(!sp.length)make+='<p class="small muted">You have no spare cards yet. Spares come from capsules, summons and stage rewards.</p>';
+ else if(!G)make+='<div class="small muted">1. Pick a spare card to give:</div><div class="trgrid">'+sp.map(c=>'<button class="trpick" data-act="trPick" data-id="'+c.id+'">'+trCard(c.id)+'<em>×'+spare(c.id)+' spare</em></button>').join('')+'</div>';
+ else{const want=CARDS.filter(c=>c.r===G.r&&c.id!==G.id).sort((a,b)=>(owned(a.id)?1:0)-(owned(b.id)?1:0));
+  make+='<div class="trsel">'+trCard(G.id,'big')+'<button class="gbtn dark sm" data-act="trPick" data-id="">Change</button></div><div class="small muted">2. Pick a '+RAR[G.r].n.toLowerCase()+' card you want back (new cards first):</div><div class="trgrid">'+want.map(c=>'<button class="trpick'+(UI.trW===c.id?' on':'')+'" data-act="trWant" data-id="'+c.id+'" aria-pressed="'+(UI.trW===c.id)+'">'+trCard(c.id)+'</button>').join('')+'</div>'+
+   '<button class="gbtn green block" data-act="trPost" '+(UI.trW?'':'disabled')+'>Post offer to my section</button>';}
+ make+='</div>';
+ const mine=TRB.mine.filter(o=>o.st==='open'||(o.st==='acc'));
+ const my='<div class="panel plain trp"><div class="shead">🗂️ MY OFFERS · '+TRB.mine.filter(o=>o.st==='open').length+'/3</div>'+(mine.length?mine.map(o=>'<div class="trrow"><div class="trpair">'+trCard(o.g)+'<span class="trar">→</span>'+trCard(o.w)+'</div>'+(o.st==='open'?'<button class="gbtn dark sm" data-act="trCancel" data-id="'+o.id+'">Cancel</button>':'<span class="small" style="color:var(--good);font-weight:800">Taken!</span>')+'</div>').join(''):'<p class="small muted">No open offers.</p>')+'</div>';
+ const board='<div class="panel plain trp"><div class="row" style="align-items:center"><div class="shead" style="flex:1">🏫 SECTION TRADE BOARD</div><button class="gbtn dark sm" data-act="trRefresh">'+(TRB.busy?'…':'↻ Refresh')+'</button></div>'+(TRB.err?'<p class="small" style="color:var(--bad)">'+TRB.err+'</p>':'')+
+  (TRB.list.length?TRB.list.map(o=>{const can=spare(o.w)>0;return '<div class="trrow"><div class="trwho"><b>'+esc(o.fn||'Classmate')+'</b><small class="muted">gives → wants</small></div><div class="trpair">'+trCard(o.g)+'<span class="trar">⇄</span>'+trCard(o.w)+'</div><button class="gbtn sm '+(can?'green':'dark')+'" data-act="trTake" data-id="'+o.id+'" '+(can&&D.n<5?'':'disabled')+'>'+(can?'Trade':'Need spare')+'</button></div>';}).join(''):'<p class="small muted">'+(TRB.busy?'Loading offers…':'No offers from your section yet. Be the first!')+'</p>')+
+  '<div class="small muted">Trades today: '+D.n+'/5 · Only spare cards of the same rarity can be traded, so you never lose your last copy. Traded cards fill your album; set rewards still need cards you earned yourself.</div></div>';
+ return board+make+my;}
+/* ---------- the reorganized Cards screen ---------- */
+function albumBody(){const f=UI.cf||'all',rf=UI.crf||'all',ow=!!UI.cown;const have=CARDS.filter(c=>owned(c.id)).length,holos=CARDS.filter(c=>S.cards[c.id]&&S.cards[c.id].holo).length,lvs=CARDS.filter(c=>owned(c.id)&&cLv(c.id)>1).length;
+ const pc=Math.round(have/CARDS.length*100);
+ const head='<div class="panel plain alhead"><div class="alring" style="--p:'+pc+'"><b class="num">'+pc+'%</b><small>'+have+'/'+CARDS.length+'</small></div><div class="alstat"><span class="d" style="font-size:19px;color:var(--trim)">SCIENCE CARD ALBUM</span><div class="alchips"><span>✨ '+holos+' holo</span><span>⬆️ '+lvs+' levelled</span><span>📇 '+deckIds().length+'/'+deckSlots()+' in '+hxName(hxCur())+'’s deck</span></div><div class="row" style="gap:6px"><button class="gbtn sm blue" data-act="ctab" data-t="deck">📇 Hero deck</button><button class="gbtn sm" data-act="ctab" data-t="trade">🔁 Trade</button></div></div></div>';
+ const isl='<div class="alisl" role="group" aria-label="Filter by island"><button class="'+(f==='all'?'on':'')+'" data-act="cf" data-t="all" aria-pressed="'+(f==='all')+'"><b>All</b><small>'+have+'/'+CARDS.length+'</small><i style="--w:'+pc+'%"></i></button>'+Object.keys(ISL).map(k=>{const L=CARDS.filter(c=>c.isl===k),h=L.filter(c=>owned(c.id)).length;return '<button class="'+(f===k?'on':'')+'" data-act="cf" data-t="'+k+'" aria-pressed="'+(f===k)+'" style="--ic:'+ISL[k].c+'"><b>'+ISL[k].s+'</b><small>'+h+'/'+L.length+'</small><i style="--w:'+Math.round(h/L.length*100)+'%"></i></button>';}).join('')+'</div>';
+ const rar='<div class="alrar" role="group" aria-label="Filter by rarity"><button data-act="crf" data-t="all" aria-pressed="'+(rf==='all')+'">Any rarity</button>'+Object.keys(RAR).map(k=>'<button data-act="crf" data-t="'+k+'" aria-pressed="'+(rf===k)+'" style="--rc:'+RAR[k].c+'"><i></i>'+RAR[k].n+'</button>').join('')+'<button data-act="cown" aria-pressed="'+ow+'">'+(ow?'☑':'☐')+' Owned</button></div>';
+ const tile=cd=>{const o=owned(cd.id);return '<button class="cardbtn'+(deckIds().includes(cd.id)?' indeck':'')+'" data-act="card" data-id="'+cd.id+'" aria-label="'+(o?esc(cd.n):'Locked card')+'">'+cardHTML(cd,{count:1,stamp:1})+(o?'<span class="cstars">'+[0,1,2].map(j=>'<i class="'+(j<cMast(cd.id)?'on':'')+'">★</i>').join('')+'</span>'+(cLv(cd.id)>1?'<span class="clvb">Lv'+cLv(cd.id)+'</span>':'')+(spare(cd.id)?'<span class="cspb">+'+spare(cd.id)+'</span>':''):'')+'</button>';};
+ const keep=c=>(rf==='all'||c.r===rf)&&(!ow||owned(c.id));
+ const groups=(f==='all'?Object.keys(ISL):[f]).map(k=>{const L=CARDS.filter(c=>c.isl===k&&keep(c));if(!L.length)return '';const sci=L.filter(c=>c.t==='sci'),con=L.filter(c=>c.t!=='sci');
+  return '<section class="algrp" style="--ic:'+ISL[k].c+'"><div class="algh"><b>'+ISL[k].n+'</b><small>'+ISL[k].s+' · '+CARDS.filter(c=>c.isl===k&&owned(c.id)).length+'/'+CARDS.filter(c=>c.isl===k).length+'</small></div>'+
+   (sci.length?'<div class="alsub">🧑‍🔬 Filipino scientists</div><div class="cgrid">'+sci.map(tile).join('')+'</div>':'')+(con.length?'<div class="alsub">💡 Science concepts</div><div class="cgrid">'+con.map(tile).join('')+'</div>':'')+'</section>';}).join('');
+ const legend='<div class="small muted allg">★ studied · <b>Lv</b> card level · <b>+n</b> spare copies (level up or trade) · gold edge = in '+hxName(hxCur())+'’s deck</div>';
+ return head+isl+rar+legend+(groups||'<p class="note">No cards match these filters.</p>')+setsPanel()+
+  (conceptsOwned()===8&&!S.conceptClaimed?'<button class="gbtn green block" data-act="claimConcepts">All 8 physics concepts! Claim the Aurora frame</button>':'');}
+A.crf=d=>{UI.crf=d.t;sfx('tap');render();};
+A.cown=()=>{UI.cown=!UI.cown;sfx('tap');render();};
+vCollection=(f=>function(){const tab=UI.ctab||'cards';let h=f.apply(this,arguments);
+ h=h.replace('<button data-act="ctab" data-t="frames"','<button data-act="ctab" data-t="trade" aria-pressed="'+(tab==='trade')+'">Trade</button><button data-act="ctab" data-t="frames"').replace('>Cards</button>','>Album</button>');
+ if(tab==='deck')h=h.replace('📇 BATTLE DECK','📇 '+hxName(hxCur()).toUpperCase()+'’S DECK').replace('Cards in your deck power up','Each hero has its own deck. Cards in '+hxName(hxCur())+'’s deck power up');
+ if(tab!=='cards'&&tab!=='trade')return h;
+ const i=h.indexOf('</div>',h.indexOf('aria-label="Collection"'));if(i<0)return h;
+ return h.slice(0,i+6)+(tab==='trade'?trBody():albumBody())+'</div>';})(vCollection);
+render=(f=>function(){const r=f.apply(this,arguments);try{if(S&&S.hero&&trOn()&&Object.keys(S.tresc||{}).length)trSync(false);}catch(e){}return r;})(render);
+(()=>{const st=document.createElement('style');st.textContent=`
+.alhead{display:flex;gap:14px;align-items:center}
+.alring{flex:none;width:84px;height:84px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(closest-side,#141a3d 78%,transparent 80% 100%),conic-gradient(#ffc600 calc(var(--p)*1%),#ffffff1a 0)}
+.alring b{font-size:20px;color:#fff;line-height:1}.alring small{font-size:11px;color:#cfd3e6}
+.alstat{flex:1;display:flex;flex-direction:column;gap:6px;min-width:0}.alchips{display:flex;flex-wrap:wrap;gap:5px}.alchips span{font-size:11px;padding:3px 8px;border-radius:99px;background:#ffffff12;color:#e6e9ff}
+.alisl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.alisl button{position:relative;display:flex;flex-direction:column;align-items:center;gap:1px;padding:7px 2px 10px;border-radius:12px;background:#141a3d;border:2px solid color-mix(in srgb,var(--ic,#ffc600) 45%,transparent);color:#fff;overflow:hidden;cursor:pointer}
+.alisl button b{font-size:11px;color:var(--ic,#ffc600);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.alisl button small{font-size:10.5px;color:#cfd3e6}
+.alisl button i{position:absolute;left:0;bottom:0;height:4px;width:var(--w);background:var(--ic,#ffc600)}
+.alisl button.on{background:color-mix(in srgb,var(--ic,#ffc600) 28%,#141a3d);border-color:var(--ic,#ffc600)}
+.alrar{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}.alrar button{flex:none;display:flex;align-items:center;gap:5px;font-size:12px;font-weight:700;padding:6px 10px;border-radius:99px;background:#ffffff10;border:1.5px solid #ffffff22;color:#fff;cursor:pointer}
+.alrar button i{width:9px;height:9px;border-radius:50%;background:var(--rc)}.alrar button[aria-pressed="true"]{background:#ffc600;color:#2a1a00;border-color:#ffc600}
+.allg{text-align:center}
+.algrp{display:flex;flex-direction:column;gap:8px;padding:12px 10px;border-radius:18px;background:linear-gradient(180deg,color-mix(in srgb,var(--ic) 16%,#121735),#0f1330);border:1.5px solid color-mix(in srgb,var(--ic) 40%,transparent)}
+.algh{display:flex;align-items:baseline;justify-content:space-between;gap:8px;border-bottom:2px solid color-mix(in srgb,var(--ic) 60%,transparent);padding-bottom:6px}.algh b{font-family:var(--fd,inherit);font-size:18px;color:var(--ic)}.algh small{color:#cfd3e6;font-size:12px}
+.alsub{font-size:12px;font-weight:800;color:#e6e9ff;letter-spacing:.03em}
+.cardbtn{position:relative}.cardbtn .clvb{position:absolute;top:4px;right:4px;font-size:10px;font-weight:900;padding:1px 5px;border-radius:6px;background:#ffc600;color:#2a1a00;z-index:2}
+.cardbtn .cspb{position:absolute;top:4px;left:4px;font-size:10px;font-weight:900;padding:1px 5px;border-radius:6px;background:#2ecc71;color:#06301a;z-index:2}
+.cardbtn.indeck{outline:3px solid #ffc600;outline-offset:1px;border-radius:12px}
+.clvrow{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;background:#ffffff0d}.clvrow>div{flex:1;display:flex;flex-direction:column}.clvrow small{font-size:11.5px}
+.trp{gap:8px}.trgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;max-height:300px;overflow:auto;padding:2px}
+.trpick{position:relative;padding:0;border:0;background:none;text-align:left;cursor:pointer}.trpick em{position:absolute;top:4px;right:6px;font-style:normal;font-size:10px;font-weight:900;color:#2ecc71}
+.trpick.on .trc{outline:3px solid #ffc600}
+.trc{display:flex;flex-direction:column;gap:1px;padding:7px 8px 7px 38px;position:relative;border-radius:11px;background:linear-gradient(90deg,color-mix(in srgb,var(--ic) 22%,#151a3a),#12162f);border:2px solid var(--rc);min-width:0}
+.trc i{position:absolute;left:7px;top:50%;transform:translateY(-50%);font-style:normal;font-size:20px}.trc b{font-size:12px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.trc small{font-size:10.5px;color:var(--rc);font-weight:700}
+.trc.big{padding:10px 10px 10px 44px}.trc.big i{font-size:26px}.trc.big b{font-size:15px}
+.trsel{display:flex;align-items:center;gap:8px}.trsel .trc{flex:1}
+.trrow{display:flex;flex-direction:column;gap:6px;padding:9px;border-radius:14px;background:#ffffff0b}.trrow>.gbtn{align-self:flex-end}
+.trpair{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:6px}.trar{font-size:18px;color:#ffc600;font-weight:900}
+.trwho{display:flex;align-items:baseline;gap:8px}.trwho b{color:#fff}
+`;document.head.appendChild(st);})();
+/* ===================== v3.2 · HD GRAPHICS (Babylon.js): surfaces, shine, rim light, water and grass,
+   bloom and colour grading, softer shadows, ambient occlusion, skill shockwaves and flashes.
+   Only for Babylon.js on High quality; Low, Three.js, Classic and 2D draw as before.
+   Settings › Graphics › "HD effects" turns it off. Any error turns it off for that scene. ===================== */
+const HD80={on:t=>!!(t&&t.bj&&!t.low&&t.q<2&&!(S&&S.settings&&S.settings.hdOff)&&!t.hdOff),cls:null,T0:performance.now()};
+function hd80Class(){if(HD80.cls||!window.BABYLON||!BABYLON.MaterialPluginBase)return HD80.cls;
+ HD80.cls=class extends BABYLON.MaterialPluginBase{
+  constructor(m,t){super(m,'SkHD',320,{SKHD:false});this.t=t;this.rim=0;this.sway=0;this._enable(true);}
+  prepareDefines(d){d.SKHD=!!(HD80.on(this.t));}
+  getClassName(){return 'SkHDPlugin';}
+  getUniforms(){return {ubo:[{name:'skHD',size:4,type:'vec4'},{name:'skSun',size:3,type:'vec3'}],
+   vertex:'#ifdef SKHD\nuniform vec4 skHD;\n#endif',fragment:'#ifdef SKHD\nuniform vec4 skHD;\nuniform vec3 skSun;\n#endif'};}
+  bindForSubMesh(ubo){const t=this.t,L=t.hdSun||[.5,.8,.3];ubo.updateFloat4('skHD',(performance.now()-HD80.T0)/1000,this.rim,this.sway,t.hdQ||1);ubo.updateFloat3('skSun',L[0],L[1],L[2]);}
+  getCustomCode(type){
+   if(type==='vertex')return {CUSTOM_VERTEX_UPDATE_WORLDPOS:`#ifdef SKHD
+#ifdef VERTEXCOLOR
+if(skHD.z>0.5){vec3 sc=color.rgb;float gr=step(sc.r*1.12,sc.g)*step(sc.b*1.05,sc.g);float hh=clamp(worldPos.y-0.12,0.0,2.6);
+ float ph=skHD.x*1.7+worldPos.x*0.55+worldPos.z*0.43;worldPos.x+=sin(ph)*0.055*hh*gr;worldPos.z+=cos(ph*0.83)*0.04*hh*gr;}
+#endif
+#endif`};
+   return {CUSTOM_FRAGMENT_DEFINITIONS:`#ifdef SKHD
+float skH1(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float skN1(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.0-2.0*f);return mix(mix(skH1(i),skH1(i+vec2(1.0,0.0)),f.x),mix(skH1(i+vec2(0.0,1.0)),skH1(i+vec2(1.0,1.0)),f.x),f.y);}
+float skF1(vec2 p){return skN1(p)*0.5+skN1(p*2.13+3.1)*0.3+skN1(p*4.71+7.7)*0.2;}
+vec3 skHsv(vec3 c){vec4 K=vec4(0.0,-1.0/3.0,2.0/3.0,-1.0);vec4 p=mix(vec4(c.bg,K.wz),vec4(c.gb,K.xy),step(c.b,c.g));vec4 q=mix(vec4(p.xyw,c.r),vec4(c.r,p.yzx),step(p.x,c.r));float d=q.x-min(q.w,q.y);return vec3(abs(q.z+(q.w-q.y)/(6.0*d+1e-10)),d/(q.x+1e-10),q.x);}
+#endif`,
+    CUSTOM_FRAGMENT_UPDATE_DIFFUSE:`#ifdef SKHD
+vec3 skC=skHsv(baseColor.rgb);float skUp=clamp(normalW.y,0.0,1.0);vec2 skP=vPositionW.xz;float skSpec=0.06;float skShin=18.0;float skWat=0.0;
+if(skC.y>0.32&&skC.x>0.2&&skC.x<0.46){float n=skF1(skP*5.3);float m=skF1(skP*0.35);baseColor.rgb*=mix(0.8,1.14,n)*mix(0.86,1.08,m);}
+else if(skC.x>0.52&&skC.x<0.64&&skC.y>0.45&&skUp>0.8&&vPositionW.y<0.2){skWat=1.0;vec2 q=skP*0.9+vec2(skHD.x*0.35,skHD.x*0.22);float n=skF1(q)*0.6+skF1(q*2.7-vec2(skHD.x*0.5,0.0))*0.4;
+ normalW=normalize(normalW+vec3(n-0.5,0.0,skF1(q+5.0)-0.5)*0.55);baseColor.rgb*=mix(0.82,1.22,n);skSpec=0.85;skShin=90.0;}
+else if(skC.y>0.18&&skC.y<0.8&&skC.x>0.03&&skC.x<0.17){if(skUp>0.7){float n=skF1(skP*7.0);baseColor.rgb*=mix(0.84,1.1,n);}else{vec3 w=vPositionW;float g=sin((w.y*24.0)+skN1(w.xz*3.0+w.y)*5.0);baseColor.rgb*=0.92+0.08*g;}
+ if(skC.y>0.6&&skC.z>0.75){skSpec=0.65;skShin=70.0;}}
+else if(skC.y<0.2){vec3 w=vPositionW;float n=skF1(w.xz*2.4+w.y*1.7);float cr=smoothstep(0.42,0.38,abs(skN1(w.xz*1.3+w.y)-0.5));baseColor.rgb*=mix(0.82,1.06,n)*(1.0-cr*0.18);
+ if(skC.z>0.62){skSpec=0.55;skShin=55.0;}}
+else if(skC.y>0.6&&skC.z>0.75){skSpec=0.5;skShin=80.0;}
+if(skHD.y>0.5&&skUp<0.85){baseColor.rgb*=mix(0.62,1.0,smoothstep(0.0,0.55,vPositionW.y));}
+#endif`,
+    CUSTOM_FRAGMENT_BEFORE_FRAGCOLOR:`#ifdef SKHD
+{vec3 sH=normalize(normalize(skSun)+viewDirectionW);float sp=pow(max(dot(normalW,sH),0.0),skShin)*skSpec;float sh=clamp(aggShadow*3.0-2.0,0.25,1.0);color.rgb+=sp*vec3(1.0,0.97,0.9)*sh;
+ if(skWat>0.5){float sk=pow(max(dot(normalW,sH),0.0),260.0);color.rgb+=sk*1.4;color.rgb=mix(color.rgb,vec3(0.55,0.8,1.0),pow(1.0-max(dot(normalW,viewDirectionW),0.0),3.0)*0.35);}
+ if(skHD.y>0.5){float r=pow(1.0-max(dot(normalW,viewDirectionW),0.0),2.6);color.rgb+=r*vec3(0.62,0.78,1.0)*0.55;}}
+#endif`};}};
+ return HD80.cls;}
+function hd80Mat(t,m){if(m._hd||t.hdBad)return;const C=hd80Class();if(!C){t.hdBad=true;return;}
+ try{m._hd=new C(m,t);const e0=m.onError;m.onError=(eff,errs)=>{console.warn('HD shader failed; turning HD surfaces off',errs);t.hdBad=true;t.hdOff=true;for(const x of t.mats)x.markAsDirty(BABYLON.Material.AllDirtyFlag);if(e0)e0(eff,errs);};m.markAsDirty(BABYLON.Material.AllDirtyFlag);}catch(e){t.hdBad=true;}}
+/* post-processing, shadows and ambient occlusion for one scene */
+function hd80Init(t,s){const B=BABYLON,sc=t.sc,cam=t.cam;t.hdQ=t.q===0?1:.7;
+ try{const p=new B.DefaultRenderingPipeline('hd',true,sc,[cam]);t.hdP=p;
+  p.samples=t.q===0&&t.E.webGLVersion>=2?4:1;p.fxaaEnabled=true;
+  p.bloomEnabled=true;p.bloomThreshold=.95;p.bloomWeight=.32;p.bloomKernel=40;p.bloomScale=.5;
+  p.imageProcessingEnabled=true;const ip=p.imageProcessing;ip.toneMappingEnabled=true;ip.toneMappingType=B.ImageProcessingConfiguration.TONEMAPPING_ACES;ip.exposure=1.45;ip.contrast=1.1;
+  ip.vignetteEnabled=true;ip.vignetteWeight=.8;ip.vignetteColor=new B.Color4(.05,.03,.12,0);
+  ip.colorCurvesEnabled=true;const cc=new B.ColorCurves();cc.globalSaturation=28;ip.colorCurves=cc;
+  if(t.q===0){p.sharpenEnabled=true;p.sharpen.edgeAmount=.25;}}catch(e){console.warn('HD post-processing unavailable',e);}
+ try{if(t.sg){t.sg.dispose();t.sg=null;}const sg=new B.ShadowGenerator(t.q===0?2048:1024,t.sun);sg.bias=.0006;sg.normalBias=.03;sg.usePercentageCloserFiltering=true;sg.filteringQuality=t.q===0?B.ShadowGenerator.QUALITY_HIGH:B.ShadowGenerator.QUALITY_MEDIUM;sg.darkness=.28;
+  const sm=sg.getShadowMap();if(sm)sm.refreshRate=1;t.sun.autoUpdateExtends=false;t.sun.shadowFrustumSize=34;t.sun.shadowMinZ=1;t.sun.shadowMaxZ=140;t.sg=sg;
+  for(const o of t.objs.values()){o._cast=false;}}catch(e){console.warn('HD shadows unavailable',e);}
+ try{const desk=!(navigator.maxTouchPoints>0)||(navigator.deviceMemory||0)>=8;if(t.q===0&&desk&&t.E.webGLVersion>=2&&B.SSAO2RenderingPipeline&&B.SSAO2RenderingPipeline.IsSupported){
+  const ao=new B.SSAO2RenderingPipeline('ao',sc,{ssaoRatio:.5,blurRatio:.5},[cam]);ao.radius=1.4;ao.totalStrength=1.1;ao.base=.12;ao.samples=10;ao.maxZ=90;ao.minZAspect=.3;t.hdAO=ao;}}catch(e){console.warn('HD ambient occlusion unavailable',e);}
+ t.hdRings=[];t.hdFl=[];
+ s.hdFx=(e,p)=>{try{hd80Hit(t,e,p);}catch(err){console.warn('HD hit effect failed',err);}};}
+/* shockwave ring + flash + sparks + shake */
+function hd80Ring(t){if(t.hdRingSrc&&!t.hdRingSrc.isDisposed())return t.hdRingSrc;const B=BABYLON;const r=B.MeshBuilder.CreateTorus('hdring',{diameter:2,thickness:.16,tessellation:40},t.sc);r.isPickable=false;r.setEnabled(false);t.hdRingSrc=r;return r;}
+function hd80Hit(t,e,p){if(!HD80.on(t))return;const B=BABYLON,col=e.col||[1,.85,.4],big=!!e.big;
+ if(t.hdRings.length<10){const src=hd80Ring(t),r=src.clone('hdr');r.setEnabled(true);const m=new B.StandardMaterial('hdrm',t.sc);m.disableLighting=true;m.emissiveColor=new B.Color3(col[0]*1.6,col[1]*1.6,col[2]*1.6);m.alpha=1;m.backFaceCulling=false;r.material=m;
+  r.position.set(p[0],(p[1]||0)+.25,p[2]);r.scaling.set(.2,.2,.2);t.hdRings.push({r,m,a:0,R:big?(e.R||5.5):(e.R||2.6),d:big?.6:.38});
+  if(big&&t.hdRings.length<10){const r2=src.clone('hdr2');r2.setEnabled(true);const m2=m.clone('hdrm2');r2.material=m2;r2.position.copyFrom(r.position);r2.scaling.set(.1,.1,.1);t.hdRings.push({r:r2,m:m2,a:-.12,R:(e.R||5.5)*.6,d:.5});}}
+ if(t.hdFl.length<3){const L=new B.PointLight('hdfl',new B.Vector3(p[0],(p[1]||0)+1.6,p[2]),t.sc);L.diffuse=new B.Color3(col[0],col[1],col[2]);L.specular=B.Color3.Black();L.range=big?14:8;L.intensity=big?5:2.6;t.hdFl.push({L,a:0,d:big?.42:.24,I:L.intensity});}
+ try{if(t.fx&&typeof fx55Burst==='function')fx55Burst(t,{x:p[0],y:(p[1]||0)+.8,z:p[2]},col,big);}catch(_){}
+ if(e.shake)t.hdShake=Math.max(t.hdShake||0,e.shake);}
+function hd80Frame(t,s){if(t.fx&&t.fx.glow&&!t.hdGl){t.hdGl=1;t.fx.glow.intensity=.38;}if(t.hdHold){t.hdLt=performance.now();return;}const dt=Math.min(.1,(t.hdLt?(performance.now()-t.hdLt)/1000:0));t.hdLt=performance.now();
+ for(let i=t.hdRings.length-1;i>=0;i--){const g=t.hdRings[i];g.a+=dt;const k=Math.max(0,g.a/g.d);if(g.a<0){g.r.setEnabled(false);continue;}g.r.setEnabled(true);const sc=.2+(g.R)*(1-Math.pow(1-Math.min(1,k),3));g.r.scaling.set(sc,sc*.6,sc);g.m.alpha=Math.max(0,1-k);
+  if(k>=1){g.r.dispose();g.m.dispose();t.hdRings.splice(i,1);}}
+ for(let i=t.hdFl.length-1;i>=0;i--){const g=t.hdFl[i];g.a+=dt;const k=g.a/g.d;g.L.intensity=g.I*Math.max(0,1-k);if(k>=1){g.L.dispose();t.hdFl.splice(i,1);}}
+ if(t.sun&&s.cam&&s.cam.t){const w=s.cam.t,L=t.hdSun=(S3D.T3&&S3D.T3.cfg&&S3D.T3.cfg.sunDir)||s.light||[-.6,.75,.28];t.sun.position.set(w[0]+L[0]*60,w[1]+L[1]*60,w[2]+L[2]*60);}}
+/* plug in: materials, per-node flags, scene setup, shake, camera */
+{const m0=B54.mat;B54.mat=function(t){const m=m0.apply(this,arguments);try{if(HD80.on(t))hd80Mat(t,m);}catch(e){}return m;};
+ const s0=B54.sync;B54.sync=function(t,n,par){s0.apply(this,arguments);if(t.hdOn){const o=t.objs.get(n);if(o&&o.material&&o.material._hd){const h=o.material._hd,r=n.hd===1?1:0,w=n.hd===2?1:0;if(h.rim!==r||h.sway!==w){h.rim=r;h.sway=w;}}
+   if(o&&n.op!=null&&n.op<1&&o.receiveShadows)o.receiveShadows=false;
+   if(o&&o._G&&t.sg&&!o._cast&&(n.hd===1||n.hd===3)&&(n.op==null||n.op>=1)){o._cast=true;t.sg.addShadowCaster(o,false);}}};
+ const i0=B54.init;B54.init=function(s,cv){const t=i0.apply(this,arguments);try{if(HD80.on(t)){t.hdOn=true;hd80Init(t,s);t.sc.onBeforeRenderObservable.add(()=>{try{hd80Frame(t,s);}catch(e){}});}}catch(e){t.hdOff=true;console.warn('HD graphics off for this scene',e);}return t;};
+ const r0=B54.render;B54.render=function(s){const t=s.t3;let q=null;if(t&&t.hdShake>0&&s.cam&&s.cam.p){const now=performance.now(),dt=t.hdSt?Math.min(.1,(now-t.hdSt)/1000):0;t.hdSt=now;t.hdShake=Math.max(0,t.hdShake-dt*2.2);const a=t.hdShake*.5;q=s.cam.p;s.cam.p=[q[0]+(Math.random()-.5)*a,q[1]+(Math.random()-.5)*a,q[2]+(Math.random()-.5)*a];}
+  try{return r0.apply(this,arguments);}finally{if(q)s.cam.p=q;}};
+ const d0=B54.dispose;B54.dispose=function(s){try{const t=s.t3;if(t.hdP)t.hdP.dispose();if(t.hdAO)t.hdAO.dispose();}catch(e){}return d0.apply(this,arguments);};}
+/* skill events -> battle scene (shockwave at the caster or target) */
+window.SKFX=window.SKFX||[];
+function hd80Cast(u,s){try{if(!u||!s||(S.settings&&S.settings.hdOff))return;if((window.SKFX||[]).length>24)window.SKFX.splice(0,12);const big=!!(s.ult||s.k==='meteor'||s.k==='nova'||s.k==='surge');const hx=(ELC[s.el]||'#ffc600').replace('#',''),c=[0,2,4].map(i=>parseInt(hx.slice(i,i+2),16)/255);
+ SKFX.push({u,x:u.x,y:u.y,col:c,big,R:big?(s.rd?s.rd/40*1.2:5):2.4,shake:u===(MB&&MB.me)?(big?.9:.3):(big?.35:0)});
+ if(SKFX.length>24)SKFX.splice(0,SKFX.length-24);}catch(e){}}
+A.hd80=()=>{S.settings.hdOff=!S.settings.hdOff;save();bjSwap();toast('HD effects: '+(S.settings.hdOff?'off':'on'));};
 if(window.claude&&window.claude.hot&&window.claude.hot.ready)window.claude.hot.ready(start);else start((window.claude&&window.claude.hot&&window.claude.hot.data)||{});
 })();
 </script>
 <!-- school server bridge (built from src/main.jsx by "npm run build") -->
-<script src="siklab-cloud.js?b=1015200"></script>
+<script src="siklab-cloud.js?b=1026803"></script>
 </body>
 </html>
